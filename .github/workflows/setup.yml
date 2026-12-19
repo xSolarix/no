@@ -1,0 +1,17 @@
+name: One-Time Setup
+on:
+  workflow_dispatch:
+
+jobs:
+  get-token:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Login to DC
+        env:
+          EMAIL: ${{ secrets.TEMP_EMAIL }}
+          PASS: ${{ secrets.TEMP_PASS }}
+        run: |
+          PAYLOAD=$(jq -n --arg l "$EMAIL" --arg p "$PASS" '{login: $l, password: $p}')
+          curl -s -X POST "https://discord.com/api/v9/auth/login" \
+            -H "Content-Type: application/json" \
+            -d "$PAYLOAD" | jq .
