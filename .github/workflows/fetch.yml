@@ -23,13 +23,13 @@ jobs:
 
       - name: Fetch latest 30 messages
         env:
-          DC_TOKEN: ${{ secrets.DC_TOKEN }}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           DC_CHANNEL_ID: ${{ secrets.DC_CHANNEL_ID }}
         run: |
           set -euo pipefail
 
-          if [ -z "${DC_TOKEN}" ] || [ -z "${DC_CHANNEL_ID}" ]; then
-            echo "Error: DC_TOKEN and DC_CHANNEL_ID repository secrets must be set." >&2
+          if [ -z "${BOT_TOKEN}" ] || [ -z "${DC_CHANNEL_ID}" ]; then
+            echo "Error: BOT_TOKEN and DC_CHANNEL_ID repository secrets must be set." >&2
             exit 1
           fi
 
@@ -43,7 +43,7 @@ jobs:
           trap 'rm -f "${RAW_FILE}" "${OUT_FILE}"' EXIT
 
           HTTP_STATUS="$(curl -sS -o "${RAW_FILE}" -w '%{http_code}' \
-            -H "Authorization: ${DC_TOKEN}" \
+            -H "Authorization: Bot ${BOT_TOKEN}" \
             "https://discord.com/api/v10/channels/${DC_CHANNEL_ID}/messages?limit=30")"
 
           if [ "${HTTP_STATUS}" -lt 200 ] || [ "${HTTP_STATUS}" -ge 300 ]; then

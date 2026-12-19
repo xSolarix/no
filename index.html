@@ -3,28 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Relay Chat</title>
-    <meta name="description" content="Static GitHub Pages and GitHub Actions chat relay." />
-    <meta property="og:title" content="Relay Chat" />
-    <meta property="og:description" content="Static GitHub Pages and GitHub Actions chat relay." />
+    <title>Project Changelog &amp; Notes</title>
+    <meta name="description" content="Minimal developer changelog and notes page backed by GitHub Pages and GitHub Actions." />
+    <meta property="og:title" content="Project Changelog &amp; Notes" />
+    <meta property="og:description" content="Minimal developer changelog and notes page backed by GitHub Pages and GitHub Actions." />
     <style>
       :root {
-        --bg: #0e1014;
-        --surface: #15181f;
-        --surface-elevated: #1c2029;
-        --border: #262b36;
-        --border-focus: #5865f2;
-        --text: #e8ecf2;
-        --text-secondary: #a4adbd;
-        --text-muted: #6e7789;
-        --accent: #5865f2;
-        --accent-hover: #4752c4;
-        --danger: #f06065;
-        --danger-bg: rgba(240, 96, 101, 0.12);
-        --success: #3ba55d;
-        --success-bg: rgba(59, 165, 93, 0.12);
-        --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        --bg: #fafbfc;
+        --surface: #ffffff;
+        --surface-muted: #f6f8fa;
+        --border: #e1e4e8;
+        --border-strong: #c8cdd3;
+        --text: #24292e;
+        --text-secondary: #586069;
+        --text-muted: #6a737d;
+        --accent: #24292e;
+        --accent-hover: #3b434b;
+        --error-bg: #fff5f5;
+        --error-border: #e8c4c4;
+        --error-text: #7a2323;
+        --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
       }
 
       *,
@@ -37,28 +36,28 @@
       body {
         margin: 0;
         padding: 0;
-        height: 100%;
+        min-height: 100%;
         background-color: var(--bg);
         color: var(--text);
         font-family: var(--font-sans);
         font-size: 14px;
-        line-height: 1.5;
+        line-height: 1.6;
         -webkit-font-smoothing: antialiased;
       }
 
-      .app {
-        display: flex;
-        flex-direction: column;
-        height: 100dvh;
-        max-width: 960px;
+      .page {
+        max-width: 820px;
+        min-height: 100dvh;
         margin: 0 auto;
         background-color: var(--surface);
         border-left: 1px solid var(--border);
         border-right: 1px solid var(--border);
+        display: flex;
+        flex-direction: column;
       }
 
-      @media (max-width: 960px) {
-        .app {
+      @media (max-width: 820px) {
+        .page {
           border-left: none;
           border-right: none;
         }
@@ -66,92 +65,72 @@
 
       /* Header */
       .header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        padding: 14px 20px;
+        padding: 20px 28px;
         border-bottom: 1px solid var(--border);
         background-color: var(--surface);
-        flex-shrink: 0;
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
       }
 
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 10px;
+      .header-title-group {
         min-width: 0;
       }
 
-      .brand-mark {
-        width: 30px;
-        height: 30px;
-        border-radius: 8px;
-        background-color: var(--accent);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #fff;
-        font-weight: 700;
-        font-size: 15px;
-        flex-shrink: 0;
-      }
-
-      .brand-text {
-        min-width: 0;
-      }
-
-      .brand-title {
+      .page-title {
         margin: 0;
-        font-size: 15px;
+        font-size: 20px;
         font-weight: 600;
-        letter-spacing: -0.01em;
+        letter-spacing: -0.02em;
         color: var(--text);
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
+        line-height: 1.3;
       }
 
-      .brand-sub {
-        margin: 0;
+      .page-subtitle {
+        margin: 4px 0 0;
         font-size: 12px;
         color: var(--text-muted);
         font-family: var(--font-mono);
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
       }
 
       .header-actions {
         display: flex;
         align-items: center;
-        gap: 8px;
+        gap: 14px;
         flex-shrink: 0;
       }
 
-      /* Buttons */
+      /* Buttons & Links */
       .btn {
         display: inline-flex;
         align-items: center;
         justify-content: center;
         gap: 6px;
-        height: 34px;
+        height: 32px;
         padding: 0 12px;
-        border-radius: 7px;
         font-family: inherit;
         font-size: 13px;
         font-weight: 500;
-        cursor: pointer;
-        border: 1px solid var(--border);
-        background-color: var(--surface-elevated);
+        line-height: 1;
+        border-radius: 4px;
+        border: 1px solid var(--border-strong);
+        background-color: var(--surface);
         color: var(--text);
-        transition: background-color 140ms ease, border-color 140ms ease, opacity 140ms ease;
+        cursor: pointer;
         white-space: nowrap;
+        transition: background-color 120ms ease, border-color 120ms ease, opacity 120ms ease;
       }
 
       .btn:hover:not(:disabled) {
-        background-color: #242936;
-        border-color: #343b4a;
+        background-color: var(--surface-muted);
+        border-color: #adb3ba;
+      }
+
+      .btn:focus-visible {
+        outline: 2px solid #9aa0a6;
+        outline-offset: 1px;
       }
 
       .btn:disabled {
@@ -162,7 +141,7 @@
       .btn-primary {
         background-color: var(--accent);
         border-color: var(--accent);
-        color: #fff;
+        color: #ffffff;
       }
 
       .btn-primary:hover:not(:disabled) {
@@ -170,27 +149,41 @@
         border-color: var(--accent-hover);
       }
 
-      .btn-ghost {
-        background-color: transparent;
-        border-color: var(--border);
+      .link-btn {
+        background: none;
+        border: none;
+        padding: 0;
+        font-family: inherit;
+        font-size: 13px;
         color: var(--text-secondary);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        text-decoration-color: var(--border-strong);
+        cursor: pointer;
       }
 
-      .btn-ghost:hover:not(:disabled) {
+      .link-btn:hover {
         color: var(--text);
-        background-color: var(--surface-elevated);
+        text-decoration-color: var(--text-secondary);
       }
 
-      /* Notice bar */
+      .link-btn:focus-visible {
+        outline: 2px solid #9aa0a6;
+        outline-offset: 2px;
+        border-radius: 2px;
+      }
+
+      /* Inline Notice */
       .notice {
         display: none;
-        padding: 8px 20px;
+        padding: 10px 28px;
         font-size: 12.5px;
         border-bottom: 1px solid var(--border);
+        background-color: var(--surface-muted);
+        color: var(--text-secondary);
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        flex-shrink: 0;
       }
 
       .notice.is-visible {
@@ -198,77 +191,108 @@
       }
 
       .notice.is-error {
-        background-color: var(--danger-bg);
-        color: #ffb3b6;
-        border-bottom-color: rgba(240, 96, 101, 0.28);
+        background-color: var(--error-bg);
+        border-bottom-color: var(--error-border);
+        color: var(--error-text);
       }
 
-      .notice.is-info {
-        background-color: rgba(88, 101, 242, 0.12);
-        color: #c7ceff;
-        border-bottom-color: rgba(88, 101, 242, 0.28);
-      }
-
-      .notice.is-success {
-        background-color: var(--success-bg);
-        color: #9ce6b3;
-        border-bottom-color: rgba(59, 165, 93, 0.28);
-      }
-
-      .notice-close {
+      .notice-dismiss {
         background: none;
         border: none;
         color: inherit;
         font-size: 16px;
         line-height: 1;
         cursor: pointer;
-        opacity: 0.75;
-        padding: 2px 4px;
+        opacity: 0.7;
+        padding: 0 4px;
       }
 
-      .notice-close:hover {
+      .notice-dismiss:hover {
         opacity: 1;
       }
 
-      /* Message list */
-      .messages {
+      /* Log entries */
+      .entries-section {
         flex: 1 1 auto;
-        overflow-y: auto;
-        padding: 16px 20px 20px;
+        padding: 0 28px;
         display: flex;
         flex-direction: column;
-        gap: 2px;
-        scroll-behavior: smooth;
       }
 
-      .messages::-webkit-scrollbar {
-        width: 8px;
+      .entries-meta-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--text-muted);
       }
 
-      .messages::-webkit-scrollbar-track {
-        background: transparent;
+      .entries-list {
+        flex: 1 1 auto;
+        list-style: none;
+        margin: 0;
+        padding: 0;
       }
 
-      .messages::-webkit-scrollbar-thumb {
-        background-color: #2a303d;
-        border-radius: 4px;
+      .entry-row {
+        display: grid;
+        grid-template-columns: 152px 1fr;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border);
+        align-items: start;
       }
 
-      .messages::-webkit-scrollbar-thumb:hover {
-        background-color: #3a4254;
+      .entry-row:last-child {
+        border-bottom: none;
+      }
+
+      .entry-meta {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--text-muted);
+        word-break: break-word;
+      }
+
+      .entry-time {
+        display: block;
+        color: var(--text-muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .entry-author {
+        display: block;
+        margin-top: 2px;
+        color: var(--text-secondary);
+        font-weight: 500;
+      }
+
+      .entry-content {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--text);
+        white-space: pre-wrap;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+      }
+
+      .entry-empty-text {
+        color: var(--text-muted);
+        font-style: italic;
       }
 
       .empty-state {
-        margin: auto;
-        text-align: center;
-        max-width: 360px;
-        padding: 24px;
+        padding: 48px 0;
+        text-align: left;
         color: var(--text-muted);
       }
 
       .empty-state h2 {
         margin: 0 0 6px;
-        font-size: 15px;
+        font-size: 14px;
         font-weight: 600;
         color: var(--text-secondary);
       }
@@ -276,129 +300,44 @@
       .empty-state p {
         margin: 0;
         font-size: 13px;
-        line-height: 1.5;
-      }
-
-      .msg {
-        display: grid;
-        grid-template-columns: 36px 1fr;
-        gap: 12px;
-        padding: 6px 10px;
-        border-radius: 7px;
-        transition: background-color 100ms ease;
-      }
-
-      .msg:hover {
-        background-color: rgba(255, 255, 255, 0.025);
-      }
-
-      .msg.is-grouped {
-        margin-top: -2px;
-        padding-top: 2px;
-        padding-bottom: 2px;
-      }
-
-      .msg-new-group {
-        margin-top: 10px;
-      }
-
-      .msg-new-group:first-child {
-        margin-top: 0;
-      }
-
-      .avatar {
-        width: 36px;
-        height: 36px;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-weight: 600;
-        font-size: 14px;
-        color: #fff;
-        user-select: none;
-        flex-shrink: 0;
-        margin-top: 2px;
-      }
-
-      .avatar-spacer {
-        width: 36px;
-        font-size: 10px;
-        color: var(--text-muted);
-        text-align: right;
-        padding-right: 2px;
-        opacity: 0;
-        user-select: none;
-        padding-top: 3px;
-      }
-
-      .msg:hover .avatar-spacer {
-        opacity: 1;
-      }
-
-      .msg-body {
-        min-width: 0;
-      }
-
-      .msg-header {
-        display: flex;
-        align-items: baseline;
-        gap: 8px;
-        margin-bottom: 2px;
-      }
-
-      .msg-author {
-        font-size: 14px;
-        font-weight: 600;
-        color: var(--text);
-        word-break: break-word;
-      }
-
-      .msg-time {
-        font-size: 11.5px;
-        color: var(--text-muted);
-        white-space: nowrap;
-      }
-
-      .msg-content {
-        font-size: 14px;
-        color: #d6dce6;
-        white-space: pre-wrap;
-        word-break: break-word;
-        overflow-wrap: anywhere;
-      }
-
-      .msg-content-empty {
-        color: var(--text-muted);
-        font-style: italic;
+        max-width: 520px;
       }
 
       /* Composer */
       .composer {
-        padding: 14px 20px 18px;
+        padding: 18px 28px 22px;
         border-top: 1px solid var(--border);
-        background-color: var(--surface);
-        flex-shrink: 0;
+        background-color: var(--surface-muted);
+      }
+
+      .composer-label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--text-secondary);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
       }
 
       .composer-form {
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 8px;
       }
 
       .composer-input {
         flex: 1 1 auto;
-        height: 40px;
-        padding: 0 14px;
-        border-radius: 8px;
-        border: 1px solid var(--border);
-        background-color: var(--bg);
+        height: 36px;
+        padding: 0 11px;
+        font-family: var(--font-sans);
+        font-size: 13.5px;
         color: var(--text);
-        font-family: inherit;
-        font-size: 14px;
+        background-color: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
         outline: none;
-        transition: border-color 140ms ease;
+        transition: border-color 120ms ease;
       }
 
       .composer-input::placeholder {
@@ -406,31 +345,33 @@
       }
 
       .composer-input:focus {
-        border-color: var(--border-focus);
+        border-color: var(--text-secondary);
       }
 
-      .composer-send {
-        height: 40px;
-        padding: 0 18px;
-        border-radius: 8px;
+      .composer-submit {
+        height: 36px;
+        padding: 0 16px;
       }
 
-      .composer-meta {
-        margin-top: 7px;
+      .composer-hint {
+        margin-top: 8px;
         display: flex;
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        font-size: 11.5px;
+        font-size: 12px;
         color: var(--text-muted);
       }
 
-      /* Setup Modal */
+      .mono {
+        font-family: var(--font-mono);
+      }
+
+      /* Settings Modal */
       .modal-backdrop {
         position: fixed;
         inset: 0;
-        background-color: rgba(6, 7, 10, 0.78);
-        backdrop-filter: blur(4px);
+        background-color: rgba(36, 41, 46, 0.35);
         display: none;
         align-items: center;
         justify-content: center;
@@ -446,17 +387,17 @@
         width: 100%;
         max-width: 440px;
         background-color: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 12px;
+        border: 1px solid var(--border-strong);
+        border-radius: 6px;
         padding: 24px;
-        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 8px 24px rgba(36, 41, 46, 0.12);
       }
 
       .modal h2 {
         margin: 0 0 6px;
-        font-size: 18px;
+        font-size: 16px;
         font-weight: 600;
-        letter-spacing: -0.015em;
+        color: var(--text);
       }
 
       .modal-desc {
@@ -472,28 +413,27 @@
 
       .field label {
         display: block;
-        margin-bottom: 6px;
+        margin-bottom: 5px;
         font-size: 12.5px;
         font-weight: 500;
-        color: var(--text-secondary);
+        color: var(--text);
       }
 
       .field input {
         width: 100%;
-        height: 38px;
-        padding: 0 12px;
-        border-radius: 7px;
-        border: 1px solid var(--border);
-        background-color: var(--bg);
-        color: var(--text);
+        height: 36px;
+        padding: 0 10px;
         font-family: var(--font-mono);
-        font-size: 13px;
+        font-size: 12.5px;
+        color: var(--text);
+        background-color: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
         outline: none;
-        transition: border-color 140ms ease;
       }
 
       .field input:focus {
-        border-color: var(--border-focus);
+        border-color: var(--text-secondary);
       }
 
       .field-hint {
@@ -506,12 +446,12 @@
       .modal-error {
         display: none;
         margin-bottom: 14px;
-        padding: 8px 12px;
-        border-radius: 7px;
-        background-color: var(--danger-bg);
-        color: #ffb3b6;
+        padding: 8px 10px;
+        border: 1px solid var(--error-border);
+        border-radius: 4px;
+        background-color: var(--error-bg);
+        color: var(--error-text);
         font-size: 12.5px;
-        border: 1px solid rgba(240, 96, 101, 0.28);
       }
 
       .modal-error.is-visible {
@@ -521,106 +461,110 @@
       .modal-actions {
         margin-top: 18px;
         display: flex;
-        justify-content: flex-end;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
       }
 
-      .modal-actions .btn {
-        width: 100%;
-        height: 40px;
+      .modal-actions-right {
+        display: flex;
+        align-items: center;
+        gap: 8px;
       }
 
-      @keyframes spin {
-        to {
-          transform: rotate(360deg);
-        }
-      }
-
-      .spinner {
-        width: 13px;
-        height: 13px;
-        border: 2px solid rgba(255, 255, 255, 0.25);
-        border-top-color: currentColor;
-        border-radius: 50%;
-        animation: spin 650ms linear infinite;
-        display: inline-block;
-      }
-
-      @media (max-width: 560px) {
-        .header {
-          padding: 12px 14px;
-        }
-        .messages {
-          padding: 12px 14px 16px;
-        }
+      @media (max-width: 600px) {
+        .header,
+        .notice,
+        .entries-section,
         .composer {
-          padding: 12px 14px 14px;
+          padding-left: 16px;
+          padding-right: 16px;
         }
-        .btn {
-          padding: 0 10px;
-          font-size: 12.5px;
+
+        .entry-row {
+          grid-template-columns: 1fr;
+          gap: 4px;
+          padding: 12px 0;
         }
-        .brand-sub {
-          display: none;
+
+        .entry-meta {
+          display: flex;
+          align-items: baseline;
+          gap: 10px;
+        }
+
+        .entry-author {
+          margin-top: 0;
+        }
+
+        .composer-form {
+          flex-direction: column;
+          align-items: stretch;
         }
       }
     </style>
   </head>
   <body>
-    <div class="app">
+    <div class="page">
       <header class="header">
-        <div class="brand">
-          <div class="brand-mark" aria-hidden="true">#</div>
-          <div class="brand-text">
-            <h1 class="brand-title">Relay Chat</h1>
-            <p class="brand-sub" id="repoLabel">Not configured</p>
-          </div>
+        <div class="header-title-group">
+          <h1 class="page-title">Project Changelog &amp; Notes</h1>
+          <p class="page-subtitle" id="repoLabel">Repository not configured</p>
         </div>
         <div class="header-actions">
-          <button type="button" class="btn" id="refreshBtn">Refresh</button>
-          <button type="button" class="btn btn-ghost" id="resetBtn">Reset Settings</button>
+          <button type="button" class="btn" id="syncBtn">Sync</button>
+          <button type="button" class="link-btn" id="settingsBtn">Settings</button>
         </div>
       </header>
 
       <div class="notice" id="noticeBar" role="status" aria-live="polite">
         <span id="noticeText"></span>
-        <button type="button" class="notice-close" id="noticeClose" aria-label="Dismiss notification">&times;</button>
+        <button type="button" class="notice-dismiss" id="noticeClose" aria-label="Dismiss">&times;</button>
       </div>
 
-      <main class="messages" id="messageList" aria-label="Message history">
-        <div class="empty-state" id="emptyState">
-          <h2>Loading messages…</h2>
-          <p>Fetching the latest relay snapshot from messages.json.</p>
+      <main class="entries-section" aria-label="Changelog entries">
+        <div class="entries-meta-bar">
+          <span id="entryCount">Entries</span>
+          <span id="syncText" class="mono">Refreshes every 15s</span>
         </div>
+
+        <ul class="entries-list" id="entryList">
+          <li class="empty-state">
+            <h2>Loading entries&hellip;</h2>
+            <p>Reading the latest snapshot from <span class="mono">messages.json</span>.</p>
+          </li>
+        </ul>
       </main>
 
       <footer class="composer">
-        <form class="composer-form" id="sendForm" autocomplete="off">
+        <label class="composer-label" for="entryInput">Add Note / Changelog Entry</label>
+        <form class="composer-form" id="postForm" autocomplete="off">
           <input
             type="text"
             class="composer-input"
-            id="messageInput"
-            placeholder="Write a message and press Enter…"
+            id="entryInput"
+            placeholder="Describe an update or note, then press Enter&hellip;"
             maxlength="2000"
-            aria-label="Message"
+            aria-label="Changelog entry"
           />
-          <button type="submit" class="btn btn-primary composer-send" id="sendBtn">Send</button>
+          <button type="submit" class="btn btn-primary composer-submit" id="postBtn">Post Entry</button>
         </form>
-        <div class="composer-meta">
-          <span id="syncText">Auto-syncs every 15s</span>
-          <span id="charCount">0 / 2000</span>
+        <div class="composer-hint">
+          <span>Dispatches <span class="mono">send.yml</span> on <span class="mono">main</span> and checks for updates after 10s and 18s.</span>
+          <span class="mono" id="charCount">0 / 2000</span>
         </div>
       </footer>
     </div>
 
-    <div class="modal-backdrop" id="setupModal" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
-      <form class="modal" id="setupForm" autocomplete="off">
-        <h2 id="setupTitle">Connect GitHub Relay</h2>
+    <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <form class="modal" id="settingsForm" autocomplete="off">
+        <h2 id="settingsTitle">Repository Settings</h2>
         <p class="modal-desc">
-          Enter the repository hosting this page and a fine-grained GitHub Personal Access Token with
+          Provide the GitHub repository hosting this page and a fine-grained GitHub Personal Access Token with
           <strong>Actions: Read and write</strong> permission.
         </p>
 
-        <div class="modal-error" id="setupError" role="alert"></div>
+        <div class="modal-error" id="settingsError" role="alert"></div>
 
         <div class="field">
           <label for="ghUserInput">GitHub Username</label>
@@ -629,19 +573,23 @@
 
         <div class="field">
           <label for="ghRepoInput">Repository Name</label>
-          <input id="ghRepoInput" type="text" placeholder="my-relay" required />
+          <input id="ghRepoInput" type="text" placeholder="project-notes" required />
         </div>
 
         <div class="field">
           <label for="ghPatInput">Fine-Grained GitHub PAT</label>
           <input id="ghPatInput" type="password" placeholder="github_pat_..." required />
           <div class="field-hint">
-            Stored only in this browser's localStorage and sent exclusively to api.github.com.
+            Stored only in this browser&rsquo;s <span class="mono">localStorage</span> and sent exclusively to <span class="mono">api.github.com</span>.
           </div>
         </div>
 
         <div class="modal-actions">
-          <button type="submit" class="btn btn-primary">Save &amp; Continue</button>
+          <button type="button" class="link-btn" id="resetSettingsBtn">Reset &amp; Clear</button>
+          <div class="modal-actions-right">
+            <button type="button" class="btn" id="cancelSettingsBtn">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Settings</button>
+          </div>
         </div>
       </form>
     </div>
@@ -656,45 +604,46 @@
           pat: 'relay_gh_pat',
         };
 
-        var AVATAR_COLORS = [
-          '#5865f2',
-          '#3ba55d',
-          '#faa61a',
-          '#eb459e',
-          '#00a8fc',
-          '#e67e22',
-          '#9b59b6',
-          '#1abc9c',
-        ];
-
         var POLL_INTERVAL_MS = 15000;
         var DEFAULT_BRANCH = 'main';
 
         var repoLabel = document.getElementById('repoLabel');
-        var refreshBtn = document.getElementById('refreshBtn');
-        var resetBtn = document.getElementById('resetBtn');
+        var syncBtn = document.getElementById('syncBtn');
+        var settingsBtn = document.getElementById('settingsBtn');
         var noticeBar = document.getElementById('noticeBar');
         var noticeText = document.getElementById('noticeText');
         var noticeClose = document.getElementById('noticeClose');
-        var messageList = document.getElementById('messageList');
-        var sendForm = document.getElementById('sendForm');
-        var messageInput = document.getElementById('messageInput');
-        var sendBtn = document.getElementById('sendBtn');
+        var entryCount = document.getElementById('entryCount');
         var syncText = document.getElementById('syncText');
+        var entryList = document.getElementById('entryList');
+        var postForm = document.getElementById('postForm');
+        var entryInput = document.getElementById('entryInput');
+        var postBtn = document.getElementById('postBtn');
         var charCount = document.getElementById('charCount');
-        var setupModal = document.getElementById('setupModal');
-        var setupForm = document.getElementById('setupForm');
-        var setupError = document.getElementById('setupError');
+        var settingsModal = document.getElementById('settingsModal');
+        var settingsForm = document.getElementById('settingsForm');
+        var settingsError = document.getElementById('settingsError');
         var ghUserInput = document.getElementById('ghUserInput');
         var ghRepoInput = document.getElementById('ghRepoInput');
         var ghPatInput = document.getElementById('ghPatInput');
+        var resetSettingsBtn = document.getElementById('resetSettingsBtn');
+        var cancelSettingsBtn = document.getElementById('cancelSettingsBtn');
 
         var lastPayloadKey = null;
         var hasLoadedOnce = false;
         var scheduledTimers = [];
         var noticeTimer = null;
-        var isSending = false;
-        var isRefreshing = false;
+        var isPosting = false;
+        var isSyncing = false;
+
+        function escapeHtml(value) {
+          return String(value == null ? '' : value)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        }
 
         function readSettings() {
           try {
@@ -733,22 +682,22 @@
         }
 
         function schedulePoll(delayMs) {
-          var id = setTimeout(function () {
-            scheduledTimers = scheduledTimers.filter(function (t) {
-              return t !== id;
+          var timerId = setTimeout(function () {
+            scheduledTimers = scheduledTimers.filter(function (id) {
+              return id !== timerId;
             });
-            fetchMessages(false);
+            fetchEntries();
           }, delayMs);
-          scheduledTimers.push(id);
+          scheduledTimers.push(timerId);
         }
 
-        function showNotice(text, type, autoHideMs) {
+        function showNotice(text, isError, autoHideMs) {
           if (noticeTimer) {
             clearTimeout(noticeTimer);
             noticeTimer = null;
           }
           noticeText.textContent = text;
-          noticeBar.className = 'notice is-visible is-' + (type || 'info');
+          noticeBar.className = 'notice is-visible' + (isError ? ' is-error' : '');
           if (autoHideMs) {
             noticeTimer = setTimeout(function () {
               hideNotice();
@@ -767,189 +716,110 @@
 
         function updateHeaderRepo() {
           var settings = readSettings();
-          repoLabel.textContent = settings ? settings.user + '/' + settings.repo : 'Not configured';
+          repoLabel.textContent = settings
+            ? settings.user + '/' + settings.repo + ' · ' + DEFAULT_BRANCH
+            : 'Repository not configured';
         }
 
-        function openSetupModal(prefill) {
-          setupError.textContent = '';
-          setupError.className = 'modal-error';
-          if (prefill) {
-            ghUserInput.value = prefill.user || '';
-            ghRepoInput.value = prefill.repo || '';
-            ghPatInput.value = prefill.pat || '';
-          } else {
-            ghUserInput.value = '';
-            ghRepoInput.value = '';
-            ghPatInput.value = '';
-          }
-          setupModal.classList.add('is-open');
+        function openSettingsModal() {
+          var current = readSettings();
+          settingsError.textContent = '';
+          settingsError.className = 'modal-error';
+
+          ghUserInput.value = current ? current.user : '';
+          ghRepoInput.value = current ? current.repo : '';
+          ghPatInput.value = current ? current.pat : '';
+
+          resetSettingsBtn.style.display = current ? 'inline' : 'none';
+          cancelSettingsBtn.style.display = current ? 'inline-flex' : 'none';
+
+          settingsModal.classList.add('is-open');
           setTimeout(function () {
             ghUserInput.focus();
           }, 0);
         }
 
-        function closeSetupModal() {
-          setupModal.classList.remove('is-open');
+        function closeSettingsModal() {
+          settingsModal.classList.remove('is-open');
         }
 
         function isValidGhName(value) {
           return /^[A-Za-z0-9_.-]+$/.test(value);
         }
 
-        function hashColor(name) {
-          var str = String(name || '');
-          var hash = 0;
-          for (var i = 0; i < str.length; i++) {
-            hash = (hash * 31 + str.charCodeAt(i)) | 0;
-          }
-          return AVATAR_COLORS[Math.abs(hash) % AVATAR_COLORS.length];
-        }
-
         function formatTimestamp(isoString) {
-          if (!isoString) return '';
+          if (!isoString) return '—';
           var date = new Date(isoString);
-          if (Number.isNaN(date.getTime())) return '';
-          var now = new Date();
-          var sameDay =
-            date.getFullYear() === now.getFullYear() &&
-            date.getMonth() === now.getMonth() &&
-            date.getDate() === now.getDate();
+          if (Number.isNaN(date.getTime())) return String(isoString);
 
-          var timeStr = date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-          if (sameDay) {
-            return 'Today at ' + timeStr;
-          }
-          return date.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' ' + timeStr;
-        }
+          var pad = function (n) {
+            return n < 10 ? '0' + n : String(n);
+          };
 
-        function formatShortTime(isoString) {
-          if (!isoString) return '';
-          var date = new Date(isoString);
-          if (Number.isNaN(date.getTime())) return '';
-          return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-        }
-
-        function isNearBottom() {
-          var threshold = 96;
-          return messageList.scrollHeight - messageList.scrollTop - messageList.clientHeight <= threshold;
-        }
-
-        function scrollToBottom() {
-          messageList.scrollTop = messageList.scrollHeight;
+          return (
+            date.getFullYear() +
+            '-' +
+            pad(date.getMonth() + 1) +
+            '-' +
+            pad(date.getDate()) +
+            ' ' +
+            pad(date.getHours()) +
+            ':' +
+            pad(date.getMinutes())
+          );
         }
 
         function renderEmpty(title, description) {
-          messageList.innerHTML = '';
-          var wrapper = document.createElement('div');
-          wrapper.className = 'empty-state';
-          var heading = document.createElement('h2');
-          heading.textContent = title;
-          var body = document.createElement('p');
-          body.textContent = description;
-          wrapper.appendChild(heading);
-          wrapper.appendChild(body);
-          messageList.appendChild(wrapper);
+          entryList.innerHTML =
+            '<li class="empty-state">' +
+            '<h2>' + escapeHtml(title) + '</h2>' +
+            '<p>' + escapeHtml(description) + '</p>' +
+            '</li>';
         }
 
-        function renderMessages(messages, forceScroll) {
-          var shouldScroll = forceScroll || !hasLoadedOnce || isNearBottom();
-          var fragment = document.createDocumentFragment();
-
-          if (!Array.isArray(messages) || messages.length === 0) {
+        function renderEntries(entries) {
+          if (!Array.isArray(entries) || entries.length === 0) {
+            entryCount.textContent = '0 entries';
             renderEmpty(
-              'No messages yet',
-              'Click Refresh to run fetch.yml or send a message below to populate messages.json.'
+              'No entries recorded yet',
+              'Click Sync to trigger fetch.yml or post a note below to populate messages.json.'
             );
             hasLoadedOnce = true;
             return;
           }
 
-          var prevAuthor = null;
-          var prevTimeMs = 0;
+          entryCount.textContent = entries.length + (entries.length === 1 ? ' entry' : ' entries');
 
-          for (var i = 0; i < messages.length; i++) {
-            var item = messages[i] || {};
+          var html = '';
+          for (var i = 0; i < entries.length; i++) {
+            var item = entries[i] || {};
             var author = typeof item.author === 'string' && item.author.trim() ? item.author : 'unknown';
             var content = typeof item.content === 'string' ? item.content : '';
             var rawTime = typeof item.time === 'string' ? item.time : '';
-            var parsedTime = rawTime ? new Date(rawTime).getTime() : NaN;
-            var isGrouped =
-              prevAuthor === author &&
-              !Number.isNaN(parsedTime) &&
-              prevTimeMs > 0 &&
-              parsedTime - prevTimeMs >= 0 &&
-              parsedTime - prevTimeMs <= 5 * 60 * 1000;
+            var safeTime = escapeHtml(formatTimestamp(rawTime));
+            var safeRawTime = escapeHtml(rawTime);
+            var safeAuthor = escapeHtml(author);
+            var contentHtml = content.length > 0
+              ? escapeHtml(content)
+              : '<span class="entry-empty-text">[empty entry or attachment]</span>';
 
-            var row = document.createElement('div');
-            row.className = 'msg ' + (isGrouped ? 'is-grouped' : 'msg-new-group');
-            if (item.id) {
-              row.dataset.id = String(item.id);
-            }
-
-            if (isGrouped) {
-              var spacer = document.createElement('div');
-              spacer.className = 'avatar-spacer';
-              spacer.textContent = formatShortTime(rawTime);
-              row.appendChild(spacer);
-            } else {
-              var avatar = document.createElement('div');
-              avatar.className = 'avatar';
-              avatar.style.backgroundColor = hashColor(author);
-              avatar.textContent = author.charAt(0).toUpperCase();
-              row.appendChild(avatar);
-            }
-
-            var body = document.createElement('div');
-            body.className = 'msg-body';
-
-            if (!isGrouped) {
-              var header = document.createElement('div');
-              header.className = 'msg-header';
-
-              var authorEl = document.createElement('span');
-              authorEl.className = 'msg-author';
-              authorEl.textContent = author;
-              header.appendChild(authorEl);
-
-              if (rawTime) {
-                var timeEl = document.createElement('time');
-                timeEl.className = 'msg-time';
-                timeEl.dateTime = rawTime;
-                timeEl.title = rawTime;
-                timeEl.textContent = formatTimestamp(rawTime);
-                header.appendChild(timeEl);
-              }
-
-              body.appendChild(header);
-            }
-
-            var contentEl = document.createElement('div');
-            if (content.length > 0) {
-              contentEl.className = 'msg-content';
-              contentEl.textContent = content;
-            } else {
-              contentEl.className = 'msg-content msg-content-empty';
-              contentEl.textContent = '[empty message or attachment]';
-            }
-            body.appendChild(contentEl);
-
-            row.appendChild(body);
-            fragment.appendChild(row);
-
-            prevAuthor = author;
-            prevTimeMs = !Number.isNaN(parsedTime) ? parsedTime : 0;
+            html +=
+              '<li class="entry-row">' +
+              '<div class="entry-meta">' +
+              '<time class="entry-time"' +
+              (rawTime ? ' datetime="' + safeRawTime + '" title="' + safeRawTime + '"' : '') +
+              '>' + safeTime + '</time>' +
+              '<span class="entry-author">' + safeAuthor + '</span>' +
+              '</div>' +
+              '<div class="entry-content">' + contentHtml + '</div>' +
+              '</li>';
           }
 
-          messageList.innerHTML = '';
-          messageList.appendChild(fragment);
+          entryList.innerHTML = html;
           hasLoadedOnce = true;
-
-          if (shouldScroll) {
-            scrollToBottom();
-          }
         }
 
-        function fetchMessages(forceScroll) {
+        function fetchEntries() {
           var url = 'messages.json?t=' + Date.now();
           return fetch(url, { cache: 'no-store' })
             .then(function (response) {
@@ -969,30 +839,31 @@
                 minute: '2-digit',
                 second: '2-digit',
               });
-              syncText.textContent = 'Last checked ' + nowLabel + ' · auto-syncs every 15s';
+              syncText.textContent = 'Checked ' + nowLabel + ' · every 15s';
 
               if (payloadKey !== lastPayloadKey || !hasLoadedOnce) {
                 lastPayloadKey = payloadKey;
-                renderMessages(normalized, forceScroll);
+                renderEntries(normalized);
               }
             })
             .catch(function (err) {
-              syncText.textContent = 'Unable to load messages.json';
+              syncText.textContent = 'Load failed';
               if (!hasLoadedOnce) {
+                entryCount.textContent = '0 entries';
                 renderEmpty(
-                  'Waiting for messages.json',
-                  'Could not load messages.json yet. Run the Fetch Messages workflow or click Refresh.'
+                  'Unable to load messages.json',
+                  'Ensure messages.json is accessible or click Sync to run fetch.yml.'
                 );
               }
-              showNotice(err.message || 'Could not load messages.json.', 'error');
+              showNotice(err.message || 'Could not load messages.json.', true);
             });
         }
 
         function dispatchWorkflow(workflowFile, inputs) {
           var settings = readSettings();
           if (!settings) {
-            openSetupModal();
-            return Promise.reject(new Error('Please configure your GitHub settings first.'));
+            openSettingsModal();
+            return Promise.reject(new Error('Please configure GitHub repository settings first.'));
           }
 
           var endpoint =
@@ -1041,7 +912,7 @@
                   throw new Error(
                     'Workflow ' +
                       workflowFile +
-                      ' or repository not found (HTTP 404). Check username, repo, and branch "' +
+                      ' or repository not found (HTTP 404). Check username, repository name, and branch "' +
                       DEFAULT_BRANCH +
                       '".'
                   );
@@ -1051,159 +922,148 @@
           });
         }
 
-        function setRefreshBusy(busy) {
-          isRefreshing = busy;
-          refreshBtn.disabled = busy;
-          refreshBtn.textContent = '';
-          if (busy) {
-            var spin = document.createElement('span');
-            spin.className = 'spinner';
-            refreshBtn.appendChild(spin);
-            refreshBtn.appendChild(document.createTextNode(' Refreshing'));
-          } else {
-            refreshBtn.textContent = 'Refresh';
-          }
+        function updatePostButtonState() {
+          postBtn.disabled = isPosting || entryInput.value.trim().length === 0;
+          postBtn.textContent = isPosting ? 'Posting…' : 'Post Entry';
         }
 
-        function setSendBusy(busy) {
-          isSending = busy;
-          sendBtn.disabled = busy || messageInput.value.trim().length === 0;
-          sendBtn.textContent = '';
-          if (busy) {
-            var spin = document.createElement('span');
-            spin.className = 'spinner';
-            sendBtn.appendChild(spin);
-            sendBtn.appendChild(document.createTextNode(' Sending'));
-          } else {
-            sendBtn.textContent = 'Send';
-          }
+        function setSyncBusy(busy) {
+          isSyncing = busy;
+          syncBtn.disabled = busy;
+          syncBtn.textContent = busy ? 'Syncing…' : 'Sync';
         }
 
-        function handleSend(event) {
+        function handlePost(event) {
           event.preventDefault();
-          if (isSending) return;
+          if (isPosting) return;
 
-          var text = messageInput.value.trim();
+          var text = entryInput.value.trim();
           if (!text) return;
 
           if (!readSettings()) {
-            openSetupModal();
+            openSettingsModal();
             return;
           }
 
-          setSendBusy(true);
+          isPosting = true;
+          updatePostButtonState();
           hideNotice();
 
           dispatchWorkflow('send.yml', { message: text })
             .then(function () {
-              messageInput.value = '';
+              entryInput.value = '';
               charCount.textContent = '0 / 2000';
-              showNotice('Message dispatched. Checking messages.json in 10s and 18s…', 'success', 10000);
+              showNotice('Entry dispatched to send.yml. Polling messages.json in 10s and 18s.', false, 10000);
               schedulePoll(10000);
               schedulePoll(18000);
             })
             .catch(function (err) {
-              showNotice(err.message || 'Failed to dispatch send.yml.', 'error');
+              showNotice(err.message || 'Failed to dispatch send.yml.', true);
             })
             .finally(function () {
-              setSendBusy(false);
-              messageInput.focus();
+              isPosting = false;
+              updatePostButtonState();
+              entryInput.focus();
             });
         }
 
-        function handleRefresh() {
-          if (isRefreshing) return;
+        function handleSync() {
+          if (isSyncing) return;
           if (!readSettings()) {
-            openSetupModal();
+            openSettingsModal();
             return;
           }
 
-          setRefreshBusy(true);
+          setSyncBusy(true);
           hideNotice();
 
           dispatchWorkflow('fetch.yml')
             .then(function () {
-              showNotice('Refresh dispatched. Checking messages.json in 10s…', 'info', 10000);
+              showNotice('Sync dispatched to fetch.yml. Polling messages.json in 10s.', false, 10000);
               schedulePoll(10000);
             })
             .catch(function (err) {
-              showNotice(err.message || 'Failed to dispatch fetch.yml.', 'error');
+              showNotice(err.message || 'Failed to dispatch fetch.yml.', true);
             })
             .finally(function () {
-              setRefreshBusy(false);
+              setSyncBusy(false);
             });
         }
 
-        function handleSetupSubmit(event) {
+        function handleSettingsSubmit(event) {
           event.preventDefault();
           var user = ghUserInput.value.trim();
           var repo = ghRepoInput.value.trim();
           var pat = ghPatInput.value.trim();
 
           if (!user || !isValidGhName(user)) {
-            setupError.textContent = 'Enter a valid GitHub username (letters, numbers, -, _, .).';
-            setupError.className = 'modal-error is-visible';
+            settingsError.textContent = 'Enter a valid GitHub username (letters, numbers, -, _, .).';
+            settingsError.className = 'modal-error is-visible';
             return;
           }
 
           if (!repo || !isValidGhName(repo)) {
-            setupError.textContent = 'Enter a valid repository name (letters, numbers, -, _, .).';
-            setupError.className = 'modal-error is-visible';
+            settingsError.textContent = 'Enter a valid repository name (letters, numbers, -, _, .).';
+            settingsError.className = 'modal-error is-visible';
             return;
           }
 
           if (!pat) {
-            setupError.textContent = 'Enter a Fine-Grained GitHub Personal Access Token.';
-            setupError.className = 'modal-error is-visible';
+            settingsError.textContent = 'Enter a Fine-Grained GitHub Personal Access Token.';
+            settingsError.className = 'modal-error is-visible';
             return;
           }
 
           saveSettings(user, repo, pat);
           updateHeaderRepo();
-          closeSetupModal();
-          showNotice('Settings saved in localStorage.', 'success', 4000);
-          fetchMessages(true);
+          closeSettingsModal();
+          showNotice('Settings saved in localStorage.', false, 4000);
+          fetchEntries();
         }
 
-        function handleReset() {
+        function handleResetSettings() {
           clearScheduledPolls();
           clearSettings();
           hideNotice();
           updateHeaderRepo();
-          openSetupModal(null);
+          openSettingsModal();
         }
 
-        messageInput.addEventListener('input', function () {
-          charCount.textContent = messageInput.value.length + ' / 2000';
-          if (!isSending) {
-            sendBtn.disabled = messageInput.value.trim().length === 0;
-          }
+        entryInput.addEventListener('input', function () {
+          charCount.textContent = entryInput.value.length + ' / 2000';
+          updatePostButtonState();
         });
 
-        messageInput.addEventListener('keydown', function (event) {
+        entryInput.addEventListener('keydown', function (event) {
           if (event.key === 'Enter' && !event.shiftKey) {
             event.preventDefault();
-            sendForm.requestSubmit();
+            postForm.requestSubmit();
           }
         });
 
-        sendForm.addEventListener('submit', handleSend);
-        refreshBtn.addEventListener('click', handleRefresh);
-        resetBtn.addEventListener('click', handleReset);
+        postForm.addEventListener('submit', handlePost);
+        syncBtn.addEventListener('click', handleSync);
+        settingsBtn.addEventListener('click', openSettingsModal);
+        resetSettingsBtn.addEventListener('click', handleResetSettings);
+        cancelSettingsBtn.addEventListener('click', closeSettingsModal);
         noticeClose.addEventListener('click', hideNotice);
-        setupForm.addEventListener('submit', handleSetupSubmit);
+        settingsForm.addEventListener('submit', handleSettingsSubmit);
 
-        // Initialize state
-        sendBtn.disabled = true;
+        settingsModal.addEventListener('click', function (event) {
+          if (event.target === settingsModal && readSettings()) {
+            closeSettingsModal();
+          }
+        });
+
+        // Initialize
+        updatePostButtonState();
         updateHeaderRepo();
         if (!readSettings()) {
-          openSetupModal(null);
+          openSettingsModal();
         }
 
-        fetchMessages(true);
-        setInterval(function () {
-          fetchMessages(false);
-        }, POLL_INTERVAL_MS);
+        fetchEntries();
+        setInterval(fetchEntries, POLL_INTERVAL_MS);
       })();
     </script>
   </body>

@@ -1,4 +1,4 @@
 {
-  "name": "no",
-  "description": "no"
+  "name": "Project Changelog & Notes",
+  "description": "Minimal developer changelog and notes page backed by GitHub Pages and GitHub Actions."
 }
