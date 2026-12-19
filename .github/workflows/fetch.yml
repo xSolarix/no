@@ -1,0 +1,75 @@
+name: Fetch Messages
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: messages-relay
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Fetch latest 30 messages
+        env:
+          DC_TOKEN: ${{ secrets.DC_TOKEN }}
+          DC_CHANNEL_ID: ${{ secrets.DC_CHANNEL_ID }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${DC_TOKEN}" ] || [ -z "${DC_CHANNEL_ID}" ]; then
+            echo "Error: DC_TOKEN and DC_CHANNEL_ID repository secrets must be set." >&2
+            exit 1
+          fi
+
+          if ! [[ "${DC_CHANNEL_ID}" =~ ^[0-9]+$ ]]; then
+            echo "Error: DC_CHANNEL_ID must contain only digits." >&2
+            exit 1
+          fi
+
+          RAW_FILE="$(mktemp)"
+          OUT_FILE="$(mktemp)"
+          trap 'rm -f "${RAW_FILE}" "${OUT_FILE}"' EXIT
+
+          HTTP_STATUS="$(curl -sS -o "${RAW_FILE}" -w '%{http_code}' \
+            -H "Authorization: ${DC_TOKEN}" \
+            "https://discord.com/api/v10/channels/${DC_CHANNEL_ID}/messages?limit=30")"
+
+          if [ "${HTTP_STATUS}" -lt 200 ] || [ "${HTTP_STATUS}" -ge 300 ]; then
+            echo "Error: Failed to fetch messages (HTTP ${HTTP_STATUS})." >&2
+            exit 1
+          fi
+
+          jq -e 'type == "array"' "${RAW_FILE}" > /dev/null
+          jq 'map({id: .id, author: .author.username, content: .content, time: .timestamp}) | reverse' \
+            "${RAW_FILE}" > "${OUT_FILE}"
+
+          mv "${OUT_FILE}" messages.json
+
+      - name: Commit and push messages.json if changed
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add messages.json
+          if git diff --cached --quiet; then
+            echo "No new message changes to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: update messages"
+          git pull --rebase origin main
+          git push origin main

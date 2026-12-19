@@ -1,0 +1,1210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relay Chat</title>
+    <meta name="description" content="Static GitHub Pages and GitHub Actions chat relay." />
+    <meta property="og:title" content="Relay Chat" />
+    <meta property="og:description" content="Static GitHub Pages and GitHub Actions chat relay." />
+    <style>
+      :root {
+        --bg: #0e1014;
+        --surface: #15181f;
+        --surface-elevated: #1c2029;
+        --border: #262b36;
+        --border-focus: #5865f2;
+        --text: #e8ecf2;
+        --text-secondary: #a4adbd;
+        --text-muted: #6e7789;
+        --accent: #5865f2;
+        --accent-hover: #4752c4;
+        --danger: #f06065;
+        --danger-bg: rgba(240, 96, 101, 0.12);
+        --success: #3ba55d;
+        --success-bg: rgba(59, 165, 93, 0.12);
+        --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-size: 14px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .app {
+        display: flex;
+        flex-direction: column;
+        height: 100dvh;
+        max-width: 960px;
+        margin: 0 auto;
+        background-color: var(--surface);
+        border-left: 1px solid var(--border);
+        border-right: 1px solid var(--border);
+      }
+
+      @media (max-width: 960px) {
+        .app {
+          border-left: none;
+          border-right: none;
+        }
+      }
+
+      /* Header */
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 20px;
+        border-bottom: 1px solid var(--border);
+        background-color: var(--surface);
+        flex-shrink: 0;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+      }
+
+      .brand-mark {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+        background-color: var(--accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+        font-size: 15px;
+        flex-shrink: 0;
+      }
+
+      .brand-text {
+        min-width: 0;
+      }
+
+      .brand-title {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--text);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .brand-sub {
+        margin: 0;
+        font-size: 12px;
+        color: var(--text-muted);
+        font-family: var(--font-mono);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        height: 34px;
+        padding: 0 12px;
+        border-radius: 7px;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background-color: var(--surface-elevated);
+        color: var(--text);
+        transition: background-color 140ms ease, border-color 140ms ease, opacity 140ms ease;
+        white-space: nowrap;
+      }
+
+      .btn:hover:not(:disabled) {
+        background-color: #242936;
+        border-color: #343b4a;
+      }
+
+      .btn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+
+      .btn-primary {
+        background-color: var(--accent);
+        border-color: var(--accent);
+        color: #fff;
+      }
+
+      .btn-primary:hover:not(:disabled) {
+        background-color: var(--accent-hover);
+        border-color: var(--accent-hover);
+      }
+
+      .btn-ghost {
+        background-color: transparent;
+        border-color: var(--border);
+        color: var(--text-secondary);
+      }
+
+      .btn-ghost:hover:not(:disabled) {
+        color: var(--text);
+        background-color: var(--surface-elevated);
+      }
+
+      /* Notice bar */
+      .notice {
+        display: none;
+        padding: 8px 20px;
+        font-size: 12.5px;
+        border-bottom: 1px solid var(--border);
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .notice.is-visible {
+        display: flex;
+      }
+
+      .notice.is-error {
+        background-color: var(--danger-bg);
+        color: #ffb3b6;
+        border-bottom-color: rgba(240, 96, 101, 0.28);
+      }
+
+      .notice.is-info {
+        background-color: rgba(88, 101, 242, 0.12);
+        color: #c7ceff;
+        border-bottom-color: rgba(88, 101, 242, 0.28);
+      }
+
+      .notice.is-success {
+        background-color: var(--success-bg);
+        color: #9ce6b3;
+        border-bottom-color: rgba(59, 165, 93, 0.28);
+      }
+
+      .notice-close {
+        background: none;
+        border: none;
+        color: inherit;
+        font-size: 16px;
+        line-height: 1;
+        cursor: pointer;
+        opacity: 0.75;
+        padding: 2px 4px;
+      }
+
+      .notice-close:hover {
+        opacity: 1;
+      }
+
+      /* Message list */
+      .messages {
+        flex: 1 1 auto;
+        overflow-y: auto;
+        padding: 16px 20px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        scroll-behavior: smooth;
+      }
+
+      .messages::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      .messages::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      .messages::-webkit-scrollbar-thumb {
+        background-color: #2a303d;
+        border-radius: 4px;
+      }
+
+      .messages::-webkit-scrollbar-thumb:hover {
+        background-color: #3a4254;
+      }
+
+      .empty-state {
+        margin: auto;
+        text-align: center;
+        max-width: 360px;
+        padding: 24px;
+        color: var(--text-muted);
+      }
+
+      .empty-state h2 {
+        margin: 0 0 6px;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-secondary);
+      }
+
+      .empty-state p {
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .msg {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 12px;
+        padding: 6px 10px;
+        border-radius: 7px;
+        transition: background-color 100ms ease;
+      }
+
+      .msg:hover {
+        background-color: rgba(255, 255, 255, 0.025);
+      }
+
+      .msg.is-grouped {
+        margin-top: -2px;
+        padding-top: 2px;
+        padding-bottom: 2px;
+      }
+
+      .msg-new-group {
+        margin-top: 10px;
+      }
+
+      .msg-new-group:first-child {
+        margin-top: 0;
+      }
+
+      .avatar {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 14px;
+        color: #fff;
+        user-select: none;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      .avatar-spacer {
+        width: 36px;
+        font-size: 10px;
+        color: var(--text-muted);
+        text-align: right;
+        padding-right: 2px;
+        opacity: 0;
+        user-select: none;
+        padding-top: 3px;
+      }
+
+      .msg:hover .avatar-spacer {
+        opacity: 1;
+      }
+
+      .msg-body {
+        min-width: 0;
+      }
+
+      .msg-header {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+        margin-bottom: 2px;
+      }
+
+      .msg-author {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text);
+        word-break: break-word;
+      }
+
+      .msg-time {
+        font-size: 11.5px;
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .msg-content {
+        font-size: 14px;
+        color: #d6dce6;
+        white-space: pre-wrap;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+      }
+
+      .msg-content-empty {
+        color: var(--text-muted);
+        font-style: italic;
+      }
+
+      /* Composer */
+      .composer {
+        padding: 14px 20px 18px;
+        border-top: 1px solid var(--border);
+        background-color: var(--surface);
+        flex-shrink: 0;
+      }
+
+      .composer-form {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .composer-input {
+        flex: 1 1 auto;
+        height: 40px;
+        padding: 0 14px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: inherit;
+        font-size: 14px;
+        outline: none;
+        transition: border-color 140ms ease;
+      }
+
+      .composer-input::placeholder {
+        color: var(--text-muted);
+      }
+
+      .composer-input:focus {
+        border-color: var(--border-focus);
+      }
+
+      .composer-send {
+        height: 40px;
+        padding: 0 18px;
+        border-radius: 8px;
+      }
+
+      .composer-meta {
+        margin-top: 7px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 11.5px;
+        color: var(--text-muted);
+      }
+
+      /* Setup Modal */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background-color: rgba(6, 7, 10, 0.78);
+        backdrop-filter: blur(4px);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        z-index: 50;
+      }
+
+      .modal-backdrop.is-open {
+        display: flex;
+      }
+
+      .modal {
+        width: 100%;
+        max-width: 440px;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 24px;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+      }
+
+      .modal h2 {
+        margin: 0 0 6px;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: -0.015em;
+      }
+
+      .modal-desc {
+        margin: 0 0 18px;
+        font-size: 13px;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+
+      .field {
+        margin-bottom: 14px;
+      }
+
+      .field label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: var(--text-secondary);
+      }
+
+      .field input {
+        width: 100%;
+        height: 38px;
+        padding: 0 12px;
+        border-radius: 7px;
+        border: 1px solid var(--border);
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: var(--font-mono);
+        font-size: 13px;
+        outline: none;
+        transition: border-color 140ms ease;
+      }
+
+      .field input:focus {
+        border-color: var(--border-focus);
+      }
+
+      .field-hint {
+        margin-top: 5px;
+        font-size: 11.5px;
+        color: var(--text-muted);
+        line-height: 1.45;
+      }
+
+      .modal-error {
+        display: none;
+        margin-bottom: 14px;
+        padding: 8px 12px;
+        border-radius: 7px;
+        background-color: var(--danger-bg);
+        color: #ffb3b6;
+        font-size: 12.5px;
+        border: 1px solid rgba(240, 96, 101, 0.28);
+      }
+
+      .modal-error.is-visible {
+        display: block;
+      }
+
+      .modal-actions {
+        margin-top: 18px;
+        display: flex;
+        justify-content: flex-end;
+      }
+
+      .modal-actions .btn {
+        width: 100%;
+        height: 40px;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .spinner {
+        width: 13px;
+        height: 13px;
+        border: 2px solid rgba(255, 255, 255, 0.25);
+        border-top-color: currentColor;
+        border-radius: 50%;
+        animation: spin 650ms linear infinite;
+        display: inline-block;
+      }
+
+      @media (max-width: 560px) {
+        .header {
+          padding: 12px 14px;
+        }
+        .messages {
+          padding: 12px 14px 16px;
+        }
+        .composer {
+          padding: 12px 14px 14px;
+        }
+        .btn {
+          padding: 0 10px;
+          font-size: 12.5px;
+        }
+        .brand-sub {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">#</div>
+          <div class="brand-text">
+            <h1 class="brand-title">Relay Chat</h1>
+            <p class="brand-sub" id="repoLabel">Not configured</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn" id="refreshBtn">Refresh</button>
+          <button type="button" class="btn btn-ghost" id="resetBtn">Reset Settings</button>
+        </div>
+      </header>
+
+      <div class="notice" id="noticeBar" role="status" aria-live="polite">
+        <span id="noticeText"></span>
+        <button type="button" class="notice-close" id="noticeClose" aria-label="Dismiss notification">&times;</button>
+      </div>
+
+      <main class="messages" id="messageList" aria-label="Message history">
+        <div class="empty-state" id="emptyState">
+          <h2>Loading messages…</h2>
+          <p>Fetching the latest relay snapshot from messages.json.</p>
+        </div>
+      </main>
+
+      <footer class="composer">
+        <form class="composer-form" id="sendForm" autocomplete="off">
+          <input
+            type="text"
+            class="composer-input"
+            id="messageInput"
+            placeholder="Write a message and press Enter…"
+            maxlength="2000"
+            aria-label="Message"
+          />
+          <button type="submit" class="btn btn-primary composer-send" id="sendBtn">Send</button>
+        </form>
+        <div class="composer-meta">
+          <span id="syncText">Auto-syncs every 15s</span>
+          <span id="charCount">0 / 2000</span>
+        </div>
+      </footer>
+    </div>
+
+    <div class="modal-backdrop" id="setupModal" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+      <form class="modal" id="setupForm" autocomplete="off">
+        <h2 id="setupTitle">Connect GitHub Relay</h2>
+        <p class="modal-desc">
+          Enter the repository hosting this page and a fine-grained GitHub Personal Access Token with
+          <strong>Actions: Read and write</strong> permission.
+        </p>
+
+        <div class="modal-error" id="setupError" role="alert"></div>
+
+        <div class="field">
+          <label for="ghUserInput">GitHub Username</label>
+          <input id="ghUserInput" type="text" placeholder="octocat" required />
+        </div>
+
+        <div class="field">
+          <label for="ghRepoInput">Repository Name</label>
+          <input id="ghRepoInput" type="text" placeholder="my-relay" required />
+        </div>
+
+        <div class="field">
+          <label for="ghPatInput">Fine-Grained GitHub PAT</label>
+          <input id="ghPatInput" type="password" placeholder="github_pat_..." required />
+          <div class="field-hint">
+            Stored only in this browser's localStorage and sent exclusively to api.github.com.
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Save &amp; Continue</button>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        var STORAGE_KEYS = {
+          user: 'relay_gh_username',
+          repo: 'relay_gh_repo',
+          pat: 'relay_gh_pat',
+        };
+
+        var AVATAR_COLORS = [
+          '#5865f2',
+          '#3ba55d',
+          '#faa61a',
+          '#eb459e',
+          '#00a8fc',
+          '#e67e22',
+          '#9b59b6',
+          '#1abc9c',
+        ];
+
+        var POLL_INTERVAL_MS = 15000;
+        var DEFAULT_BRANCH = 'main';
+
+        var repoLabel = document.getElementById('repoLabel');
+        var refreshBtn = document.getElementById('refreshBtn');
+        var resetBtn = document.getElementById('resetBtn');
+        var noticeBar = document.getElementById('noticeBar');
+        var noticeText = document.getElementById('noticeText');
+        var noticeClose = document.getElementById('noticeClose');
+        var messageList = document.getElementById('messageList');
+        var sendForm = document.getElementById('sendForm');
+        var messageInput = document.getElementById('messageInput');
+        var sendBtn = document.getElementById('sendBtn');
+        var syncText = document.getElementById('syncText');
+        var charCount = document.getElementById('charCount');
+        var setupModal = document.getElementById('setupModal');
+        var setupForm = document.getElementById('setupForm');
+        var setupError = document.getElementById('setupError');
+        var ghUserInput = document.getElementById('ghUserInput');
+        var ghRepoInput = document.getElementById('ghRepoInput');
+        var ghPatInput = document.getElementById('ghPatInput');
+
+        var lastPayloadKey = null;
+        var hasLoadedOnce = false;
+        var scheduledTimers = [];
+        var noticeTimer = null;
+        var isSending = false;
+        var isRefreshing = false;
+
+        function readSettings() {
+          try {
+            var user = (localStorage.getItem(STORAGE_KEYS.user) || '').trim();
+            var repo = (localStorage.getItem(STORAGE_KEYS.repo) || '').trim();
+            var pat = (localStorage.getItem(STORAGE_KEYS.pat) || '').trim();
+            if (user && repo && pat) {
+              return { user: user, repo: repo, pat: pat };
+            }
+          } catch (_err) {
+            return null;
+          }
+          return null;
+        }
+
+        function saveSettings(user, repo, pat) {
+          localStorage.setItem(STORAGE_KEYS.user, user);
+          localStorage.setItem(STORAGE_KEYS.repo, repo);
+          localStorage.setItem(STORAGE_KEYS.pat, pat);
+        }
+
+        function clearSettings() {
+          try {
+            localStorage.removeItem(STORAGE_KEYS.user);
+            localStorage.removeItem(STORAGE_KEYS.repo);
+            localStorage.removeItem(STORAGE_KEYS.pat);
+          } catch (_err) {
+            // Ignore storage errors
+          }
+        }
+
+        function clearScheduledPolls() {
+          while (scheduledTimers.length > 0) {
+            clearTimeout(scheduledTimers.pop());
+          }
+        }
+
+        function schedulePoll(delayMs) {
+          var id = setTimeout(function () {
+            scheduledTimers = scheduledTimers.filter(function (t) {
+              return t !== id;
+            });
+            fetchMessages(false);
+          }, delayMs);
+          scheduledTimers.push(id);
+        }
+
+        function showNotice(text, type, autoHideMs) {
+          if (noticeTimer) {
+            clearTimeout(noticeTimer);
+            noticeTimer = null;
+          }
+          noticeText.textContent = text;
+          noticeBar.className = 'notice is-visible is-' + (type || 'info');
+          if (autoHideMs) {
+            noticeTimer = setTimeout(function () {
+              hideNotice();
+            }, autoHideMs);
+          }
+        }
+
+        function hideNotice() {
+          if (noticeTimer) {
+            clearTimeout(noticeTimer);
+            noticeTimer = null;
+          }
+          noticeBar.className = 'notice';
+          noticeText.textContent = '';
+        }
+
+        function updateHeaderRepo() {
+          var settings = readSettings();
+          repoLabel.textContent = settings ? settings.user + '/' + settings.repo : 'Not configured';
+        }
+
+        function openSetupModal(prefill) {
+          setupError.textContent = '';
+          setupError.className = 'modal-error';
+          if (prefill) {
+            ghUserInput.value = prefill.user || '';
+            ghRepoInput.value = prefill.repo || '';
+            ghPatInput.value = prefill.pat || '';
+          } else {
+            ghUserInput.value = '';
+            ghRepoInput.value = '';
+            ghPatInput.value = '';
+          }
+          setupModal.classList.add('is-open');
+          setTimeout(function () {
+            ghUserInput.focus();
+          }, 0);
+        }
+
+        function closeSetupModal() {
+          setupModal.classList.remove('is-open');
+        }
+
+        function isValidGhName(value) {
+          return /^[A-Za-z0-9_.-]+$/.test(value);
+        }
+
+        function hashColor(name) {
+          var str = String(name || '');
+          var hash = 0;
+          for (var i = 0; i < str.length; i++) {
+            hash = (hash * 31 + str.charCodeAt(i)) | 0;
+          }
+          return AVATAR_COLORS[Math.abs(hash) % AVATAR_COLORS.length];
+        }
+
+        function formatTimestamp(isoString) {
+          if (!isoString) return '';
+          var date = new Date(isoString);
+          if (Number.isNaN(date.getTime())) return '';
+          var now = new Date();
+          var sameDay =
+            date.getFullYear() === now.getFullYear() &&
+            date.getMonth() === now.getMonth() &&
+            date.getDate() === now.getDate();
+
+          var timeStr = date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+          if (sameDay) {
+            return 'Today at ' + timeStr;
+          }
+          return date.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' ' + timeStr;
+        }
+
+        function formatShortTime(isoString) {
+          if (!isoString) return '';
+          var date = new Date(isoString);
+          if (Number.isNaN(date.getTime())) return '';
+          return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        }
+
+        function isNearBottom() {
+          var threshold = 96;
+          return messageList.scrollHeight - messageList.scrollTop - messageList.clientHeight <= threshold;
+        }
+
+        function scrollToBottom() {
+          messageList.scrollTop = messageList.scrollHeight;
+        }
+
+        function renderEmpty(title, description) {
+          messageList.innerHTML = '';
+          var wrapper = document.createElement('div');
+          wrapper.className = 'empty-state';
+          var heading = document.createElement('h2');
+          heading.textContent = title;
+          var body = document.createElement('p');
+          body.textContent = description;
+          wrapper.appendChild(heading);
+          wrapper.appendChild(body);
+          messageList.appendChild(wrapper);
+        }
+
+        function renderMessages(messages, forceScroll) {
+          var shouldScroll = forceScroll || !hasLoadedOnce || isNearBottom();
+          var fragment = document.createDocumentFragment();
+
+          if (!Array.isArray(messages) || messages.length === 0) {
+            renderEmpty(
+              'No messages yet',
+              'Click Refresh to run fetch.yml or send a message below to populate messages.json.'
+            );
+            hasLoadedOnce = true;
+            return;
+          }
+
+          var prevAuthor = null;
+          var prevTimeMs = 0;
+
+          for (var i = 0; i < messages.length; i++) {
+            var item = messages[i] || {};
+            var author = typeof item.author === 'string' && item.author.trim() ? item.author : 'unknown';
+            var content = typeof item.content === 'string' ? item.content : '';
+            var rawTime = typeof item.time === 'string' ? item.time : '';
+            var parsedTime = rawTime ? new Date(rawTime).getTime() : NaN;
+            var isGrouped =
+              prevAuthor === author &&
+              !Number.isNaN(parsedTime) &&
+              prevTimeMs > 0 &&
+              parsedTime - prevTimeMs >= 0 &&
+              parsedTime - prevTimeMs <= 5 * 60 * 1000;
+
+            var row = document.createElement('div');
+            row.className = 'msg ' + (isGrouped ? 'is-grouped' : 'msg-new-group');
+            if (item.id) {
+              row.dataset.id = String(item.id);
+            }
+
+            if (isGrouped) {
+              var spacer = document.createElement('div');
+              spacer.className = 'avatar-spacer';
+              spacer.textContent = formatShortTime(rawTime);
+              row.appendChild(spacer);
+            } else {
+              var avatar = document.createElement('div');
+              avatar.className = 'avatar';
+              avatar.style.backgroundColor = hashColor(author);
+              avatar.textContent = author.charAt(0).toUpperCase();
+              row.appendChild(avatar);
+            }
+
+            var body = document.createElement('div');
+            body.className = 'msg-body';
+
+            if (!isGrouped) {
+              var header = document.createElement('div');
+              header.className = 'msg-header';
+
+              var authorEl = document.createElement('span');
+              authorEl.className = 'msg-author';
+              authorEl.textContent = author;
+              header.appendChild(authorEl);
+
+              if (rawTime) {
+                var timeEl = document.createElement('time');
+                timeEl.className = 'msg-time';
+                timeEl.dateTime = rawTime;
+                timeEl.title = rawTime;
+                timeEl.textContent = formatTimestamp(rawTime);
+                header.appendChild(timeEl);
+              }
+
+              body.appendChild(header);
+            }
+
+            var contentEl = document.createElement('div');
+            if (content.length > 0) {
+              contentEl.className = 'msg-content';
+              contentEl.textContent = content;
+            } else {
+              contentEl.className = 'msg-content msg-content-empty';
+              contentEl.textContent = '[empty message or attachment]';
+            }
+            body.appendChild(contentEl);
+
+            row.appendChild(body);
+            fragment.appendChild(row);
+
+            prevAuthor = author;
+            prevTimeMs = !Number.isNaN(parsedTime) ? parsedTime : 0;
+          }
+
+          messageList.innerHTML = '';
+          messageList.appendChild(fragment);
+          hasLoadedOnce = true;
+
+          if (shouldScroll) {
+            scrollToBottom();
+          }
+        }
+
+        function fetchMessages(forceScroll) {
+          var url = 'messages.json?t=' + Date.now();
+          return fetch(url, { cache: 'no-store' })
+            .then(function (response) {
+              if (response.status === 404) {
+                return [];
+              }
+              if (!response.ok) {
+                throw new Error('Failed to load messages.json (HTTP ' + response.status + ')');
+              }
+              return response.json();
+            })
+            .then(function (data) {
+              var normalized = Array.isArray(data) ? data : [];
+              var payloadKey = JSON.stringify(normalized);
+              var nowLabel = new Date().toLocaleTimeString([], {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+              });
+              syncText.textContent = 'Last checked ' + nowLabel + ' · auto-syncs every 15s';
+
+              if (payloadKey !== lastPayloadKey || !hasLoadedOnce) {
+                lastPayloadKey = payloadKey;
+                renderMessages(normalized, forceScroll);
+              }
+            })
+            .catch(function (err) {
+              syncText.textContent = 'Unable to load messages.json';
+              if (!hasLoadedOnce) {
+                renderEmpty(
+                  'Waiting for messages.json',
+                  'Could not load messages.json yet. Run the Fetch Messages workflow or click Refresh.'
+                );
+              }
+              showNotice(err.message || 'Could not load messages.json.', 'error');
+            });
+        }
+
+        function dispatchWorkflow(workflowFile, inputs) {
+          var settings = readSettings();
+          if (!settings) {
+            openSetupModal();
+            return Promise.reject(new Error('Please configure your GitHub settings first.'));
+          }
+
+          var endpoint =
+            'https://api.github.com/repos/' +
+            encodeURIComponent(settings.user) +
+            '/' +
+            encodeURIComponent(settings.repo) +
+            '/actions/workflows/' +
+            encodeURIComponent(workflowFile) +
+            '/dispatches';
+
+          var body = { ref: DEFAULT_BRANCH };
+          if (inputs) {
+            body.inputs = inputs;
+          }
+
+          return fetch(endpoint, {
+            method: 'POST',
+            headers: {
+              Accept: 'application/vnd.github+json',
+              Authorization: 'Bearer ' + settings.pat,
+              'X-GitHub-Api-Version': '2022-11-28',
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(body),
+          }).then(function (response) {
+            if (response.ok) {
+              return;
+            }
+            return response
+              .json()
+              .catch(function () {
+                return {};
+              })
+              .then(function (payload) {
+                var detail = payload && payload.message ? ' (' + payload.message + ')' : '';
+                if (response.status === 401 || response.status === 403) {
+                  throw new Error(
+                    'GitHub rejected the token (HTTP ' +
+                      response.status +
+                      '). Verify Actions: Read and write permission' +
+                      detail
+                  );
+                }
+                if (response.status === 404) {
+                  throw new Error(
+                    'Workflow ' +
+                      workflowFile +
+                      ' or repository not found (HTTP 404). Check username, repo, and branch "' +
+                      DEFAULT_BRANCH +
+                      '".'
+                  );
+                }
+                throw new Error('GitHub API error HTTP ' + response.status + detail);
+              });
+          });
+        }
+
+        function setRefreshBusy(busy) {
+          isRefreshing = busy;
+          refreshBtn.disabled = busy;
+          refreshBtn.textContent = '';
+          if (busy) {
+            var spin = document.createElement('span');
+            spin.className = 'spinner';
+            refreshBtn.appendChild(spin);
+            refreshBtn.appendChild(document.createTextNode(' Refreshing'));
+          } else {
+            refreshBtn.textContent = 'Refresh';
+          }
+        }
+
+        function setSendBusy(busy) {
+          isSending = busy;
+          sendBtn.disabled = busy || messageInput.value.trim().length === 0;
+          sendBtn.textContent = '';
+          if (busy) {
+            var spin = document.createElement('span');
+            spin.className = 'spinner';
+            sendBtn.appendChild(spin);
+            sendBtn.appendChild(document.createTextNode(' Sending'));
+          } else {
+            sendBtn.textContent = 'Send';
+          }
+        }
+
+        function handleSend(event) {
+          event.preventDefault();
+          if (isSending) return;
+
+          var text = messageInput.value.trim();
+          if (!text) return;
+
+          if (!readSettings()) {
+            openSetupModal();
+            return;
+          }
+
+          setSendBusy(true);
+          hideNotice();
+
+          dispatchWorkflow('send.yml', { message: text })
+            .then(function () {
+              messageInput.value = '';
+              charCount.textContent = '0 / 2000';
+              showNotice('Message dispatched. Checking messages.json in 10s and 18s…', 'success', 10000);
+              schedulePoll(10000);
+              schedulePoll(18000);
+            })
+            .catch(function (err) {
+              showNotice(err.message || 'Failed to dispatch send.yml.', 'error');
+            })
+            .finally(function () {
+              setSendBusy(false);
+              messageInput.focus();
+            });
+        }
+
+        function handleRefresh() {
+          if (isRefreshing) return;
+          if (!readSettings()) {
+            openSetupModal();
+            return;
+          }
+
+          setRefreshBusy(true);
+          hideNotice();
+
+          dispatchWorkflow('fetch.yml')
+            .then(function () {
+              showNotice('Refresh dispatched. Checking messages.json in 10s…', 'info', 10000);
+              schedulePoll(10000);
+            })
+            .catch(function (err) {
+              showNotice(err.message || 'Failed to dispatch fetch.yml.', 'error');
+            })
+            .finally(function () {
+              setRefreshBusy(false);
+            });
+        }
+
+        function handleSetupSubmit(event) {
+          event.preventDefault();
+          var user = ghUserInput.value.trim();
+          var repo = ghRepoInput.value.trim();
+          var pat = ghPatInput.value.trim();
+
+          if (!user || !isValidGhName(user)) {
+            setupError.textContent = 'Enter a valid GitHub username (letters, numbers, -, _, .).';
+            setupError.className = 'modal-error is-visible';
+            return;
+          }
+
+          if (!repo || !isValidGhName(repo)) {
+            setupError.textContent = 'Enter a valid repository name (letters, numbers, -, _, .).';
+            setupError.className = 'modal-error is-visible';
+            return;
+          }
+
+          if (!pat) {
+            setupError.textContent = 'Enter a Fine-Grained GitHub Personal Access Token.';
+            setupError.className = 'modal-error is-visible';
+            return;
+          }
+
+          saveSettings(user, repo, pat);
+          updateHeaderRepo();
+          closeSetupModal();
+          showNotice('Settings saved in localStorage.', 'success', 4000);
+          fetchMessages(true);
+        }
+
+        function handleReset() {
+          clearScheduledPolls();
+          clearSettings();
+          hideNotice();
+          updateHeaderRepo();
+          openSetupModal(null);
+        }
+
+        messageInput.addEventListener('input', function () {
+          charCount.textContent = messageInput.value.length + ' / 2000';
+          if (!isSending) {
+            sendBtn.disabled = messageInput.value.trim().length === 0;
+          }
+        });
+
+        messageInput.addEventListener('keydown', function (event) {
+          if (event.key === 'Enter' && !event.shiftKey) {
+            event.preventDefault();
+            sendForm.requestSubmit();
+          }
+        });
+
+        sendForm.addEventListener('submit', handleSend);
+        refreshBtn.addEventListener('click', handleRefresh);
+        resetBtn.addEventListener('click', handleReset);
+        noticeClose.addEventListener('click', hideNotice);
+        setupForm.addEventListener('submit', handleSetupSubmit);
+
+        // Initialize state
+        sendBtn.disabled = true;
+        updateHeaderRepo();
+        if (!readSettings()) {
+          openSetupModal(null);
+        }
+
+        fetchMessages(true);
+        setInterval(function () {
+          fetchMessages(false);
+        }, POLL_INTERVAL_MS);
+      })();
+    </script>
+  </body>
+</html>
