@@ -1,47 +1,5 @@
 [
   {
-    "id": "1584018641006100602",
-    "author": "thatlemongamer",
-    "content": "it's not important anyways",
-    "time": "2026-12-20T01:24:33.659000+00:00"
-  },
-  {
-    "id": "1584018648648126517",
-    "author": "omnix7_______",
-    "content": "yea ill close your pr, ill rename the files myself, and you have to merge asap",
-    "time": "2026-12-20T01:24:35.481000+00:00"
-  },
-  {
-    "id": "1584018717938028666",
-    "author": "omnix7_______",
-    "content": "it's semi-impoirtant for what im doing",
-    "time": "2026-12-20T01:24:52.001000+00:00"
-  },
-  {
-    "id": "1584018749420339212",
-    "author": "thatlemongamer",
-    "content": "huh ok",
-    "time": "2026-12-20T01:24:59.507000+00:00"
-  },
-  {
-    "id": "1584018776322744372",
-    "author": "thatlemongamer",
-    "content": "so you want me to fix it?",
-    "time": "2026-12-20T01:25:05.921000+00:00"
-  },
-  {
-    "id": "1584019385675423815",
-    "author": "omnix7_______",
-    "content": "<@1162957555941785620> merge this like right now\nhttps://github.com/Arrow-programming/KACP-Alternative-WIP/pull/82",
-    "time": "2026-12-20T01:27:31.202000+00:00"
-  },
-  {
-    "id": "1584031963012931697",
-    "author": "legend_of_teumessian",
-    "content": "Thanks to xSolarix (the person who wants the discord bot), QC (wrote a 300 line CSS patch to make this work), and I (made xSolarixs code work with a larger than normal path). We now have multi-tab editing for using multiple files:",
-    "time": "2026-12-20T02:17:29.873000+00:00"
-  },
-  {
     "id": "1584032014250811435",
     "author": "legend_of_teumessian",
     "content": "",
@@ -178,5 +136,47 @@
     "author": "debugranger",
     "content": "just lots of conflicts",
     "time": "2026-12-20T03:51:05.169000+00:00"
+  },
+  {
+    "id": "1584070414403903732",
+    "author": "classicnoah",
+    "content": "Oh man a bunch more stuff just happened while I was at work lol",
+    "time": "2026-12-20T04:50:17.399000+00:00"
+  },
+  {
+    "id": "1584070453725761637",
+    "author": "classicnoah",
+    "content": "I can't keep up 😭",
+    "time": "2026-12-20T04:50:26.774000+00:00"
+  },
+  {
+    "id": "1584070595010756753",
+    "author": "classicnoah",
+    "content": "Did anyone do anything massive with the CSS? I've been working on making the site responsive so I just wanna make sure I don't break any CSS",
+    "time": "2026-12-20T04:51:00.459000+00:00"
+  },
+  {
+    "id": "1584076449529200835",
+    "author": "classicnoah",
+    "content": "Well gotta fix this dark mode thing now lol",
+    "time": "2026-12-20T05:14:16.285000+00:00"
+  },
+  {
+    "id": "1584076474346897520",
+    "author": "classicnoah",
+    "content": "Only when you hover",
+    "time": "2026-12-20T05:14:22.202000+00:00"
+  },
+  {
+    "id": "1584076665594716251",
+    "author": "classicnoah",
+    "content": "Wait what 😭",
+    "time": "2026-12-20T05:15:07.799000+00:00"
+  },
+  {
+    "id": "1584076695407960067",
+    "author": "classicnoah",
+    "content": "I thought I fixed that 😭",
+    "time": "2026-12-20T05:15:14.907000+00:00"
   }
 ]
