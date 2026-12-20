@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584270405328314450",
-    "author": "qbitcat",
-    "content": "Is there an error in the console saying like \"network error\" CORS something",
-    "time": "2026-12-20T18:04:58.951000+00:00"
-  },
-  {
     "id": "1584270476711301233",
     "author": "thatlemongamer",
     "content": "no",
@@ -178,5 +172,11 @@
     "author": "goose_26613",
     "content": "Yes",
     "time": "2026-12-20T18:54:06.922000+00:00"
+  },
+  {
+    "id": "1584291111680221407",
+    "author": ".theginger",
+    "content": "Reviewing it now.",
+    "time": "2026-12-20T19:27:15.730000+00:00"
   }
 ]
