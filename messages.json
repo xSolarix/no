@@ -1,182 +1,182 @@
 [
   {
-    "id": "1584070414403903732",
-    "author": "classicnoah",
-    "content": "Oh man a bunch more stuff just happened while I was at work lol",
-    "time": "2026-12-20T04:50:17.399000+00:00"
-  },
-  {
-    "id": "1584070453725761637",
-    "author": "classicnoah",
-    "content": "I can't keep up 😭",
-    "time": "2026-12-20T04:50:26.774000+00:00"
-  },
-  {
-    "id": "1584070595010756753",
-    "author": "classicnoah",
-    "content": "Did anyone do anything massive with the CSS? I've been working on making the site responsive so I just wanna make sure I don't break any CSS",
-    "time": "2026-12-20T04:51:00.459000+00:00"
-  },
-  {
-    "id": "1584076449529200835",
-    "author": "classicnoah",
-    "content": "Well gotta fix this dark mode thing now lol",
-    "time": "2026-12-20T05:14:16.285000+00:00"
-  },
-  {
-    "id": "1584076474346897520",
-    "author": "classicnoah",
-    "content": "Only when you hover",
-    "time": "2026-12-20T05:14:22.202000+00:00"
-  },
-  {
-    "id": "1584076665594716251",
-    "author": "classicnoah",
-    "content": "Wait what 😭",
-    "time": "2026-12-20T05:15:07.799000+00:00"
-  },
-  {
-    "id": "1584076695407960067",
-    "author": "classicnoah",
-    "content": "I thought I fixed that 😭",
-    "time": "2026-12-20T05:15:14.907000+00:00"
-  },
-  {
-    "id": "1584085743587041341",
-    "author": "classicnoah",
-    "content": "I've done like 7 lines of code cause I got distracted",
-    "time": "2026-12-20T05:51:12.161000+00:00"
-  },
-  {
-    "id": "1584085833198076056",
-    "author": "classicnoah",
-    "content": "Welp, time to finish this... uh... monday LOL",
-    "time": "2026-12-20T05:51:33.526000+00:00"
-  },
-  {
-    "id": "1584085989813395548",
-    "author": "classicnoah",
-    "content": "I'll be at work, then watching avengers doomsday",
-    "time": "2026-12-20T05:52:10.866000+00:00"
-  },
-  {
-    "id": "1584101925874434112",
-    "author": "tyrant_tx",
-    "content": "Here is login css now",
-    "time": "2026-12-20T06:55:30.319000+00:00"
-  },
-  {
-    "id": "1584101931603861605",
-    "author": "tyrant_tx",
-    "content": "",
-    "time": "2026-12-20T06:55:31.685000+00:00"
-  },
-  {
-    "id": "1584102189255888957",
-    "author": "tyrant_tx",
-    "content": "it looks a lot better imo (not that I think it is perfect by any means) but I did get lazy so there is only dark mod styled css",
-    "time": "2026-12-20T06:56:33.114000+00:00"
-  },
-  {
-    "id": "1584102261351649375",
-    "author": "1day6bananas",
-    "content": "Looks great",
-    "time": "2026-12-20T06:56:50.303000+00:00"
-  },
-  {
-    "id": "1584111241012711455",
-    "author": "justasidequestnpc",
-    "content": "",
-    "time": "2026-12-20T07:32:31.221000+00:00"
-  },
-  {
-    "id": "1584111245059956737",
-    "author": "justasidequestnpc",
-    "content": "ok i need to go sleep pretty soon but i'm going to bump this in the hope that i wake up and someone's fixed it",
-    "time": "2026-12-20T07:32:32.186000+00:00"
-  },
-  {
-    "id": "1584183488880574547",
+    "id": "1584270405328314450",
     "author": "qbitcat",
-    "content": "When someone gets online, anyone want to help test some contributor features?",
-    "time": "2026-12-20T12:19:36.455000+00:00"
+    "content": "Is there an error in the console saying like \"network error\" CORS something",
+    "time": "2026-12-20T18:04:58.951000+00:00"
   },
   {
-    "id": "1584199658522288303",
-    "author": "goose_26613",
-    "content": "me",
-    "time": "2026-12-20T13:23:51.598000+00:00"
-  },
-  {
-    "id": "1584199788293791805",
-    "author": "qbitcat",
-    "content": "Give me a sec to finish something and then we can test",
-    "time": "2026-12-20T13:24:22.538000+00:00"
-  },
-  {
-    "id": "1584199810209161389",
-    "author": "goose_26613",
-    "content": "🫡",
-    "time": "2026-12-20T13:24:27.763000+00:00"
-  },
-  {
-    "id": "1584200000575901709",
-    "author": "qbitcat",
-    "content": "<@499244799518441473> I added a console UI in the console branch if you want to add functionality there. Then we can merge it to main when that's done",
-    "time": "2026-12-20T13:25:13.150000+00:00"
-  },
-  {
-    "id": "1584200902464634882",
-    "author": "qbitcat",
-    "content": "<@1582859019020669173> Are you able to switch to the collaboration branch in vs code, cause that's where the changes are",
-    "time": "2026-12-20T13:28:48.177000+00:00"
-  },
-  {
-    "id": "1584202638998642769",
-    "author": "goose_26613",
-    "content": "Yes, I'll be able to in ~30-45 minutes tho, something just came up, sorry for short notice.",
-    "time": "2026-12-20T13:35:42.199000+00:00"
-  },
-  {
-    "id": "1584203213576609914",
-    "author": "qbitcat",
-    "content": "It's fine. There's actually not to much to test rn because I'm waiting for feedback from other devs as to what features to add",
-    "time": "2026-12-20T13:37:59.189000+00:00"
-  },
-  {
-    "id": "1584216124856213547",
+    "id": "1584270476711301233",
     "author": "thatlemongamer",
-    "content": "much better. expand the height so it's less compact, though.",
-    "time": "2026-12-20T14:29:17.478000+00:00"
+    "content": "no",
+    "time": "2026-12-20T18:05:15.970000+00:00"
   },
   {
-    "id": "1584216349805256875",
+    "id": "1584270562270646484",
+    "author": "thatlemongamer",
+    "content": "I just got back from working on something else",
+    "time": "2026-12-20T18:05:36.369000+00:00"
+  },
+  {
+    "id": "1584270616750596298",
+    "author": "qbitcat",
+    "content": "is this for a project?",
+    "time": "2026-12-20T18:05:49.358000+00:00"
+  },
+  {
+    "id": "1584270626825306173",
+    "author": "qbitcat",
+    "content": "or a page?",
+    "time": "2026-12-20T18:05:51.760000+00:00"
+  },
+  {
+    "id": "1584271395070677164",
+    "author": "thatlemongamer",
+    "content": "any project I click on has that same error",
+    "time": "2026-12-20T18:08:54.924000+00:00"
+  },
+  {
+    "id": "1584271551782588417",
+    "author": "qbitcat",
+    "content": "Hmm okay clover is working so it's probably not a database thing",
+    "time": "2026-12-20T18:09:32.287000+00:00"
+  },
+  {
+    "id": "1584271810554368173",
+    "author": "thatlemongamer",
+    "content": "ok wait it's not all of them",
+    "time": "2026-12-20T18:10:33.983000+00:00"
+  },
+  {
+    "id": "1584271816166346833",
+    "author": "thatlemongamer",
+    "content": "it's just PJS",
+    "time": "2026-12-20T18:10:35.321000+00:00"
+  },
+  {
+    "id": "1584274680632582278",
+    "author": "thatlemongamer",
+    "content": "<@1326968964533981275> can I get mod on-site?",
+    "time": "2026-12-20T18:21:58.263000+00:00"
+  },
+  {
+    "id": "1584274720784781353",
+    "author": "thatlemongamer",
+    "content": "I need it to continue working on moderation",
+    "time": "2026-12-20T18:22:07.836000+00:00"
+  },
+  {
+    "id": "1584274852481859665",
+    "author": "qbitcat",
+    "content": "If I can figure out how to add you",
+    "time": "2026-12-20T18:22:39.235000+00:00"
+  },
+  {
+    "id": "1584274903434264759",
+    "author": "thatlemongamer",
+    "content": "gaminglemonss",
+    "time": "2026-12-20T18:22:51.383000+00:00"
+  },
+  {
+    "id": "1584275439512191067",
+    "author": "qbitcat",
+    "content": "Try now",
+    "time": "2026-12-20T18:24:59.194000+00:00"
+  },
+  {
+    "id": "1584275595834040424",
+    "author": "qbitcat",
+    "content": "I added you to the project_moderators table, but idk if there's more to it than that",
+    "time": "2026-12-20T18:25:36.464000+00:00"
+  },
+  {
+    "id": "1584275610262446292",
+    "author": "thatlemongamer",
+    "content": "nope",
+    "time": "2026-12-20T18:25:39.904000+00:00"
+  },
+  {
+    "id": "1584275643690909747",
+    "author": "qbitcat",
+    "content": "hmm",
+    "time": "2026-12-20T18:25:47.874000+00:00"
+  },
+  {
+    "id": "1584275667024093346",
+    "author": "thatlemongamer",
+    "content": "it's just returning an empty array as data",
+    "time": "2026-12-20T18:25:53.437000+00:00"
+  },
+  {
+    "id": "1584275713412829198",
+    "author": "qbitcat",
+    "content": "what is?",
+    "time": "2026-12-20T18:26:04.497000+00:00"
+  },
+  {
+    "id": "1584275752508071997",
+    "author": "thatlemongamer",
+    "content": "when I fetch from reports table",
+    "time": "2026-12-20T18:26:13.818000+00:00"
+  },
+  {
+    "id": "1584275846045114411",
+    "author": "thatlemongamer",
+    "content": "```const testFetch = async () => {\n        const { data, error } = await supabase.from('reports').select(\"*\");\n        console.log(\"current reports:\", { data, error });\n    };\n    testFetch();```",
+    "time": "2026-12-20T18:26:36.119000+00:00"
+  },
+  {
+    "id": "1584275881571131587",
+    "author": "thatlemongamer",
+    "content": "`6:25:32 PM [vite] (client) [console.log] current reports: { data: [], error: null } (x8)`",
+    "time": "2026-12-20T18:26:44.589000+00:00"
+  },
+  {
+    "id": "1584275940035399783",
+    "author": "qbitcat",
+    "content": "I think because the rls depends on a role as \"mod\" while it should have \"moderator\"",
+    "time": "2026-12-20T18:26:58.528000+00:00"
+  },
+  {
+    "id": "1584276025192222732",
+    "author": "qbitcat",
+    "content": "Oh but you're relying on just the profile table",
+    "time": "2026-12-20T18:27:18.831000+00:00"
+  },
+  {
+    "id": "1584276102489182321",
+    "author": "qbitcat",
+    "content": "nvm then let me change your role there",
+    "time": "2026-12-20T18:27:37.260000+00:00"
+  },
+  {
+    "id": "1584276587082424411",
+    "author": "qbitcat",
+    "content": "<@1162957555941785620> is it working now? Your role is now \"mod\"",
+    "time": "2026-12-20T18:29:32.796000+00:00"
+  },
+  {
+    "id": "1584276944545915142",
+    "author": "thatlemongamer",
+    "content": "yep! thanks!",
+    "time": "2026-12-20T18:30:58.022000+00:00"
+  },
+  {
+    "id": "1584277007007490269",
+    "author": "qbitcat",
+    "content": "Great!",
+    "time": "2026-12-20T18:31:12.914000+00:00"
+  },
+  {
+    "id": "1584279066708545670",
+    "author": "thatlemongamer",
+    "content": "are we just using svgs for icons?",
+    "time": "2026-12-20T18:39:23.985000+00:00"
+  },
+  {
+    "id": "1584282770015002825",
     "author": "goose_26613",
-    "content": "Ready.",
-    "time": "2026-12-20T14:30:11.110000+00:00"
-  },
-  {
-    "id": "1584217985831149690",
-    "author": "thatlemongamer",
-    "content": "anyone who was doing the dropdown menus for the gallery should watch this",
-    "time": "2026-12-20T14:36:41.169000+00:00"
-  },
-  {
-    "id": "1584217988066705612",
-    "author": "thatlemongamer",
-    "content": "https://www.youtube.com/watch?v=op4YGYoD36o",
-    "time": "2026-12-20T14:36:41.702000+00:00"
-  },
-  {
-    "id": "1584218012033224735",
-    "author": "thatlemongamer",
-    "content": "<@1497621722952630402>",
-    "time": "2026-12-20T14:36:47.416000+00:00"
-  },
-  {
-    "id": "1584225903855145154",
-    "author": "debugranger",
-    "content": "<@1005224310983634985> From your PR it doesn't seem to recognize my subscribers?",
-    "time": "2026-12-20T15:08:08.973000+00:00"
+    "content": "Yes",
+    "time": "2026-12-20T18:54:06.922000+00:00"
   }
 ]
