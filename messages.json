@@ -1,59 +1,5 @@
 [
   {
-    "id": "1584032014250811435",
-    "author": "legend_of_teumessian",
-    "content": "",
-    "time": "2026-12-20T02:17:42.089000+00:00"
-  },
-  {
-    "id": "1584032090016583820",
-    "author": "qbitcat",
-    "content": "lowkey forgot about darkmode 😭",
-    "time": "2026-12-20T02:18:00.153000+00:00"
-  },
-  {
-    "id": "1584032114913841373",
-    "author": "legend_of_teumessian",
-    "content": "Yeah xD",
-    "time": "2026-12-20T02:18:06.089000+00:00"
-  },
-  {
-    "id": "1584032126347517954",
-    "author": "legend_of_teumessian",
-    "content": "Just realized",
-    "time": "2026-12-20T02:18:08.815000+00:00"
-  },
-  {
-    "id": "1584032206160920787",
-    "author": "qbitcat",
-    "content": "we should make it default to light mode I think lol",
-    "time": "2026-12-20T02:18:27.844000+00:00"
-  },
-  {
-    "id": "1584032226100777083",
-    "author": "legend_of_teumessian",
-    "content": "Facts",
-    "time": "2026-12-20T02:18:32.598000+00:00"
-  },
-  {
-    "id": "1584032312901894216",
-    "author": "rollinontheboard",
-    "content": "Light mode are always greater",
-    "time": "2026-12-20T02:18:53.293000+00:00"
-  },
-  {
-    "id": "1584032327150084150",
-    "author": "rollinontheboard",
-    "content": "I use light mode for everything",
-    "time": "2026-12-20T02:18:56.690000+00:00"
-  },
-  {
-    "id": "1584032376730812462",
-    "author": "legend_of_teumessian",
-    "content": "But not discord",
-    "time": "2026-12-20T02:19:08.511000+00:00"
-  },
-  {
     "id": "1584032411950522471",
     "author": "rollinontheboard",
     "content": "I use light mode on Discord",
@@ -178,5 +124,59 @@
     "author": "classicnoah",
     "content": "I thought I fixed that 😭",
     "time": "2026-12-20T05:15:14.907000+00:00"
+  },
+  {
+    "id": "1584085743587041341",
+    "author": "classicnoah",
+    "content": "I've done like 7 lines of code cause I got distracted",
+    "time": "2026-12-20T05:51:12.161000+00:00"
+  },
+  {
+    "id": "1584085833198076056",
+    "author": "classicnoah",
+    "content": "Welp, time to finish this... uh... monday LOL",
+    "time": "2026-12-20T05:51:33.526000+00:00"
+  },
+  {
+    "id": "1584085989813395548",
+    "author": "classicnoah",
+    "content": "I'll be at work, then watching avengers doomsday",
+    "time": "2026-12-20T05:52:10.866000+00:00"
+  },
+  {
+    "id": "1584101925874434112",
+    "author": "tyrant_tx",
+    "content": "Here is login css now",
+    "time": "2026-12-20T06:55:30.319000+00:00"
+  },
+  {
+    "id": "1584101931603861605",
+    "author": "tyrant_tx",
+    "content": "",
+    "time": "2026-12-20T06:55:31.685000+00:00"
+  },
+  {
+    "id": "1584102189255888957",
+    "author": "tyrant_tx",
+    "content": "it looks a lot better imo (not that I think it is perfect by any means) but I did get lazy so there is only dark mod styled css",
+    "time": "2026-12-20T06:56:33.114000+00:00"
+  },
+  {
+    "id": "1584102261351649375",
+    "author": "1day6bananas",
+    "content": "Looks great",
+    "time": "2026-12-20T06:56:50.303000+00:00"
+  },
+  {
+    "id": "1584111241012711455",
+    "author": "justasidequestnpc",
+    "content": "",
+    "time": "2026-12-20T07:32:31.221000+00:00"
+  },
+  {
+    "id": "1584111245059956737",
+    "author": "justasidequestnpc",
+    "content": "ok i need to go sleep pretty soon but i'm going to bump this in the hope that i wake up and someone's fixed it",
+    "time": "2026-12-20T07:32:32.186000+00:00"
   }
 ]
