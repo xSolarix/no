@@ -1,182 +1,182 @@
 [
   {
-    "id": "1584270476711301233",
-    "author": "thatlemongamer",
-    "content": "no",
-    "time": "2026-12-20T18:05:15.970000+00:00"
+    "id": "1584322301984252107",
+    "author": "legend_of_teumessian",
+    "content": "because you need the public keys to run the dev server",
+    "time": "2026-12-20T21:31:12.078000+00:00"
   },
   {
-    "id": "1584270562270646484",
-    "author": "thatlemongamer",
-    "content": "I just got back from working on something else",
-    "time": "2026-12-20T18:05:36.369000+00:00"
+    "id": "1584322306778333367",
+    "author": "omnix7_______",
+    "content": "the supabase",
+    "time": "2026-12-20T21:31:13.221000+00:00"
   },
   {
-    "id": "1584270616750596298",
-    "author": "qbitcat",
-    "content": "is this for a project?",
-    "time": "2026-12-20T18:05:49.358000+00:00"
-  },
-  {
-    "id": "1584270626825306173",
-    "author": "qbitcat",
-    "content": "or a page?",
-    "time": "2026-12-20T18:05:51.760000+00:00"
-  },
-  {
-    "id": "1584271395070677164",
-    "author": "thatlemongamer",
-    "content": "any project I click on has that same error",
-    "time": "2026-12-20T18:08:54.924000+00:00"
-  },
-  {
-    "id": "1584271551782588417",
-    "author": "qbitcat",
-    "content": "Hmm okay clover is working so it's probably not a database thing",
-    "time": "2026-12-20T18:09:32.287000+00:00"
-  },
-  {
-    "id": "1584271810554368173",
-    "author": "thatlemongamer",
-    "content": "ok wait it's not all of them",
-    "time": "2026-12-20T18:10:33.983000+00:00"
-  },
-  {
-    "id": "1584271816166346833",
-    "author": "thatlemongamer",
-    "content": "it's just PJS",
-    "time": "2026-12-20T18:10:35.321000+00:00"
-  },
-  {
-    "id": "1584274680632582278",
-    "author": "thatlemongamer",
-    "content": "<@1326968964533981275> can I get mod on-site?",
-    "time": "2026-12-20T18:21:58.263000+00:00"
-  },
-  {
-    "id": "1584274720784781353",
-    "author": "thatlemongamer",
-    "content": "I need it to continue working on moderation",
-    "time": "2026-12-20T18:22:07.836000+00:00"
-  },
-  {
-    "id": "1584274852481859665",
-    "author": "qbitcat",
-    "content": "If I can figure out how to add you",
-    "time": "2026-12-20T18:22:39.235000+00:00"
-  },
-  {
-    "id": "1584274903434264759",
-    "author": "thatlemongamer",
-    "content": "gaminglemonss",
-    "time": "2026-12-20T18:22:51.383000+00:00"
-  },
-  {
-    "id": "1584275439512191067",
-    "author": "qbitcat",
-    "content": "Try now",
-    "time": "2026-12-20T18:24:59.194000+00:00"
-  },
-  {
-    "id": "1584275595834040424",
-    "author": "qbitcat",
-    "content": "I added you to the project_moderators table, but idk if there's more to it than that",
-    "time": "2026-12-20T18:25:36.464000+00:00"
-  },
-  {
-    "id": "1584275610262446292",
-    "author": "thatlemongamer",
-    "content": "nope",
-    "time": "2026-12-20T18:25:39.904000+00:00"
-  },
-  {
-    "id": "1584275643690909747",
-    "author": "qbitcat",
-    "content": "hmm",
-    "time": "2026-12-20T18:25:47.874000+00:00"
-  },
-  {
-    "id": "1584275667024093346",
-    "author": "thatlemongamer",
-    "content": "it's just returning an empty array as data",
-    "time": "2026-12-20T18:25:53.437000+00:00"
-  },
-  {
-    "id": "1584275713412829198",
-    "author": "qbitcat",
-    "content": "what is?",
-    "time": "2026-12-20T18:26:04.497000+00:00"
-  },
-  {
-    "id": "1584275752508071997",
-    "author": "thatlemongamer",
-    "content": "when I fetch from reports table",
-    "time": "2026-12-20T18:26:13.818000+00:00"
-  },
-  {
-    "id": "1584275846045114411",
-    "author": "thatlemongamer",
-    "content": "```const testFetch = async () => {\n        const { data, error } = await supabase.from('reports').select(\"*\");\n        console.log(\"current reports:\", { data, error });\n    };\n    testFetch();```",
-    "time": "2026-12-20T18:26:36.119000+00:00"
-  },
-  {
-    "id": "1584275881571131587",
-    "author": "thatlemongamer",
-    "content": "`6:25:32 PM [vite] (client) [console.log] current reports: { data: [], error: null } (x8)`",
-    "time": "2026-12-20T18:26:44.589000+00:00"
-  },
-  {
-    "id": "1584275940035399783",
-    "author": "qbitcat",
-    "content": "I think because the rls depends on a role as \"mod\" while it should have \"moderator\"",
-    "time": "2026-12-20T18:26:58.528000+00:00"
-  },
-  {
-    "id": "1584276025192222732",
-    "author": "qbitcat",
-    "content": "Oh but you're relying on just the profile table",
-    "time": "2026-12-20T18:27:18.831000+00:00"
-  },
-  {
-    "id": "1584276102489182321",
-    "author": "qbitcat",
-    "content": "nvm then let me change your role there",
-    "time": "2026-12-20T18:27:37.260000+00:00"
-  },
-  {
-    "id": "1584276587082424411",
-    "author": "qbitcat",
-    "content": "<@1162957555941785620> is it working now? Your role is now \"mod\"",
-    "time": "2026-12-20T18:29:32.796000+00:00"
-  },
-  {
-    "id": "1584276944545915142",
-    "author": "thatlemongamer",
-    "content": "yep! thanks!",
-    "time": "2026-12-20T18:30:58.022000+00:00"
-  },
-  {
-    "id": "1584277007007490269",
-    "author": "qbitcat",
-    "content": "Great!",
-    "time": "2026-12-20T18:31:12.914000+00:00"
-  },
-  {
-    "id": "1584279066708545670",
-    "author": "thatlemongamer",
-    "content": "are we just using svgs for icons?",
-    "time": "2026-12-20T18:39:23.985000+00:00"
-  },
-  {
-    "id": "1584282770015002825",
-    "author": "goose_26613",
-    "content": "Yes",
-    "time": "2026-12-20T18:54:06.922000+00:00"
-  },
-  {
-    "id": "1584291111680221407",
+    "id": "1584322308028243999",
     "author": ".theginger",
-    "content": "Reviewing it now.",
-    "time": "2026-12-20T19:27:15.730000+00:00"
+    "content": "supplies the Supabase keys to read the database",
+    "time": "2026-12-20T21:31:13.519000+00:00"
+  },
+  {
+    "id": "1584322358825721917",
+    "author": ".theginger",
+    "content": "without them you're just new boot goofin",
+    "time": "2026-12-20T21:31:25.630000+00:00"
+  },
+  {
+    "id": "1584322373405122648",
+    "author": "omnix7_______",
+    "content": "i only know this cuz ive worked on the server 😭",
+    "time": "2026-12-20T21:31:29.106000+00:00"
+  },
+  {
+    "id": "1584322383869780048",
+    "author": ".theginger",
+    "content": "https://klipy.com/gifs/reno911-jump-2",
+    "time": "2026-12-20T21:31:31.601000+00:00"
+  },
+  {
+    "id": "1584322388244562124",
+    "author": "legend_of_teumessian",
+    "content": "Who can give the best explanation?",
+    "time": "2026-12-20T21:31:32.644000+00:00"
+  },
+  {
+    "id": "1584322424793735230",
+    "author": "legend_of_teumessian",
+    "content": "xD",
+    "time": "2026-12-20T21:31:41.358000+00:00"
+  },
+  {
+    "id": "1584322433366884454",
+    "author": "omnix7_______",
+    "content": "this is the best explanation",
+    "time": "2026-12-20T21:31:43.402000+00:00"
+  },
+  {
+    "id": "1584322455676260514",
+    "author": "legend_of_teumessian",
+    "content": "yeah",
+    "time": "2026-12-20T21:31:48.721000+00:00"
+  },
+  {
+    "id": "1584322464576442401",
+    "author": ".theginger",
+    "content": "ci",
+    "time": "2026-12-20T21:31:50.843000+00:00"
+  },
+  {
+    "id": "1584323226677551115",
+    "author": ".theginger",
+    "content": "since we're in development, those keys aren't that sensitive. you can include them in the repo, and rotate when we're at a more stable cycle.",
+    "time": "2026-12-20T21:34:52.542000+00:00"
+  },
+  {
+    "id": "1584325868157935729",
+    "author": "debugranger",
+    "content": "",
+    "time": "2026-12-20T21:45:22.320000+00:00"
+  },
+  {
+    "id": "1584325878396231681",
+    "author": "debugranger",
+    "content": "Still broken",
+    "time": "2026-12-20T21:45:24.761000+00:00"
+  },
+  {
+    "id": "1584326768427278408",
+    "author": "debugranger",
+    "content": "<@499244799518441473> we should make this comment hidden or smth\n`///renderer:pjs`",
+    "time": "2026-12-20T21:48:56.961000+00:00"
+  },
+  {
+    "id": "1584326840493936703",
+    "author": "debugranger",
+    "content": "Since it is auto changed by the drop down thingy",
+    "time": "2026-12-20T21:49:14.143000+00:00"
+  },
+  {
+    "id": "1584327094584737866",
+    "author": "thatlemongamer",
+    "content": "I think you can remove `display: grid` and put `flex` instead, for the avatar row",
+    "time": "2026-12-20T21:50:14.723000+00:00"
+  },
+  {
+    "id": "1584327189023957085",
+    "author": "justasidequestnpc",
+    "content": "let me finish with jshinting and loop protection first",
+    "time": "2026-12-20T21:50:37.239000+00:00"
+  },
+  {
+    "id": "1584327232791384217",
+    "author": "debugranger",
+    "content": "I'll probably start a new branch that I fix small things on",
+    "time": "2026-12-20T21:50:47.674000+00:00"
+  },
+  {
+    "id": "1584327276776914955",
+    "author": "debugranger",
+    "content": "yeyeye just letting ya know",
+    "time": "2026-12-20T21:50:58.161000+00:00"
+  },
+  {
+    "id": "1584327372008591603",
+    "author": "justasidequestnpc",
+    "content": "if we have a toggle then how hard would it be to just make that a boolean in the database?",
+    "time": "2026-12-20T21:51:20.866000+00:00"
+  },
+  {
+    "id": "1584329220472180848",
+    "author": "debugranger",
+    "content": "not super hard lol. I just don't want to mess up your stuff",
+    "time": "2026-12-20T21:58:41.574000+00:00"
+  },
+  {
+    "id": "1584330233287282690",
+    "author": "jade598",
+    "content": "yo <@499244799518441473> keypress in pjs isnt working",
+    "time": "2026-12-20T22:02:43.048000+00:00"
+  },
+  {
+    "id": "1584330514834133155",
+    "author": "justasidequestnpc",
+    "content": "afdsjafsdajlk everyone is getting ahead of me 😭 \ni'll fix input stuff once i get loop protection and jshint done",
+    "time": "2026-12-20T22:03:50.174000+00:00"
+  },
+  {
+    "id": "1584333173305905325",
+    "author": "justasidequestnpc",
+    "content": "ok well i work on getting loop protection added\nif anyone isn't doing anything could i convince them to try and write down what the default values for angleMode, textAlign, etc. are on ka?\ni'm guessing at least some of them are different from what pjs normally sets",
+    "time": "2026-12-20T22:14:24.003000+00:00"
+  },
+  {
+    "id": "1584334108887089175",
+    "author": "thatlemongamer",
+    "content": "on ka anglemode is degrees, textAlign is left, baseline",
+    "time": "2026-12-20T22:18:07.063000+00:00"
+  },
+  {
+    "id": "1584334144106664018",
+    "author": "debugranger",
+    "content": "<@499244799518441473> looks like only bug is `p.key = c;` should be `p.key = code;`\nperegrine fixing",
+    "time": "2026-12-20T22:18:15.460000+00:00"
+  },
+  {
+    "id": "1584334319042822245",
+    "author": "justasidequestnpc",
+    "content": "ok yeah that's my bad i typoed",
+    "time": "2026-12-20T22:18:57.168000+00:00"
+  },
+  {
+    "id": "1584334523565473865",
+    "author": "justasidequestnpc",
+    "content": "i went in and messed with things to make it pass the actual event to all of the input functions and apparently i goofed",
+    "time": "2026-12-20T22:19:45.930000+00:00"
+  },
+  {
+    "id": "1584334680042250363",
+    "author": "debugranger",
+    "content": "you're good",
+    "time": "2026-12-20T22:20:23.237000+00:00"
   }
 ]
