@@ -58,7 +58,7 @@ jobs:
           OUT_FILE="$(mktemp)"
           trap 'rm -f "${POST_RESP}" "${RAW_FILE}" "${OUT_FILE}"' EXIT
 
-          PAYLOAD="$(jq -n --arg content "${MSG_TEXT}" '{"username": "Dev15", "content": $content}')"
+          PAYLOAD="$(jq -n --arg content "${MSG_TEXT}" '{"username": "xSolarix", "content": $content}')"
 
           POST_STATUS="$(curl -sS -o "${POST_RESP}" -w '%{http_code}' \
             -X POST \
