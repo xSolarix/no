@@ -1,101 +1,5 @@
 [
   {
-    "id": "1584004970426925097",
-    "author": "rollinontheboard",
-    "content": "true OGs remember when Swanky Man had a space and the username of `ColinMichael2010`",
-    "time": "2026-12-20T00:30:14.339000+00:00"
-  },
-  {
-    "id": "1584005091306770555",
-    "author": ".mushyavocado",
-    "content": "Bros talking about swanky like some urban legend 💀",
-    "time": "2026-12-20T00:30:43.159000+00:00"
-  },
-  {
-    "id": "1584005123884195841",
-    "author": "rollinontheboard",
-    "content": "Eh, whatever",
-    "time": "2026-12-20T00:30:50.926000+00:00"
-  },
-  {
-    "id": "1584005127851999401",
-    "author": ".mushyavocado",
-    "content": "Balrighttt",
-    "time": "2026-12-20T00:30:51.872000+00:00"
-  },
-  {
-    "id": "1584005151130124289",
-    "author": "rollinontheboard",
-    "content": "Ball right",
-    "time": "2026-12-20T00:30:57.422000+00:00"
-  },
-  {
-    "id": "1584005260341420133",
-    "author": ".mushyavocado",
-    "content": "https://giphy.com/gifs/meme-nazoom-enrique-XHroGvuhnDUasQCqOr",
-    "time": "2026-12-20T00:31:23.460000+00:00"
-  },
-  {
-    "id": "1584005375806541864",
-    "author": "rollinontheboard",
-    "content": "",
-    "time": "2026-12-20T00:31:50.989000+00:00"
-  },
-  {
-    "id": "1584005422908710963",
-    "author": ".mushyavocado",
-    "content": "Get on my level",
-    "time": "2026-12-20T00:32:02.219000+00:00"
-  },
-  {
-    "id": "1584005499316215831",
-    "author": "rollinontheboard",
-    "content": "why is there \"level slider \"emoji",
-    "time": "2026-12-20T00:32:20.436000+00:00"
-  },
-  {
-    "id": "1584013598215118910",
-    "author": "thatlemongamer",
-    "content": "<@1455645686216396843> Projects are broken",
-    "time": "2026-12-20T01:04:31.364000+00:00"
-  },
-  {
-    "id": "1584013617345331301",
-    "author": "legend_of_teumessian",
-    "content": "Yep I know",
-    "time": "2026-12-20T01:04:35.925000+00:00"
-  },
-  {
-    "id": "1584013625213849651",
-    "author": "legend_of_teumessian",
-    "content": "Working on it",
-    "time": "2026-12-20T01:04:37.801000+00:00"
-  },
-  {
-    "id": "1584013700740939838",
-    "author": "legend_of_teumessian",
-    "content": "I was merging in a huge thing and everything broke",
-    "time": "2026-12-20T01:04:55.808000+00:00"
-  },
-  {
-    "id": "1584013739139530924",
-    "author": "legend_of_teumessian",
-    "content": "Because the dev didn't do what they were supposed to",
-    "time": "2026-12-20T01:05:04.963000+00:00"
-  },
-  {
-    "id": "1584013804059107449",
-    "author": "legend_of_teumessian",
-    "content": "I am effectively fixing all the bugs in their branch rn",
-    "time": "2026-12-20T01:05:20.441000+00:00"
-  },
-  {
-    "id": "1584014823933608089",
-    "author": "jakekirby_31298",
-    "content": "This isn't proof, just circumstantial evidence. However, it's not like we are prosecuting anyone, so we don't need proof. If this makes us feel like there are certain aspects of the development that are more sensitive and should be guarded with the dev role, I don't think there is any problem with that. Our project is still as open source as it gets.",
-    "time": "2026-12-20T01:09:23.598000+00:00"
-  },
-  {
     "id": "1584018270900453577",
     "author": "omnix7_______",
     "content": "<@1455645686216396843> <@1455645686216396843> <@1455645686216396843> <@1455645686216396843> <@1455645686216396843> <@1455645686216396843> <@1455645686216396843> \npr 76 wont merge no matter what i do",
@@ -178,5 +82,101 @@
     "author": "omnix7_______",
     "content": "<@1162957555941785620> merge this like right now\nhttps://github.com/Arrow-programming/KACP-Alternative-WIP/pull/82",
     "time": "2026-12-20T01:27:31.202000+00:00"
+  },
+  {
+    "id": "1584031963012931697",
+    "author": "legend_of_teumessian",
+    "content": "Thanks to xSolarix (the person who wants the discord bot), QC (wrote a 300 line CSS patch to make this work), and I (made xSolarixs code work with a larger than normal path). We now have multi-tab editing for using multiple files:",
+    "time": "2026-12-20T02:17:29.873000+00:00"
+  },
+  {
+    "id": "1584032014250811435",
+    "author": "legend_of_teumessian",
+    "content": "",
+    "time": "2026-12-20T02:17:42.089000+00:00"
+  },
+  {
+    "id": "1584032090016583820",
+    "author": "qbitcat",
+    "content": "lowkey forgot about darkmode 😭",
+    "time": "2026-12-20T02:18:00.153000+00:00"
+  },
+  {
+    "id": "1584032114913841373",
+    "author": "legend_of_teumessian",
+    "content": "Yeah xD",
+    "time": "2026-12-20T02:18:06.089000+00:00"
+  },
+  {
+    "id": "1584032126347517954",
+    "author": "legend_of_teumessian",
+    "content": "Just realized",
+    "time": "2026-12-20T02:18:08.815000+00:00"
+  },
+  {
+    "id": "1584032206160920787",
+    "author": "qbitcat",
+    "content": "we should make it default to light mode I think lol",
+    "time": "2026-12-20T02:18:27.844000+00:00"
+  },
+  {
+    "id": "1584032226100777083",
+    "author": "legend_of_teumessian",
+    "content": "Facts",
+    "time": "2026-12-20T02:18:32.598000+00:00"
+  },
+  {
+    "id": "1584032312901894216",
+    "author": "rollinontheboard",
+    "content": "Light mode are always greater",
+    "time": "2026-12-20T02:18:53.293000+00:00"
+  },
+  {
+    "id": "1584032327150084150",
+    "author": "rollinontheboard",
+    "content": "I use light mode for everything",
+    "time": "2026-12-20T02:18:56.690000+00:00"
+  },
+  {
+    "id": "1584032376730812462",
+    "author": "legend_of_teumessian",
+    "content": "But not discord",
+    "time": "2026-12-20T02:19:08.511000+00:00"
+  },
+  {
+    "id": "1584032411950522471",
+    "author": "rollinontheboard",
+    "content": "I use light mode on Discord",
+    "time": "2026-12-20T02:19:16.908000+00:00"
+  },
+  {
+    "id": "1584032437053431830",
+    "author": "kqwq",
+    "content": "no way",
+    "time": "2026-12-20T02:19:22.893000+00:00"
+  },
+  {
+    "id": "1584032487363846174",
+    "author": "rollinontheboard",
+    "content": "",
+    "time": "2026-12-20T02:19:34.888000+00:00"
+  },
+  {
+    "id": "1584032518884167723",
+    "author": "legend_of_teumessian",
+    "content": "Bro switched over to paste that screenshot",
+    "time": "2026-12-20T02:19:42.403000+00:00"
+  },
+  {
+    "id": "1584032530380890163",
+    "author": "qbitcat",
+    "content": "controversial topic",
+    "time": "2026-12-20T02:19:45.144000+00:00"
+  },
+  {
+    "id": "1584032571895848961",
+    "author": "rollinontheboard",
+    "content": "I use light mode ALL the time",
+    "time": "2026-12-20T02:19:55.042000+00:00"
   }
 ]
