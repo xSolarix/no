@@ -1,89 +1,5 @@
 [
   {
-    "id": "1584032411950522471",
-    "author": "rollinontheboard",
-    "content": "I use light mode on Discord",
-    "time": "2026-12-20T02:19:16.908000+00:00"
-  },
-  {
-    "id": "1584032437053431830",
-    "author": "kqwq",
-    "content": "no way",
-    "time": "2026-12-20T02:19:22.893000+00:00"
-  },
-  {
-    "id": "1584032487363846174",
-    "author": "rollinontheboard",
-    "content": "",
-    "time": "2026-12-20T02:19:34.888000+00:00"
-  },
-  {
-    "id": "1584032518884167723",
-    "author": "legend_of_teumessian",
-    "content": "Bro switched over to paste that screenshot",
-    "time": "2026-12-20T02:19:42.403000+00:00"
-  },
-  {
-    "id": "1584032530380890163",
-    "author": "qbitcat",
-    "content": "controversial topic",
-    "time": "2026-12-20T02:19:45.144000+00:00"
-  },
-  {
-    "id": "1584032571895848961",
-    "author": "rollinontheboard",
-    "content": "I use light mode ALL the time",
-    "time": "2026-12-20T02:19:55.042000+00:00"
-  },
-  {
-    "id": "1584041703181123707",
-    "author": ".theginger",
-    "content": "My Android/iPhone app doesn't have light mode as an option.",
-    "time": "2026-12-20T02:56:12.110000+00:00"
-  },
-  {
-    "id": "1584043778711490571",
-    "author": "debugranger",
-    "content": "No he does use light mode 😭",
-    "time": "2026-12-20T03:04:26.955000+00:00"
-  },
-  {
-    "id": "1584046920131809303",
-    "author": "thatlemongamer",
-    "content": "remove his Dev role, he's not a real one",
-    "time": "2026-12-20T03:16:55.928000+00:00"
-  },
-  {
-    "id": "1584048126552178760",
-    "author": "kqwq",
-    "content": "nahh this is discrimination based on color (of discord)",
-    "time": "2026-12-20T03:21:43.561000+00:00"
-  },
-  {
-    "id": "1584048299999109193",
-    "author": "justasidequestnpc",
-    "content": "CloverCode vs. cwalsh1223 DEI lawsuit when /s",
-    "time": "2026-12-20T03:22:24.914000+00:00"
-  },
-  {
-    "id": "1584055457989922847",
-    "author": "debugranger",
-    "content": "Updated thumbs!",
-    "time": "2026-12-20T03:50:51.512000+00:00"
-  },
-  {
-    "id": "1584055495503777884",
-    "author": "debugranger",
-    "content": "Time to pull",
-    "time": "2026-12-20T03:51:00.456000+00:00"
-  },
-  {
-    "id": "1584055515271536764",
-    "author": "debugranger",
-    "content": "just lots of conflicts",
-    "time": "2026-12-20T03:51:05.169000+00:00"
-  },
-  {
     "id": "1584070414403903732",
     "author": "classicnoah",
     "content": "Oh man a bunch more stuff just happened while I was at work lol",
@@ -178,5 +94,89 @@
     "author": "justasidequestnpc",
     "content": "ok i need to go sleep pretty soon but i'm going to bump this in the hope that i wake up and someone's fixed it",
     "time": "2026-12-20T07:32:32.186000+00:00"
+  },
+  {
+    "id": "1584183488880574547",
+    "author": "qbitcat",
+    "content": "When someone gets online, anyone want to help test some contributor features?",
+    "time": "2026-12-20T12:19:36.455000+00:00"
+  },
+  {
+    "id": "1584199658522288303",
+    "author": "goose_26613",
+    "content": "me",
+    "time": "2026-12-20T13:23:51.598000+00:00"
+  },
+  {
+    "id": "1584199788293791805",
+    "author": "qbitcat",
+    "content": "Give me a sec to finish something and then we can test",
+    "time": "2026-12-20T13:24:22.538000+00:00"
+  },
+  {
+    "id": "1584199810209161389",
+    "author": "goose_26613",
+    "content": "🫡",
+    "time": "2026-12-20T13:24:27.763000+00:00"
+  },
+  {
+    "id": "1584200000575901709",
+    "author": "qbitcat",
+    "content": "<@499244799518441473> I added a console UI in the console branch if you want to add functionality there. Then we can merge it to main when that's done",
+    "time": "2026-12-20T13:25:13.150000+00:00"
+  },
+  {
+    "id": "1584200902464634882",
+    "author": "qbitcat",
+    "content": "<@1582859019020669173> Are you able to switch to the collaboration branch in vs code, cause that's where the changes are",
+    "time": "2026-12-20T13:28:48.177000+00:00"
+  },
+  {
+    "id": "1584202638998642769",
+    "author": "goose_26613",
+    "content": "Yes, I'll be able to in ~30-45 minutes tho, something just came up, sorry for short notice.",
+    "time": "2026-12-20T13:35:42.199000+00:00"
+  },
+  {
+    "id": "1584203213576609914",
+    "author": "qbitcat",
+    "content": "It's fine. There's actually not to much to test rn because I'm waiting for feedback from other devs as to what features to add",
+    "time": "2026-12-20T13:37:59.189000+00:00"
+  },
+  {
+    "id": "1584216124856213547",
+    "author": "thatlemongamer",
+    "content": "much better. expand the height so it's less compact, though.",
+    "time": "2026-12-20T14:29:17.478000+00:00"
+  },
+  {
+    "id": "1584216349805256875",
+    "author": "goose_26613",
+    "content": "Ready.",
+    "time": "2026-12-20T14:30:11.110000+00:00"
+  },
+  {
+    "id": "1584217985831149690",
+    "author": "thatlemongamer",
+    "content": "anyone who was doing the dropdown menus for the gallery should watch this",
+    "time": "2026-12-20T14:36:41.169000+00:00"
+  },
+  {
+    "id": "1584217988066705612",
+    "author": "thatlemongamer",
+    "content": "https://www.youtube.com/watch?v=op4YGYoD36o",
+    "time": "2026-12-20T14:36:41.702000+00:00"
+  },
+  {
+    "id": "1584218012033224735",
+    "author": "thatlemongamer",
+    "content": "<@1497621722952630402>",
+    "time": "2026-12-20T14:36:47.416000+00:00"
+  },
+  {
+    "id": "1584225903855145154",
+    "author": "debugranger",
+    "content": "<@1005224310983634985> From your PR it doesn't seem to recognize my subscribers?",
+    "time": "2026-12-20T15:08:08.973000+00:00"
   }
 ]
