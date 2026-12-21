@@ -1,23 +1,5 @@
 [
   {
-    "id": "1584675877491572872",
-    "author": "xSolarix",
-    "content": "so just to be clear, none of you have had this 'failed to fetch' error for creating and looking at projects?",
-    "time": "2026-12-21T20:56:11.048000+00:00"
-  },
-  {
-    "id": "1584675957753516055",
-    "author": "xSolarix",
-    "content": "i tried multiple browsers, logged and not logged in, yet another machine works so",
-    "time": "2026-12-21T20:56:30.184000+00:00"
-  },
-  {
-    "id": "1584676040251412694",
-    "author": "omnix7_______",
-    "content": "I’ve run into that error, it’s cuz of CORS",
-    "time": "2026-12-21T20:56:49.853000+00:00"
-  },
-  {
     "id": "1584676077408616591",
     "author": "omnix7_______",
     "content": "Are you on main? What branch are u on",
@@ -178,5 +160,23 @@
     "author": "xSolarix",
     "content": "its the reason why it wasnt working for me",
     "time": "2026-12-21T21:19:09.924000+00:00"
+  },
+  {
+    "id": "1584682287180812359",
+    "author": "justasidequestnpc",
+    "content": "wait why is this a bot",
+    "time": "2026-12-21T21:21:39.237000+00:00"
+  },
+  {
+    "id": "1584682506903486568",
+    "author": "thatlemongamer",
+    "content": "he can't have discord",
+    "time": "2026-12-21T21:22:31.623000+00:00"
+  },
+  {
+    "id": "1584682574075396147",
+    "author": "thatlemongamer",
+    "content": "what wasnt working? its blocked for me but the site works just fine",
+    "time": "2026-12-21T21:22:47.638000+00:00"
   }
 ]
