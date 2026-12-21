@@ -1,41 +1,5 @@
 [
   {
-    "id": "1584650563411509401",
-    "author": "classicnoah",
-    "content": "Yeah that's the exact error I got",
-    "time": "2026-12-21T19:15:35.701000+00:00"
-  },
-  {
-    "id": "1584650604276617431",
-    "author": "omnix7_______",
-    "content": "i npm install'd before having that error",
-    "time": "2026-12-21T19:15:45.444000+00:00"
-  },
-  {
-    "id": "1584650617123766407",
-    "author": "commandrew.",
-    "content": "Still doesn't allow the site to update",
-    "time": "2026-12-21T19:15:48.507000+00:00"
-  },
-  {
-    "id": "1584650628985262234",
-    "author": "omnix7_______",
-    "content": "read the error and figure out what to do",
-    "time": "2026-12-21T19:15:51.335000+00:00"
-  },
-  {
-    "id": "1584650661218484418",
-    "author": "omnix7_______",
-    "content": "i mean thats the actual issue",
-    "time": "2026-12-21T19:15:59.020000+00:00"
-  },
-  {
-    "id": "1584650699051114589",
-    "author": "thatlemongamer",
-    "content": "maybe hard refresh idk",
-    "time": "2026-12-21T19:16:08.040000+00:00"
-  },
-  {
     "id": "1584650735440891915",
     "author": "omnix7_______",
     "content": "idk maybe the script doesnt npm install",
@@ -178,5 +142,41 @@
     "author": "jade598",
     "content": "yo",
     "time": "2026-12-21T19:53:52.757000+00:00"
+  },
+  {
+    "id": "1584660325368594605",
+    "author": "jade598",
+    "content": "he has no account",
+    "time": "2026-12-21T19:54:23.133000+00:00"
+  },
+  {
+    "id": "1584660330393374791",
+    "author": "jade598",
+    "content": "its a bot",
+    "time": "2026-12-21T19:54:24.331000+00:00"
+  },
+  {
+    "id": "1584660353797857421",
+    "author": "rollinontheboard",
+    "content": "waowza",
+    "time": "2026-12-21T19:54:29.911000+00:00"
+  },
+  {
+    "id": "1584660452640686285",
+    "author": "legend_of_teumessian",
+    "content": "Sweet! Glad we finally figured it out!",
+    "time": "2026-12-21T19:54:53.477000+00:00"
+  },
+  {
+    "id": "1584660498811457569",
+    "author": "rollinontheboard",
+    "content": "how are you doing this?",
+    "time": "2026-12-21T19:55:04.485000+00:00"
+  },
+  {
+    "id": "1584660511981830305",
+    "author": "xSolarix",
+    "content": "oh weird stuff may happen bc im not actually sending this through dc",
+    "time": "2026-12-21T19:55:07.625000+00:00"
   }
 ]
