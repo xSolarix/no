@@ -1,17 +1,5 @@
 [
   {
-    "id": "1584677365425119276",
-    "author": "legend_of_teumessian",
-    "content": "@here Who is currently working on this?",
-    "time": "2026-12-21T21:02:05.799000+00:00"
-  },
-  {
-    "id": "1584677392415465597",
-    "author": "legend_of_teumessian",
-    "content": "The site I mean",
-    "time": "2026-12-21T21:02:12.234000+00:00"
-  },
-  {
     "id": "1584677408416473299",
     "author": "thatlemongamer",
     "content": "me",
@@ -178,5 +166,17 @@
     "author": "xSolarix",
     "content": "by the way im talking about clover not discord",
     "time": "2026-12-21T21:44:34.276000+00:00"
+  },
+  {
+    "id": "1584692350234656911",
+    "author": ".theginger",
+    "content": "We stood up a quick storage server. So just did what was fast for early development. I'll configure storage.clovercode.org today",
+    "time": "2026-12-21T22:01:38.456000+00:00"
+  },
+  {
+    "id": "1584692443809448098",
+    "author": ".theginger",
+    "content": "Thats right...we didnt even have a domain when we setup the server",
+    "time": "2026-12-21T22:02:00.766000+00:00"
   }
 ]
