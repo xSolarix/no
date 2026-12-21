@@ -1,182 +1,182 @@
 [
   {
-    "id": "1584617365788950683",
-    "author": "classicnoah",
-    "content": "Cause I do have it",
-    "time": "2026-12-21T17:03:40.771000+00:00"
+    "id": "1584650146657075352",
+    "author": "commandrew.",
+    "content": "<@828807063807066112>  I think the commit you submitted earlier has broken the dev version and 'main' won't update anything with the site because of it. All the PRs after #130 (yours) haven't taken affect on the site even after 15+ minutes. Here is the error I am getting on the dev version.'",
+    "time": "2026-12-21T19:13:56.339000+00:00"
   },
   {
-    "id": "1584617373665853505",
-    "author": "legend_of_teumessian",
-    "content": "Now Ctrl C, npm install, rpm run dev (and close any current open tabs)",
-    "time": "2026-12-21T17:03:42.649000+00:00"
+    "id": "1584650476924698715",
+    "author": "omnix7_______",
+    "content": "do npm install",
+    "time": "2026-12-21T19:15:15.081000+00:00"
   },
   {
-    "id": "1584617404640796683",
-    "author": "legend_of_teumessian",
-    "content": "first",
-    "time": "2026-12-21T17:03:50.034000+00:00"
-  },
-  {
-    "id": "1584617415205978124",
-    "author": "classicnoah",
-    "content": "I already did that",
-    "time": "2026-12-21T17:03:52.553000+00:00"
-  },
-  {
-    "id": "1584617435980374237",
-    "author": "classicnoah",
-    "content": "That's how I got the site back up in the first place",
-    "time": "2026-12-21T17:03:57.506000+00:00"
-  },
-  {
-    "id": "1584617457933361174",
-    "author": "debugranger",
-    "content": "not me",
-    "time": "2026-12-21T17:04:02.740000+00:00"
-  },
-  {
-    "id": "1584617475667136613",
+    "id": "1584650480720814112",
     "author": "thatlemongamer",
-    "content": "mb",
-    "time": "2026-12-21T17:04:06.968000+00:00"
+    "content": "just",
+    "time": "2026-12-21T19:15:15.986000+00:00"
   },
   {
-    "id": "1584617491915874437",
-    "author": "debugranger",
-    "content": "lol",
-    "time": "2026-12-21T17:04:10.842000+00:00"
-  },
-  {
-    "id": "1584617530603868262",
+    "id": "1584650484453740565",
     "author": "thatlemongamer",
-    "content": "it happened when I merged with your pr so",
-    "time": "2026-12-21T17:04:20.066000+00:00"
+    "content": "install",
+    "time": "2026-12-21T19:15:16.876000+00:00"
   },
   {
-    "id": "1584617554893086863",
-    "author": "legend_of_teumessian",
-    "content": "hum",
-    "time": "2026-12-21T17:04:25.857000+00:00"
+    "id": "1584650491584053351",
+    "author": "omnix7_______",
+    "content": "i think thats whats going on",
+    "time": "2026-12-21T19:15:18.576000+00:00"
   },
   {
-    "id": "1584617555870486611",
+    "id": "1584650509464375327",
     "author": "thatlemongamer",
-    "content": "but it was goose who added the logs",
-    "time": "2026-12-21T17:04:26.090000+00:00"
+    "content": "it fixed it for me",
+    "time": "2026-12-21T19:15:22.839000+00:00"
   },
   {
-    "id": "1584617559720857651",
-    "author": "legend_of_teumessian",
-    "content": "weird",
-    "time": "2026-12-21T17:04:27.008000+00:00"
-  },
-  {
-    "id": "1584617587243884606",
+    "id": "1584650563411509401",
     "author": "classicnoah",
-    "content": "Oh wait that worked",
-    "time": "2026-12-21T17:04:33.570000+00:00"
+    "content": "Yeah that's the exact error I got",
+    "time": "2026-12-21T19:15:35.701000+00:00"
   },
   {
-    "id": "1584617597163409481",
+    "id": "1584650604276617431",
+    "author": "omnix7_______",
+    "content": "i npm install'd before having that error",
+    "time": "2026-12-21T19:15:45.444000+00:00"
+  },
+  {
+    "id": "1584650617123766407",
+    "author": "commandrew.",
+    "content": "Still doesn't allow the site to update",
+    "time": "2026-12-21T19:15:48.507000+00:00"
+  },
+  {
+    "id": "1584650628985262234",
+    "author": "omnix7_______",
+    "content": "read the error and figure out what to do",
+    "time": "2026-12-21T19:15:51.335000+00:00"
+  },
+  {
+    "id": "1584650661218484418",
+    "author": "omnix7_______",
+    "content": "i mean thats the actual issue",
+    "time": "2026-12-21T19:15:59.020000+00:00"
+  },
+  {
+    "id": "1584650699051114589",
     "author": "thatlemongamer",
-    "content": "is the thing with the profile editor fixed?",
-    "time": "2026-12-21T17:04:35.935000+00:00"
+    "content": "maybe hard refresh idk",
+    "time": "2026-12-21T19:16:08.040000+00:00"
   },
   {
-    "id": "1584617615123292321",
+    "id": "1584650735440891915",
+    "author": "omnix7_______",
+    "content": "idk maybe the script doesnt npm install",
+    "time": "2026-12-21T19:16:16.716000+00:00"
+  },
+  {
+    "id": "1584650750930190348",
+    "author": "omnix7_______",
+    "content": "but idk",
+    "time": "2026-12-21T19:16:20.409000+00:00"
+  },
+  {
+    "id": "1584650793032622112",
+    "author": "thatlemongamer",
+    "content": "I think there were a few errors after I did that but they weren't hard",
+    "time": "2026-12-21T19:16:30.447000+00:00"
+  },
+  {
+    "id": "1584651367744540863",
+    "author": "kqwq",
+    "content": "I haven't submitted anything",
+    "time": "2026-12-21T19:18:47.469000+00:00"
+  },
+  {
+    "id": "1584651476230344929",
+    "author": "jakekirby_31298",
+    "content": "This should be fixed now",
+    "time": "2026-12-21T19:19:13.334000+00:00"
+  },
+  {
+    "id": "1584655024649281626",
     "author": "classicnoah",
-    "content": "It's gone now",
-    "time": "2026-12-21T17:04:40.217000+00:00"
+    "content": "This is what chatgpt recommended for the hamburger menu. Thoughts?",
+    "time": "2026-12-21T19:33:19.343000+00:00"
   },
   {
-    "id": "1584617781767442464",
+    "id": "1584655183160414299",
     "author": "classicnoah",
-    "content": "Ok all good then. I'll start working on the browse section, then add the hamburger menu stuff",
-    "time": "2026-12-21T17:05:19.948000+00:00"
+    "content": "Obviously I'll have it show this stuff as well",
+    "time": "2026-12-21T19:33:57.135000+00:00"
   },
   {
-    "id": "1584618143668506767",
-    "author": "theoculator_78152",
-    "content": "I fixed everything just accept the pull and it will be fine.  Shaders were still running cause i'm a doofus and thought it would be a fine and dandy idea to save each shader program with all the boilerplate.  So it just didn't need that file unless you were making a new shader.  But it's in a pull now and even the old shaders are fixed now.",
-    "time": "2026-12-21T17:06:46.232000+00:00"
+    "id": "1584655238122438677",
+    "author": "classicnoah",
+    "content": "Or actually I won't add in the create program one",
+    "time": "2026-12-21T19:34:10.239000+00:00"
   },
   {
-    "id": "1584619320275898448",
+    "id": "1584655668630257869",
     "author": "legend_of_teumessian",
-    "content": "shaders do not compile in pull",
-    "time": "2026-12-21T17:11:26.757000+00:00"
+    "content": "it will work for starters but lets be real",
+    "time": "2026-12-21T19:35:52.880000+00:00"
   },
   {
-    "id": "1584619930144219147",
-    "author": "theoculator_78152",
-    "content": "Working fine on my end, up to date on the git version of my branch and main.  Any errors in console?",
-    "time": "2026-12-21T17:13:52.161000+00:00"
+    "id": "1584655668881784954",
+    "author": "commandrew.",
+    "content": "On the note of the hamburger menu, the 'settings' button just takes you to 'edit profile'. I am thinking of keeping that page but adding another, more general profile settings page with 'appearance', 'accessibility' and perhaps some pages which could be turned into account deletion/management/2-factor auth stuff.",
+    "time": "2026-12-21T19:35:52.940000+00:00"
   },
   {
-    "id": "1584620181068710009",
+    "id": "1584655701140176937",
     "author": "legend_of_teumessian",
-    "content": "same bro",
-    "time": "2026-12-21T17:14:51.986000+00:00"
+    "content": "chatgpt cannot do webdesign 😭",
+    "time": "2026-12-21T19:36:00.631000+00:00"
   },
   {
-    "id": "1584620198571548712",
-    "author": "legend_of_teumessian",
-    "content": "Nothing relevant",
-    "time": "2026-12-21T17:14:56.159000+00:00"
+    "id": "1584655837421641729",
+    "author": "classicnoah",
+    "content": "Yeah...",
+    "time": "2026-12-21T19:36:33.123000+00:00"
   },
   {
-    "id": "1584620367601999965",
-    "author": "theoculator_78152",
-    "content": "I mean is the shader just black?  Try new shader.",
-    "time": "2026-12-21T17:15:36.459000+00:00"
+    "id": "1584655930484719768",
+    "author": "kqwq",
+    "content": "If you prompt it right it helps, but even then it'll always give you a verbose/over-engineered solution",
+    "time": "2026-12-21T19:36:55.311000+00:00"
   },
   {
-    "id": "1584620393447166052",
-    "author": "legend_of_teumessian",
-    "content": "",
-    "time": "2026-12-21T17:15:42.621000+00:00"
+    "id": "1584656157870391329",
+    "author": "classicnoah",
+    "content": "It's also saying that dark mode will just be on the menu",
+    "time": "2026-12-21T19:37:49.524000+00:00"
   },
   {
-    "id": "1584620413902655530",
-    "author": "legend_of_teumessian",
-    "content": "And for your peace of mind",
-    "time": "2026-12-21T17:15:47.498000+00:00"
+    "id": "1584656209678704733",
+    "author": "classicnoah",
+    "content": "Which would make things easier on me CSS-wise",
+    "time": "2026-12-21T19:38:01.876000+00:00"
   },
   {
-    "id": "1584620465220223140",
-    "author": "legend_of_teumessian",
-    "content": "yeah",
-    "time": "2026-12-21T17:15:59.733000+00:00"
+    "id": "1584658918548967486",
+    "author": "classicnoah",
+    "content": "I'm still not sure how everything's organized with the CSS files but I'm assuming the hamburger menu will just go inside of base.css?",
+    "time": "2026-12-21T19:48:47.721000+00:00"
   },
   {
-    "id": "1584620471859544115",
-    "author": "legend_of_teumessian",
-    "content": "will do",
-    "time": "2026-12-21T17:16:01.316000+00:00"
+    "id": "1584659083326132255",
+    "author": "rollinontheboard",
+    "content": "-# It's very windy outside right now.",
+    "time": "2026-12-21T19:49:27.007000+00:00"
   },
   {
-    "id": "1584620536712134759",
-    "author": "legend_of_teumessian",
-    "content": "WAIT",
-    "time": "2026-12-21T17:16:16.778000+00:00"
-  },
-  {
-    "id": "1584620557318488266",
-    "author": "legend_of_teumessian",
-    "content": "restarting does this",
-    "time": "2026-12-21T17:16:21.691000+00:00"
-  },
-  {
-    "id": "1584620634787545110",
-    "author": "legend_of_teumessian",
-    "content": "i.e. shader-runtime.js is tweaking out",
-    "time": "2026-12-21T17:16:40.161000+00:00"
-  },
-  {
-    "id": "1584620696657461269",
-    "author": "legend_of_teumessian",
-    "content": "wait WHERE DID IT Go",
-    "time": "2026-12-21T17:16:54.912000+00:00"
+    "id": "1584659574814679191",
+    "author": "xSolarix",
+    "content": "test",
+    "time": "2026-12-21T19:51:24.187000+00:00"
   }
 ]
