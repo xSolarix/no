@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584650146657075352",
-    "author": "commandrew.",
-    "content": "<@828807063807066112>  I think the commit you submitted earlier has broken the dev version and 'main' won't update anything with the site because of it. All the PRs after #130 (yours) haven't taken affect on the site even after 15+ minutes. Here is the error I am getting on the dev version.'",
-    "time": "2026-12-21T19:13:56.339000+00:00"
-  },
-  {
     "id": "1584650476924698715",
     "author": "omnix7_______",
     "content": "do npm install",
@@ -178,5 +172,11 @@
     "author": "xSolarix",
     "content": "test",
     "time": "2026-12-21T19:51:24.187000+00:00"
+  },
+  {
+    "id": "1584659760186130481",
+    "author": "xSolarix",
+    "content": "test pt. 2",
+    "time": "2026-12-21T19:52:08.383000+00:00"
   }
 ]
