@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584656209678704733",
-    "author": "classicnoah",
-    "content": "Which would make things easier on me CSS-wise",
-    "time": "2026-12-21T19:38:01.876000+00:00"
-  },
-  {
     "id": "1584658918548967486",
     "author": "classicnoah",
     "content": "I'm still not sure how everything's organized with the CSS files but I'm assuming the hamburger menu will just go inside of base.css?",
@@ -178,5 +172,11 @@
     "author": "rollinontheboard",
     "content": "They used to *not* block the \"generic adult content\" websites. I was able to access 4chan at school.",
     "time": "2026-12-21T19:59:28.290000+00:00"
+  },
+  {
+    "id": "1584663137280594165",
+    "author": "xSolarix",
+    "content": "and vms",
+    "time": "2026-12-21T20:05:33.545000+00:00"
   }
 ]
