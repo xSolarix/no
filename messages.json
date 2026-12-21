@@ -1,182 +1,182 @@
 [
   {
-    "id": "1584322301984252107",
-    "author": "legend_of_teumessian",
-    "content": "because you need the public keys to run the dev server",
-    "time": "2026-12-20T21:31:12.078000+00:00"
-  },
-  {
-    "id": "1584322306778333367",
-    "author": "omnix7_______",
-    "content": "the supabase",
-    "time": "2026-12-20T21:31:13.221000+00:00"
-  },
-  {
-    "id": "1584322308028243999",
+    "id": "1584354014592634972",
     "author": ".theginger",
-    "content": "supplies the Supabase keys to read the database",
-    "time": "2026-12-20T21:31:13.519000+00:00"
+    "content": "Which may be what they're flagging.",
+    "time": "2026-12-20T23:37:12.953000+00:00"
   },
   {
-    "id": "1584322358825721917",
+    "id": "1584354109794947102",
     "author": ".theginger",
-    "content": "without them you're just new boot goofin",
-    "time": "2026-12-20T21:31:25.630000+00:00"
-  },
-  {
-    "id": "1584322373405122648",
-    "author": "omnix7_______",
-    "content": "i only know this cuz ive worked on the server 😭",
-    "time": "2026-12-20T21:31:29.106000+00:00"
-  },
-  {
-    "id": "1584322383869780048",
-    "author": ".theginger",
-    "content": "https://klipy.com/gifs/reno911-jump-2",
-    "time": "2026-12-20T21:31:31.601000+00:00"
-  },
-  {
-    "id": "1584322388244562124",
-    "author": "legend_of_teumessian",
-    "content": "Who can give the best explanation?",
-    "time": "2026-12-20T21:31:32.644000+00:00"
-  },
-  {
-    "id": "1584322424793735230",
-    "author": "legend_of_teumessian",
-    "content": "xD",
-    "time": "2026-12-20T21:31:41.358000+00:00"
-  },
-  {
-    "id": "1584322433366884454",
-    "author": "omnix7_______",
-    "content": "this is the best explanation",
-    "time": "2026-12-20T21:31:43.402000+00:00"
-  },
-  {
-    "id": "1584322455676260514",
-    "author": "legend_of_teumessian",
-    "content": "yeah",
-    "time": "2026-12-20T21:31:48.721000+00:00"
-  },
-  {
-    "id": "1584322464576442401",
-    "author": ".theginger",
-    "content": "ci",
-    "time": "2026-12-20T21:31:50.843000+00:00"
-  },
-  {
-    "id": "1584323226677551115",
-    "author": ".theginger",
-    "content": "since we're in development, those keys aren't that sensitive. you can include them in the repo, and rotate when we're at a more stable cycle.",
-    "time": "2026-12-20T21:34:52.542000+00:00"
-  },
-  {
-    "id": "1584325868157935729",
-    "author": "debugranger",
     "content": "",
-    "time": "2026-12-20T21:45:22.320000+00:00"
+    "time": "2026-12-20T23:37:35.651000+00:00"
   },
   {
-    "id": "1584325878396231681",
-    "author": "debugranger",
-    "content": "Still broken",
-    "time": "2026-12-20T21:45:24.761000+00:00"
+    "id": "1584354227701158011",
+    "author": ".theginger",
+    "content": "let me know if it's different for you if you type 'clovercode.org' and exclude the www",
+    "time": "2026-12-20T23:38:03.762000+00:00"
   },
   {
-    "id": "1584326768427278408",
-    "author": "debugranger",
-    "content": "<@499244799518441473> we should make this comment hidden or smth\n`///renderer:pjs`",
-    "time": "2026-12-20T21:48:56.961000+00:00"
+    "id": "1584354554856734984",
+    "author": ".theginger",
+    "content": "I have an email to SSL support on the host and I'll ask them to add both to the cert.",
+    "time": "2026-12-20T23:39:21.762000+00:00"
   },
   {
-    "id": "1584326840493936703",
-    "author": "debugranger",
-    "content": "Since it is auto changed by the drop down thingy",
-    "time": "2026-12-20T21:49:14.143000+00:00"
+    "id": "1584354924748345386",
+    "author": "theoculator_78152",
+    "content": "I just gave this link trying to advertise on KA, `https://clovercode.org/`\nwhich seems fine, so as long as he copied and pasted the link instead of just typing it out like that it must be his side.",
+    "time": "2026-12-20T23:40:49.951000+00:00"
   },
   {
-    "id": "1584327094584737866",
+    "id": "1584355170458800289",
+    "author": ".theginger",
+    "content": "yeah that resolves without issue for me.",
+    "time": "2026-12-20T23:41:48.533000+00:00"
+  },
+  {
+    "id": "1584362205858504886",
+    "author": "kestron06",
+    "content": "Just make www subdomain redirect to the non-www domain",
+    "time": "2026-12-21T00:09:45.903000+00:00"
+  },
+  {
+    "id": "1584364925826891889",
+    "author": "legend_of_teumessian",
+    "content": "I will add that",
+    "time": "2026-12-21T00:20:34.394000+00:00"
+  },
+  {
+    "id": "1584365033230704641",
+    "author": ".theginger",
+    "content": "sounds like something worth tryin",
+    "time": "2026-12-21T00:21:00.001000+00:00"
+  },
+  {
+    "id": "1584365298071642123",
+    "author": ".theginger",
+    "content": "google says no. The user has to establish a trusted connection to the www site before the redirect can happen.",
+    "time": "2026-12-21T00:22:03.144000+00:00"
+  },
+  {
+    "id": "1584365391067746387",
+    "author": "legend_of_teumessian",
+    "content": "done",
+    "time": "2026-12-21T00:22:25.316000+00:00"
+  },
+  {
+    "id": "1584365410684506224",
+    "author": "kestron06",
+    "content": "Wrong kind of redirect",
+    "time": "2026-12-21T00:22:29.993000+00:00"
+  },
+  {
+    "id": "1584365420813754500",
+    "author": "kestron06",
+    "content": "Meant a DNS redirect",
+    "time": "2026-12-21T00:22:32.408000+00:00"
+  },
+  {
+    "id": "1584365495392403546",
+    "author": ".theginger",
+    "content": "https://klipy.com/gifs/tkt-smart",
+    "time": "2026-12-21T00:22:50.189000+00:00"
+  },
+  {
+    "id": "1584365668009246861",
+    "author": "justasidequestnpc",
+    "content": "<@1326968964533981275> did you PR the update where you added the console?\nif not then i'll merge it into my branch, link it to the JS environment, and then PR everything",
+    "time": "2026-12-21T00:23:31.344000+00:00"
+  },
+  {
+    "id": "1584365827606581310",
     "author": "thatlemongamer",
-    "content": "I think you can remove `display: grid` and put `flex` instead, for the avatar row",
-    "time": "2026-12-20T21:50:14.723000+00:00"
+    "content": "If y'all need me to see if it works for school filters lmk",
+    "time": "2026-12-21T00:24:09.395000+00:00"
   },
   {
-    "id": "1584327189023957085",
+    "id": "1584366010696335461",
     "author": "justasidequestnpc",
-    "content": "let me finish with jshinting and loop protection first",
-    "time": "2026-12-20T21:50:37.239000+00:00"
+    "content": "also loop protection seems to be working\ni'm sure it's possible to trick it if you do some very weird formatting with multiple loops on the same line and stuff\nbut if you're sane it should be fine",
+    "time": "2026-12-21T00:24:53.047000+00:00"
   },
   {
-    "id": "1584327232791384217",
-    "author": "debugranger",
-    "content": "I'll probably start a new branch that I fix small things on",
-    "time": "2026-12-20T21:50:47.674000+00:00"
+    "id": "1584366172093022210",
+    "author": "legend_of_teumessian",
+    "content": "Kestron knows ball",
+    "time": "2026-12-21T00:25:31.527000+00:00"
   },
   {
-    "id": "1584327276776914955",
-    "author": "debugranger",
-    "content": "yeyeye just letting ya know",
-    "time": "2026-12-20T21:50:58.161000+00:00"
-  },
-  {
-    "id": "1584327372008591603",
+    "id": "1584366188555927563",
     "author": "justasidequestnpc",
-    "content": "if we have a toggle then how hard would it be to just make that a boolean in the database?",
-    "time": "2026-12-20T21:51:20.866000+00:00"
+    "content": "also i added jshint for error checking so you might need to run that through npm",
+    "time": "2026-12-21T00:25:35.452000+00:00"
   },
   {
-    "id": "1584329220472180848",
-    "author": "debugranger",
-    "content": "not super hard lol. I just don't want to mess up your stuff",
-    "time": "2026-12-20T21:58:41.574000+00:00"
+    "id": "1584366190975782976",
+    "author": "qbitcat",
+    "content": "No I didn't cause it was unfunctional. \nGo ahead and merge it with yours",
+    "time": "2026-12-21T00:25:36.029000+00:00"
   },
   {
-    "id": "1584330233287282690",
-    "author": "jade598",
-    "content": "yo <@499244799518441473> keypress in pjs isnt working",
-    "time": "2026-12-20T22:02:43.048000+00:00"
+    "id": "1584366227130683506",
+    "author": ".theginger",
+    "content": "That means a DNS migration which could take 15mn to 24 hours. I'll wait o see if we can get a dual url ssl cert before jumping to that.",
+    "time": "2026-12-21T00:25:44.649000+00:00"
   },
   {
-    "id": "1584330514834133155",
-    "author": "justasidequestnpc",
-    "content": "afdsjafsdajlk everyone is getting ahead of me 😭 \ni'll fix input stuff once i get loop protection and jshint done",
-    "time": "2026-12-20T22:03:50.174000+00:00"
+    "id": "1584366312371781643",
+    "author": "legend_of_teumessian",
+    "content": "want to check what omnix said in general",
+    "time": "2026-12-21T00:26:04.972000+00:00"
   },
   {
-    "id": "1584333173305905325",
-    "author": "justasidequestnpc",
-    "content": "ok well i work on getting loop protection added\nif anyone isn't doing anything could i convince them to try and write down what the default values for angleMode, textAlign, etc. are on ka?\ni'm guessing at least some of them are different from what pjs normally sets",
-    "time": "2026-12-20T22:14:24.003000+00:00"
+    "id": "1584366461558849617",
+    "author": "kestron06",
+    "content": "You should be using Cloudflare, which means it'll only take a few mins",
+    "time": "2026-12-21T00:26:40.541000+00:00"
   },
   {
-    "id": "1584334108887089175",
-    "author": "thatlemongamer",
-    "content": "on ka anglemode is degrees, textAlign is left, baseline",
-    "time": "2026-12-20T22:18:07.063000+00:00"
+    "id": "1584366508966940834",
+    "author": "kestron06",
+    "content": "If you're using anything else I highly recommend swapping to Cloudflare",
+    "time": "2026-12-21T00:26:51.844000+00:00"
   },
   {
-    "id": "1584334144106664018",
-    "author": "debugranger",
-    "content": "<@499244799518441473> looks like only bug is `p.key = c;` should be `p.key = code;`\nperegrine fixing",
-    "time": "2026-12-20T22:18:15.460000+00:00"
+    "id": "1584366660704407643",
+    "author": "kestron06",
+    "content": "This is also the setup you genuinely want; you don't need two URLs to manage",
+    "time": "2026-12-21T00:27:28.021000+00:00"
   },
   {
-    "id": "1584334319042822245",
-    "author": "justasidequestnpc",
-    "content": "ok yeah that's my bad i typoed",
-    "time": "2026-12-20T22:18:57.168000+00:00"
+    "id": "1584366685295476908",
+    "author": "kestron06",
+    "content": "www is wildly outdated",
+    "time": "2026-12-21T00:27:33.884000+00:00"
   },
   {
-    "id": "1584334523565473865",
-    "author": "justasidequestnpc",
-    "content": "i went in and messed with things to make it pass the actual event to all of the input functions and apparently i goofed",
-    "time": "2026-12-20T22:19:45.930000+00:00"
+    "id": "1584373179369922611",
+    "author": ".theginger",
+    "content": "I got 15mn-24hr from their documentation. I'm not currently willing to open us up to that much down time, regress back to github during a possible transition, etc. If for some odd reason we can't get the cert applied correctly we'll consider migrating.",
+    "time": "2026-12-21T00:53:22.192000+00:00"
   },
   {
-    "id": "1584334680042250363",
-    "author": "debugranger",
-    "content": "you're good",
-    "time": "2026-12-20T22:20:23.237000+00:00"
+    "id": "1584375477143994450",
+    "author": "kestron06",
+    "content": "That's not how it works; there's no downtime at all, and the \"24hr\" is being conservative so their help center doesn't get spammed when people have an aggressive cache",
+    "time": "2026-12-21T01:02:30.024000+00:00"
+  },
+  {
+    "id": "1584375686414602364",
+    "author": "kestron06",
+    "content": "Also this is an in-progress in-dev site, not a final prod one. You should be trying to get it to where it should be, not hacking together secondary solutions to manufactured problems working around arbitrary roadblocks 🤷‍♂️",
+    "time": "2026-12-21T01:03:19.918000+00:00"
+  },
+  {
+    "id": "1584377014989889559",
+    "author": ".theginger",
+    "content": "Thanks for the advice.",
+    "time": "2026-12-21T01:08:36.675000+00:00"
   }
 ]
