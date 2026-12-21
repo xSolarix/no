@@ -98,8 +98,89 @@
       .header-actions {
         display: flex;
         align-items: center;
-        gap: 14px;
+        gap: 12px;
         flex-shrink: 0;
+        flex-wrap: wrap;
+      }
+
+      /* Live Sync Toggle Pill */
+      .toggle-pill {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        height: 32px;
+        padding: 0 11px 0 8px;
+        border: 1px solid var(--border-strong);
+        border-radius: 999px;
+        background-color: var(--surface);
+        color: var(--text-secondary);
+        font-size: 12.5px;
+        font-weight: 500;
+        line-height: 1;
+        cursor: pointer;
+        user-select: none;
+        white-space: nowrap;
+        transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+      }
+
+      .toggle-pill:hover {
+        background-color: var(--surface-muted);
+        border-color: #adb3ba;
+        color: var(--text);
+      }
+
+      .toggle-pill.is-active {
+        border-color: var(--accent);
+        background-color: var(--surface-muted);
+        color: var(--text);
+      }
+
+      .toggle-input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .toggle-track {
+        position: relative;
+        width: 28px;
+        height: 16px;
+        border-radius: 999px;
+        background-color: var(--border-strong);
+        flex-shrink: 0;
+        transition: background-color 140ms ease;
+      }
+
+      .toggle-thumb {
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #ffffff;
+        box-shadow: 0 1px 2px rgba(36, 41, 46, 0.2);
+        transition: transform 140ms ease;
+      }
+
+      .toggle-input:checked + .toggle-track {
+        background-color: var(--accent);
+      }
+
+      .toggle-input:checked + .toggle-track .toggle-thumb {
+        transform: translateX(12px);
+      }
+
+      .toggle-input:focus-visible + .toggle-track {
+        outline: 2px solid #9aa0a6;
+        outline-offset: 2px;
       }
 
       /* Buttons & Links */
@@ -512,6 +593,11 @@
           <p class="page-subtitle" id="repoLabel">Repository not configured</p>
         </div>
         <div class="header-actions">
+          <label class="toggle-pill" id="liveSyncLabel" for="liveSyncToggle" title="Automatically dispatch fetch.yml every 45 seconds while this tab is visible">
+            <input type="checkbox" class="toggle-input" id="liveSyncToggle" />
+            <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+            <span>Live Sync (45s)</span>
+          </label>
           <button type="button" class="btn" id="syncBtn">Sync</button>
           <button type="button" class="link-btn" id="settingsBtn">Settings</button>
         </div>
@@ -525,7 +611,7 @@
       <main class="entries-section" aria-label="Changelog entries">
         <div class="entries-meta-bar">
           <span id="entryCount">Entries</span>
-          <span id="syncText" class="mono">Refreshes every 15s</span>
+          <span id="syncText" class="mono">Refreshes every 4s</span>
         </div>
 
         <ul class="entries-list" id="entryList">
@@ -550,7 +636,7 @@
           <button type="submit" class="btn btn-primary composer-submit" id="postBtn">Post Entry</button>
         </form>
         <div class="composer-hint">
-          <span>Dispatches <span class="mono">send.yml</span> on <span class="mono">main</span> and checks for updates after 10s and 18s.</span>
+          <span>Dispatches <span class="mono">send.yml</span> on <span class="mono">main</span> and checks for updates after 8s, 13s, and 18s.</span>
           <span class="mono" id="charCount">0 / 2000</span>
         </div>
       </footer>
@@ -604,10 +690,17 @@
           pat: 'relay_gh_pat',
         };
 
-        var POLL_INTERVAL_MS = 15000;
+        var BASE_TITLE = 'Project Changelog & Notes';
+        var DEFAULT_OWNER = 'xSolarix';
+        var DEFAULT_REPO = 'no';
+        var POLL_INTERVAL_MS = 4000;
+        var LIVE_SYNC_INTERVAL_MS = 45000;
         var DEFAULT_BRANCH = 'main';
+        var AUTO_SCROLL_THRESHOLD_PX = 120;
 
         var repoLabel = document.getElementById('repoLabel');
+        var liveSyncLabel = document.getElementById('liveSyncLabel');
+        var liveSyncToggle = document.getElementById('liveSyncToggle');
         var syncBtn = document.getElementById('syncBtn');
         var settingsBtn = document.getElementById('settingsBtn');
         var noticeBar = document.getElementById('noticeBar');
@@ -631,10 +724,14 @@
 
         var lastPayloadKey = null;
         var hasLoadedOnce = false;
+        var seenEntryKeys = new Set();
+        var unreadCount = 0;
         var scheduledTimers = [];
+        var liveSyncTimer = null;
         var noticeTimer = null;
         var isPosting = false;
         var isSyncing = false;
+        var isLiveSyncEnabled = false;
 
         function escapeHtml(value) {
           return String(value == null ? '' : value)
@@ -777,6 +874,46 @@
             '</li>';
         }
 
+        function getEntryKey(item) {
+          if (item && item.id != null && String(item.id).trim() !== '') {
+            return String(item.id);
+          }
+          var t = item && typeof item.time === 'string' ? item.time : '';
+          var a = item && typeof item.author === 'string' ? item.author : '';
+          var c = item && typeof item.content === 'string' ? item.content : '';
+          return t + '|' + a + '|' + c;
+        }
+
+        function isNearBottom() {
+          var doc = document.documentElement;
+          var scrollHeight = doc.scrollHeight || document.body.scrollHeight;
+          var viewportBottom = (window.scrollY || doc.scrollTop || 0) + window.innerHeight;
+          return scrollHeight - viewportBottom <= AUTO_SCROLL_THRESHOLD_PX;
+        }
+
+        function scrollToBottom(behavior) {
+          var target = Math.max(
+            document.documentElement.scrollHeight,
+            document.body.scrollHeight
+          );
+          try {
+            window.scrollTo({ top: target, behavior: behavior || 'smooth' });
+          } catch (_err) {
+            window.scrollTo(0, target);
+          }
+        }
+
+        function updateUnreadTitle() {
+          document.title = unreadCount > 0 ? '(' + unreadCount + ') ' + BASE_TITLE : BASE_TITLE;
+        }
+
+        function clearUnreadTitle() {
+          if (unreadCount > 0 || document.title !== BASE_TITLE) {
+            unreadCount = 0;
+            updateUnreadTitle();
+          }
+        }
+
         function renderEntries(entries) {
           if (!Array.isArray(entries) || entries.length === 0) {
             entryCount.textContent = '0 entries';
@@ -784,8 +921,23 @@
               'No entries recorded yet',
               'Click Sync to trigger fetch.yml or post a note below to populate messages.json.'
             );
+            seenEntryKeys.clear();
             hasLoadedOnce = true;
             return;
+          }
+
+          var wasNearBottom = isNearBottom();
+          var isInitialLoad = !hasLoadedOnce;
+          var newEntryCount = 0;
+
+          for (var j = 0; j < entries.length; j++) {
+            var key = getEntryKey(entries[j] || {});
+            if (!seenEntryKeys.has(key)) {
+              seenEntryKeys.add(key);
+              if (!isInitialLoad) {
+                newEntryCount++;
+              }
+            }
           }
 
           entryCount.textContent = entries.length + (entries.length === 1 ? ' entry' : ' entries');
@@ -817,19 +969,59 @@
 
           entryList.innerHTML = html;
           hasLoadedOnce = true;
+
+          if (isInitialLoad) {
+            requestAnimationFrame(function () {
+              scrollToBottom('auto');
+            });
+          } else if (newEntryCount > 0) {
+            if (wasNearBottom) {
+              requestAnimationFrame(function () {
+                scrollToBottom('smooth');
+              });
+            }
+            if (document.hidden) {
+              unreadCount += newEntryCount;
+              updateUnreadTitle();
+            }
+          }
+        }
+
+        function buildRawMessagesUrl() {
+          var settings = readSettings();
+          var owner = settings ? settings.user : DEFAULT_OWNER;
+          var repo = settings ? settings.repo : DEFAULT_REPO;
+          return (
+            'https://raw.githubusercontent.com/' +
+            encodeURIComponent(owner) +
+            '/' +
+            encodeURIComponent(repo) +
+            '/' +
+            encodeURIComponent(DEFAULT_BRANCH) +
+            '/messages.json?t=' +
+            Date.now()
+          );
+        }
+
+        function fetchJsonNoStore(url, allow404Empty) {
+          return fetch(url, { cache: 'no-store' }).then(function (response) {
+            if (allow404Empty && response.status === 404) {
+              return [];
+            }
+            if (!response.ok) {
+              throw new Error('Failed to load messages.json (HTTP ' + response.status + ')');
+            }
+            return response.json();
+          });
         }
 
         function fetchEntries() {
-          var url = 'messages.json?t=' + Date.now();
-          return fetch(url, { cache: 'no-store' })
-            .then(function (response) {
-              if (response.status === 404) {
-                return [];
-              }
-              if (!response.ok) {
-                throw new Error('Failed to load messages.json (HTTP ' + response.status + ')');
-              }
-              return response.json();
+          var rawUrl = buildRawMessagesUrl();
+          var localUrl = './messages.json?t=' + Date.now();
+
+          return fetchJsonNoStore(rawUrl, false)
+            .catch(function () {
+              return fetchJsonNoStore(localUrl, true);
             })
             .then(function (data) {
               var normalized = Array.isArray(data) ? data : [];
@@ -839,7 +1031,7 @@
                 minute: '2-digit',
                 second: '2-digit',
               });
-              syncText.textContent = 'Checked ' + nowLabel + ' · every 15s';
+              syncText.textContent = 'Checked ' + nowLabel + ' · every 4s';
 
               if (payloadKey !== lastPayloadKey || !hasLoadedOnce) {
                 lastPayloadKey = payloadKey;
@@ -933,6 +1125,88 @@
           syncBtn.textContent = busy ? 'Syncing…' : 'Sync';
         }
 
+        function stopLiveSyncTimer() {
+          if (liveSyncTimer !== null) {
+            clearInterval(liveSyncTimer);
+            liveSyncTimer = null;
+          }
+        }
+
+        function runLiveSyncDispatch() {
+          if (!isLiveSyncEnabled || document.hidden || isSyncing) {
+            return;
+          }
+          if (!readSettings()) {
+            setLiveSyncEnabled(false);
+            openSettingsModal();
+            return;
+          }
+
+          setSyncBusy(true);
+          dispatchWorkflow('fetch.yml')
+            .then(function () {
+              schedulePoll(8000);
+            })
+            .catch(function (err) {
+              showNotice(err.message || 'Live Sync failed to dispatch fetch.yml.', true);
+              if (/HTTP (401|403|404)/.test(err && err.message ? err.message : '')) {
+                setLiveSyncEnabled(false);
+              }
+            })
+            .finally(function () {
+              setSyncBusy(false);
+            });
+        }
+
+        function startLiveSyncTimer() {
+          stopLiveSyncTimer();
+          if (!isLiveSyncEnabled || document.hidden) {
+            return;
+          }
+          liveSyncTimer = setInterval(runLiveSyncDispatch, LIVE_SYNC_INTERVAL_MS);
+        }
+
+        function setLiveSyncEnabled(enabled) {
+          isLiveSyncEnabled = Boolean(enabled);
+          liveSyncToggle.checked = isLiveSyncEnabled;
+          liveSyncLabel.classList.toggle('is-active', isLiveSyncEnabled);
+
+          if (isLiveSyncEnabled) {
+            startLiveSyncTimer();
+          } else {
+            stopLiveSyncTimer();
+          }
+        }
+
+        function handleLiveSyncChange() {
+          if (liveSyncToggle.checked) {
+            if (!readSettings()) {
+              liveSyncToggle.checked = false;
+              liveSyncLabel.classList.remove('is-active');
+              isLiveSyncEnabled = false;
+              openSettingsModal();
+              return;
+            }
+            setLiveSyncEnabled(true);
+            showNotice('Live Sync enabled: dispatching fetch.yml every 45s while this tab is visible.', false, 5000);
+            runLiveSyncDispatch();
+          } else {
+            setLiveSyncEnabled(false);
+            showNotice('Live Sync turned off.', false, 3000);
+          }
+        }
+
+        function handleVisibilityChange() {
+          if (document.hidden) {
+            stopLiveSyncTimer();
+          } else {
+            clearUnreadTitle();
+            if (isLiveSyncEnabled) {
+              startLiveSyncTimer();
+            }
+          }
+        }
+
         function handlePost(event) {
           event.preventDefault();
           if (isPosting) return;
@@ -953,8 +1227,9 @@
             .then(function () {
               entryInput.value = '';
               charCount.textContent = '0 / 2000';
-              showNotice('Entry dispatched to send.yml. Polling messages.json in 10s and 18s.', false, 10000);
-              schedulePoll(10000);
+              showNotice('Entry dispatched to send.yml. Checking messages.json at 8s, 13s, and 18s.', false, 10000);
+              schedulePoll(8000);
+              schedulePoll(13000);
               schedulePoll(18000);
             })
             .catch(function (err) {
@@ -979,8 +1254,8 @@
 
           dispatchWorkflow('fetch.yml')
             .then(function () {
-              showNotice('Sync dispatched to fetch.yml. Polling messages.json in 10s.', false, 10000);
-              schedulePoll(10000);
+              showNotice('Sync dispatched to fetch.yml. Checking messages.json in 8s.', false, 8000);
+              schedulePoll(8000);
             })
             .catch(function (err) {
               showNotice(err.message || 'Failed to dispatch fetch.yml.', true);
@@ -1023,6 +1298,7 @@
 
         function handleResetSettings() {
           clearScheduledPolls();
+          setLiveSyncEnabled(false);
           clearSettings();
           hideNotice();
           updateHeaderRepo();
@@ -1042,12 +1318,15 @@
         });
 
         postForm.addEventListener('submit', handlePost);
+        liveSyncToggle.addEventListener('change', handleLiveSyncChange);
         syncBtn.addEventListener('click', handleSync);
         settingsBtn.addEventListener('click', openSettingsModal);
         resetSettingsBtn.addEventListener('click', handleResetSettings);
         cancelSettingsBtn.addEventListener('click', closeSettingsModal);
         noticeClose.addEventListener('click', hideNotice);
         settingsForm.addEventListener('submit', handleSettingsSubmit);
+        document.addEventListener('visibilitychange', handleVisibilityChange);
+        window.addEventListener('focus', clearUnreadTitle);
 
         settingsModal.addEventListener('click', function (event) {
           if (event.target === settingsModal && readSettings()) {
