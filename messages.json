@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584660511981830305",
-    "author": "xSolarix",
-    "content": "oh weird stuff may happen bc im not actually sending this through dc",
-    "time": "2026-12-21T19:55:07.625000+00:00"
-  },
-  {
     "id": "1584660571792609281",
     "author": "xSolarix",
     "content": "im actually sending this through github lol",
@@ -178,5 +172,11 @@
     "author": "xSolarix",
     "content": "yall have any tasks for me ur too busy to do? im just bored rn",
     "time": "2026-12-21T20:24:50.150000+00:00"
+  },
+  {
+    "id": "1584668224782471191",
+    "author": "thatlemongamer",
+    "content": "direct links to comments (like KA's `qa_expand_key` prop). this is a personal thing but also semi-necessary for what im working on",
+    "time": "2026-12-21T20:25:46.500000+00:00"
   }
 ]
