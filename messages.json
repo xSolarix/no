@@ -1,65 +1,5 @@
 [
   {
-    "id": "1584697849474453595",
-    "author": "justasidequestnpc",
-    "content": "yes",
-    "time": "2026-12-21T22:23:29.577000+00:00"
-  },
-  {
-    "id": "1584698066034761879",
-    "author": "theoculator_78152",
-    "content": "Definitely fair and I think there is room for improvement, but it would be nice to get the ai off for reasons stated earlier today by I don’t remember who.  WOW I am specific.",
-    "time": "2026-12-21T22:24:21.209000+00:00"
-  },
-  {
-    "id": "1584698115384934445",
-    "author": "jade598",
-    "content": "yeah its good",
-    "time": "2026-12-21T22:24:32.975000+00:00"
-  },
-  {
-    "id": "1584698293915615345",
-    "author": "xSolarix",
-    "content": "I have a non-potato computer and its still somehow 3 fps",
-    "time": "2026-12-21T22:25:15.540000+00:00"
-  },
-  {
-    "id": "1584698607725182988",
-    "author": "justasidequestnpc",
-    "content": "anyway i went to install `react-error-boundary` so i could catch errors in live code\nand uh\nwe may want to have somebody go look into this\n(this isn't related to the error boundary package, uninstalling it gives the same message)",
-    "time": "2026-12-21T22:26:30.358000+00:00"
-  },
-  {
-    "id": "1584699337730957319",
-    "author": "jade598",
-    "content": "```up to date, audited 236 packages in 531ms\n\n38 packages are looking for funding\n  run `npm fund` for details\n\nfound 0 vulnerabilities\nnpm warn install-scripts 1 package had install scripts blocked because they are not covered by allowScripts:\nnpm warn install-scripts   fsevents@2.3.3 (install: (install scripts present))\nnpm warn install-scripts\nnpm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.```",
-    "time": "2026-12-21T22:29:24.405000+00:00"
-  },
-  {
-    "id": "1584699795581304853",
-    "author": "justasidequestnpc",
-    "content": "huh",
-    "time": "2026-12-21T22:31:13.565000+00:00"
-  },
-  {
-    "id": "1584700232887697441",
-    "author": "thatlemongamer",
-    "content": "<@1410784406083342426>",
-    "time": "2026-12-21T22:32:57.827000+00:00"
-  },
-  {
-    "id": "1584700236448665743",
-    "author": "thatlemongamer",
-    "content": "",
-    "time": "2026-12-21T22:32:58.676000+00:00"
-  },
-  {
-    "id": "1584700371744465047",
-    "author": ".theginger",
-    "content": "Isn't email traditionally above Password?",
-    "time": "2026-12-21T22:33:30.933000+00:00"
-  },
-  {
     "id": "1584700415306629152",
     "author": "thatlemongamer",
     "content": "thats my point lol",
@@ -178,5 +118,65 @@
     "author": "xSolarix",
     "content": "bruh",
     "time": "2026-12-21T22:41:56.642000+00:00"
+  },
+  {
+    "id": "1584702712132542566",
+    "author": "debugranger",
+    "content": "oh this setup for you now?",
+    "time": "2026-12-21T22:42:48.925000+00:00"
+  },
+  {
+    "id": "1584702735360721028",
+    "author": "debugranger",
+    "content": "",
+    "time": "2026-12-21T22:42:54.463000+00:00"
+  },
+  {
+    "id": "1584702759452811299",
+    "author": "debugranger",
+    "content": "uhh <@1455645686216396843>",
+    "time": "2026-12-21T22:43:00.207000+00:00"
+  },
+  {
+    "id": "1584702772710735943",
+    "author": "bristlefrost_97",
+    "content": "can yall see the pinned comment here?https://clovercode.org/app/#/project/3e3f157f-7cb7-436b-add9-d0ea1f7d1611",
+    "time": "2026-12-21T22:43:03.368000+00:00"
+  },
+  {
+    "id": "1584702808551329925",
+    "author": "debugranger",
+    "content": "yes",
+    "time": "2026-12-21T22:43:11.913000+00:00"
+  },
+  {
+    "id": "1584702920501231706",
+    "author": "kqwq",
+    "content": "I can (I'm on mobile)",
+    "time": "2026-12-21T22:43:38.604000+00:00"
+  },
+  {
+    "id": "1584702924662243362",
+    "author": "bristlefrost_97",
+    "content": "nice! time to update it then to look better  :)",
+    "time": "2026-12-21T22:43:39.596000+00:00"
+  },
+  {
+    "id": "1584702938952106087",
+    "author": ".theginger",
+    "content": "yes",
+    "time": "2026-12-21T22:43:43.003000+00:00"
+  },
+  {
+    "id": "1584702967628701838",
+    "author": "bristlefrost_97",
+    "content": "awesome tysm guys :)",
+    "time": "2026-12-21T22:43:49.840000+00:00"
+  },
+  {
+    "id": "1584703379400032389",
+    "author": "xSolarix",
+    "content": "hows the progress on moving backend?",
+    "time": "2026-12-21T22:45:28.014000+00:00"
   }
 ]
