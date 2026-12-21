@@ -1,131 +1,5 @@
 [
   {
-    "id": "1584663566672465992",
-    "author": "legend_of_teumessian",
-    "content": "Not a problem",
-    "time": "2026-12-21T20:07:15.920000+00:00"
-  },
-  {
-    "id": "1584663612948086875",
-    "author": "legend_of_teumessian",
-    "content": "Peregrine helped also",
-    "time": "2026-12-21T20:07:26.953000+00:00"
-  },
-  {
-    "id": "1584663966234181691",
-    "author": "xSolarix",
-    "content": "test 3",
-    "time": "2026-12-21T20:08:51.183000+00:00"
-  },
-  {
-    "id": "1584664742411112479",
-    "author": "xSolarix",
-    "content": "yeah thanks",
-    "time": "2026-12-21T20:11:56.238000+00:00"
-  },
-  {
-    "id": "1584664812087152642",
-    "author": "xSolarix",
-    "content": "btw anyone not able to open new programs on clover?",
-    "time": "2026-12-21T20:12:12.850000+00:00"
-  },
-  {
-    "id": "1584665011454742601",
-    "author": "xSolarix",
-    "content": "it says unavailable, failed to fetch",
-    "time": "2026-12-21T20:13:00.383000+00:00"
-  },
-  {
-    "id": "1584665075678187623",
-    "author": "classicnoah",
-    "content": "Should the nav be topdown or go come from the right or left?",
-    "time": "2026-12-21T20:13:15.695000+00:00"
-  },
-  {
-    "id": "1584665373683351584",
-    "author": "thatlemongamer",
-    "content": "I don't know why the former needed to be stated 💀",
-    "time": "2026-12-21T20:14:26.745000+00:00"
-  },
-  {
-    "id": "1584665445976514593",
-    "author": "rollinontheboard",
-    "content": "Justin Case",
-    "time": "2026-12-21T20:14:43.981000+00:00"
-  },
-  {
-    "id": "1584665509662564363",
-    "author": "classicnoah",
-    "content": "I got the basics done for the hamburger menu but now I have to work so... I'll be back tonight lol",
-    "time": "2026-12-21T20:14:59.165000+00:00"
-  },
-  {
-    "id": "1584665560325689591",
-    "author": "classicnoah",
-    "content": "Well eat, then work",
-    "time": "2026-12-21T20:15:11.244000+00:00"
-  },
-  {
-    "id": "1584665627828813936",
-    "author": "rollinontheboard",
-    "content": "No Eatijng",
-    "time": "2026-12-21T20:15:27.338000+00:00"
-  },
-  {
-    "id": "1584667988433313873",
-    "author": "xSolarix",
-    "content": "yall have any tasks for me ur too busy to do? im just bored rn",
-    "time": "2026-12-21T20:24:50.150000+00:00"
-  },
-  {
-    "id": "1584668224782471191",
-    "author": "thatlemongamer",
-    "content": "direct links to comments (like KA's `qa_expand_key` prop). this is a personal thing but also semi-necessary for what im working on",
-    "time": "2026-12-21T20:25:46.500000+00:00"
-  },
-  {
-    "id": "1584670064337227847",
-    "author": "xSolarix",
-    "content": "minor nitpick: the flag menu doesn't fllow the dark mode setting",
-    "time": "2026-12-21T20:33:05.084000+00:00"
-  },
-  {
-    "id": "1584670135514431621",
-    "author": "xSolarix",
-    "content": "ill work on that",
-    "time": "2026-12-21T20:33:22.054000+00:00"
-  },
-  {
-    "id": "1584670697626537995",
-    "author": "rollinontheboard",
-    "content": "The f3g menu",
-    "time": "2026-12-21T20:35:36.072000+00:00"
-  },
-  {
-    "id": "1584671548957130835",
-    "author": "rollinontheboard",
-    "content": "I saw someone on KA say \"f3ged\" instead of \"flagged\"",
-    "time": "2026-12-21T20:38:59.045000+00:00"
-  },
-  {
-    "id": "1584671581081305245",
-    "author": "rollinontheboard",
-    "content": "I'm gonna FEG you! You will be totally feged down!",
-    "time": "2026-12-21T20:39:06.704000+00:00"
-  },
-  {
-    "id": "1584671584550129665",
-    "author": "thatlemongamer",
-    "content": "oh",
-    "time": "2026-12-21T20:39:07.531000+00:00"
-  },
-  {
-    "id": "1584672588343279738",
-    "author": "omnix7_______",
-    "content": "I thought you meant a slur for gays 😭😭😭😭",
-    "time": "2026-12-21T20:43:06.854000+00:00"
-  },
-  {
     "id": "1584672681750429728",
     "author": "goose_26613",
     "content": "😭",
@@ -178,5 +52,131 @@
     "author": "xSolarix",
     "content": "i tried multiple browsers, logged and not logged in, yet another machine works so",
     "time": "2026-12-21T20:56:30.184000+00:00"
+  },
+  {
+    "id": "1584676040251412694",
+    "author": "omnix7_______",
+    "content": "I’ve run into that error, it’s cuz of CORS",
+    "time": "2026-12-21T20:56:49.853000+00:00"
+  },
+  {
+    "id": "1584676077408616591",
+    "author": "omnix7_______",
+    "content": "Are you on main? What branch are u on",
+    "time": "2026-12-21T20:56:58.712000+00:00"
+  },
+  {
+    "id": "1584676493508743360",
+    "author": "thatlemongamer",
+    "content": "check my review",
+    "time": "2026-12-21T20:58:37.918000+00:00"
+  },
+  {
+    "id": "1584676828096897157",
+    "author": "qbitcat",
+    "content": "<@1455645686216396843> Isn't your Favorites / Bookmarks issue the same thing as starring?",
+    "time": "2026-12-21T20:59:57.690000+00:00"
+  },
+  {
+    "id": "1584676868236378274",
+    "author": "qbitcat",
+    "content": "I just didn't call it that",
+    "time": "2026-12-21T21:00:07.260000+00:00"
+  },
+  {
+    "id": "1584677006409207948",
+    "author": "legend_of_teumessian",
+    "content": "Whoops",
+    "time": "2026-12-21T21:00:40.203000+00:00"
+  },
+  {
+    "id": "1584677051133202525",
+    "author": "legend_of_teumessian",
+    "content": "closed it",
+    "time": "2026-12-21T21:00:50.866000+00:00"
+  },
+  {
+    "id": "1584677137065971883",
+    "author": "qbitcat",
+    "content": "lol no problem",
+    "time": "2026-12-21T21:01:11.354000+00:00"
+  },
+  {
+    "id": "1584677365425119276",
+    "author": "legend_of_teumessian",
+    "content": "@here Who is currently working on this?",
+    "time": "2026-12-21T21:02:05.799000+00:00"
+  },
+  {
+    "id": "1584677392415465597",
+    "author": "legend_of_teumessian",
+    "content": "The site I mean",
+    "time": "2026-12-21T21:02:12.234000+00:00"
+  },
+  {
+    "id": "1584677408416473299",
+    "author": "thatlemongamer",
+    "content": "me",
+    "time": "2026-12-21T21:02:16.049000+00:00"
+  },
+  {
+    "id": "1584677440347963558",
+    "author": "legend_of_teumessian",
+    "content": "And what are you working on",
+    "time": "2026-12-21T21:02:23.662000+00:00"
+  },
+  {
+    "id": "1584677447591534666",
+    "author": "justasidequestnpc",
+    "content": "i'm working on the console and i think almost there",
+    "time": "2026-12-21T21:02:25.389000+00:00"
+  },
+  {
+    "id": "1584677454834827474",
+    "author": "thatlemongamer",
+    "content": "moderation",
+    "time": "2026-12-21T21:02:27.116000+00:00"
+  },
+  {
+    "id": "1584677470685110283",
+    "author": "justasidequestnpc",
+    "content": "i think",
+    "time": "2026-12-21T21:02:30.895000+00:00"
+  },
+  {
+    "id": "1584677537152241716",
+    "author": "legend_of_teumessian",
+    "content": "Okay, can you both create an issue and add the enhancement tag",
+    "time": "2026-12-21T21:02:46.742000+00:00"
+  },
+  {
+    "id": "1584677537798295613",
+    "author": "justasidequestnpc",
+    "content": "after that i'm going to do who knows what with the js environment",
+    "time": "2026-12-21T21:02:46.896000+00:00"
+  },
+  {
+    "id": "1584677563526029334",
+    "author": "bristlefrost_97",
+    "content": "i am working on pinning comments :)",
+    "time": "2026-12-21T21:02:53.030000+00:00"
+  },
+  {
+    "id": "1584677587995852914",
+    "author": "legend_of_teumessian",
+    "content": "Create an issue",
+    "time": "2026-12-21T21:02:58.864000+00:00"
+  },
+  {
+    "id": "1584677607142858916",
+    "author": "thatlemongamer",
+    "content": "assign to ourselves?",
+    "time": "2026-12-21T21:03:03.429000+00:00"
+  },
+  {
+    "id": "1584677607813677227",
+    "author": "legend_of_teumessian",
+    "content": "Then when done you can close it",
+    "time": "2026-12-21T21:03:03.589000+00:00"
   }
 ]
