@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584655668630257869",
-    "author": "legend_of_teumessian",
-    "content": "it will work for starters but lets be real",
-    "time": "2026-12-21T19:35:52.880000+00:00"
-  },
-  {
     "id": "1584655668881784954",
     "author": "commandrew.",
     "content": "On the note of the hamburger menu, the 'settings' button just takes you to 'edit profile'. I am thinking of keeping that page but adding another, more general profile settings page with 'appearance', 'accessibility' and perhaps some pages which could be turned into account deletion/management/2-factor auth stuff.",
@@ -178,5 +172,11 @@
     "author": "rollinontheboard",
     "content": "I've had Discord since age 10",
     "time": "2026-12-21T19:55:58.174000+00:00"
+  },
+  {
+    "id": "1584661130356334648",
+    "author": "xSolarix",
+    "content": "lol so real",
+    "time": "2026-12-21T19:57:35.057000+00:00"
   }
 ]
