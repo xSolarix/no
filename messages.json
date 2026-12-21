@@ -1,89 +1,5 @@
 [
   {
-    "id": "1584682574075396147",
-    "author": "thatlemongamer",
-    "content": "what wasnt working? its blocked for me but the site works just fine",
-    "time": "2026-12-21T21:22:47.638000+00:00"
-  },
-  {
-    "id": "1584684979294707765",
-    "author": "xSolarix",
-    "content": "All programs created after we switched to sslip.io do not work for me",
-    "time": "2026-12-21T21:32:21.087000+00:00"
-  },
-  {
-    "id": "1584685042859245699",
-    "author": "xSolarix",
-    "content": "I also was not able to post programs after then",
-    "time": "2026-12-21T21:32:36.242000+00:00"
-  },
-  {
-    "id": "1584685241099092090",
-    "author": "thatlemongamer",
-    "content": "odd. they still work for me.",
-    "time": "2026-12-21T21:33:23.506000+00:00"
-  },
-  {
-    "id": "1584685263249084662",
-    "author": "thatlemongamer",
-    "content": "I think something else is blocked for you",
-    "time": "2026-12-21T21:33:28.787000+00:00"
-  },
-  {
-    "id": "1584686823983030272",
-    "author": "xSolarix",
-    "content": "either way we have to fix this because a lot of our population will be on school computers that may have the same problem",
-    "time": "2026-12-21T21:39:40.895000+00:00"
-  },
-  {
-    "id": "1584686873593512069",
-    "author": "thatlemongamer",
-    "content": "can you make the changes I requested",
-    "time": "2026-12-21T21:39:52.723000+00:00"
-  },
-  {
-    "id": "1584688054512255109",
-    "author": "xSolarix",
-    "content": "by the way im talking about clover not discord",
-    "time": "2026-12-21T21:44:34.276000+00:00"
-  },
-  {
-    "id": "1584692350234656911",
-    "author": ".theginger",
-    "content": "We stood up a quick storage server. So just did what was fast for early development. I'll configure storage.clovercode.org today",
-    "time": "2026-12-21T22:01:38.456000+00:00"
-  },
-  {
-    "id": "1584692443809448098",
-    "author": ".theginger",
-    "content": "Thats right...we didnt even have a domain when we setup the server",
-    "time": "2026-12-21T22:02:00.766000+00:00"
-  },
-  {
-    "id": "1584694799125192884",
-    "author": "theoculator_78152",
-    "content": "I'm kinda liking this (probably only because I made it), what do y'all think?",
-    "time": "2026-12-21T22:11:22.317000+00:00"
-  },
-  {
-    "id": "1584694868041801798",
-    "author": "thatlemongamer",
-    "content": "same",
-    "time": "2026-12-21T22:11:38.748000+00:00"
-  },
-  {
-    "id": "1584694948673093815",
-    "author": "theoculator_78152",
-    "content": "https://www.shadertoy.com/view/Xc3BDS",
-    "time": "2026-12-21T22:11:57.972000+00:00"
-  },
-  {
-    "id": "1584695044672061624",
-    "author": "hyunwastaken.",
-    "content": "cool also i am drowning it looks like",
-    "time": "2026-12-21T22:12:20.860000+00:00"
-  },
-  {
     "id": "1584696003141832865",
     "author": "thatlemongamer",
     "content": "homicide on my chromebook",
@@ -178,5 +94,89 @@
     "author": "xSolarix",
     "content": "I have a non-potato computer and its still somehow 3 fps",
     "time": "2026-12-21T22:25:15.540000+00:00"
+  },
+  {
+    "id": "1584698607725182988",
+    "author": "justasidequestnpc",
+    "content": "anyway i went to install `react-error-boundary` so i could catch errors in live code\nand uh\nwe may want to have somebody go look into this\n(this isn't related to the error boundary package, uninstalling it gives the same message)",
+    "time": "2026-12-21T22:26:30.358000+00:00"
+  },
+  {
+    "id": "1584699337730957319",
+    "author": "jade598",
+    "content": "```up to date, audited 236 packages in 531ms\n\n38 packages are looking for funding\n  run `npm fund` for details\n\nfound 0 vulnerabilities\nnpm warn install-scripts 1 package had install scripts blocked because they are not covered by allowScripts:\nnpm warn install-scripts   fsevents@2.3.3 (install: (install scripts present))\nnpm warn install-scripts\nnpm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.```",
+    "time": "2026-12-21T22:29:24.405000+00:00"
+  },
+  {
+    "id": "1584699795581304853",
+    "author": "justasidequestnpc",
+    "content": "huh",
+    "time": "2026-12-21T22:31:13.565000+00:00"
+  },
+  {
+    "id": "1584700232887697441",
+    "author": "thatlemongamer",
+    "content": "<@1410784406083342426>",
+    "time": "2026-12-21T22:32:57.827000+00:00"
+  },
+  {
+    "id": "1584700236448665743",
+    "author": "thatlemongamer",
+    "content": "",
+    "time": "2026-12-21T22:32:58.676000+00:00"
+  },
+  {
+    "id": "1584700371744465047",
+    "author": ".theginger",
+    "content": "Isn't email traditionally above Password?",
+    "time": "2026-12-21T22:33:30.933000+00:00"
+  },
+  {
+    "id": "1584700415306629152",
+    "author": "thatlemongamer",
+    "content": "thats my point lol",
+    "time": "2026-12-21T22:33:41.319000+00:00"
+  },
+  {
+    "id": "1584700491269406740",
+    "author": "thatlemongamer",
+    "content": "",
+    "time": "2026-12-21T22:33:59.430000+00:00"
+  },
+  {
+    "id": "1584700535607533671",
+    "author": "jade598",
+    "content": "I thought I made a commit fixing that",
+    "time": "2026-12-21T22:34:10.001000+00:00"
+  },
+  {
+    "id": "1584700578691289141",
+    "author": ".theginger",
+    "content": "well...you didn't commit to it",
+    "time": "2026-12-21T22:34:20.273000+00:00"
+  },
+  {
+    "id": "1584700595737198592",
+    "author": ".theginger",
+    "content": "https://klipy.com/gifs/toddlers-and-tiaras-big-grin-1",
+    "time": "2026-12-21T22:34:24.337000+00:00"
+  },
+  {
+    "id": "1584700626346975252",
+    "author": "thatlemongamer",
+    "content": "bros obsessed with this gif",
+    "time": "2026-12-21T22:34:31.635000+00:00"
+  },
+  {
+    "id": "1584700636446990387",
+    "author": "jade598",
+    "content": "makes sense",
+    "time": "2026-12-21T22:34:34.043000+00:00"
+  },
+  {
+    "id": "1584700664632573954",
+    "author": ".theginger",
+    "content": "https://klipy.com/gifs/toddlers-and-tiaras-big-grin-1",
+    "time": "2026-12-21T22:34:40.763000+00:00"
   }
 ]
