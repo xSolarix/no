@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584660571792609281",
-    "author": "xSolarix",
-    "content": "im actually sending this through github lol",
-    "time": "2026-12-21T19:55:21.885000+00:00"
-  },
-  {
     "id": "1584660592147300363",
     "author": "thatlemongamer",
     "content": "Why",
@@ -178,5 +172,11 @@
     "author": "thatlemongamer",
     "content": "direct links to comments (like KA's `qa_expand_key` prop). this is a personal thing but also semi-necessary for what im working on",
     "time": "2026-12-21T20:25:46.500000+00:00"
+  },
+  {
+    "id": "1584670064337227847",
+    "author": "xSolarix",
+    "content": "minor nitpick: the flag menu doesn't fllow the dark mode setting",
+    "time": "2026-12-21T20:33:05.084000+00:00"
   }
 ]
