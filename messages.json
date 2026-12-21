@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584675247666368614",
-    "author": "xSolarix",
-    "content": "welcome",
-    "time": "2026-12-21T20:53:40.886000+00:00"
-  },
-  {
     "id": "1584675877491572872",
     "author": "xSolarix",
     "content": "so just to be clear, none of you have had this 'failed to fetch' error for creating and looking at projects?",
@@ -178,5 +172,11 @@
     "author": "thatlemongamer",
     "content": "he's right about this",
     "time": "2026-12-21T21:15:18.422000+00:00"
+  },
+  {
+    "id": "1584681660916432909",
+    "author": "xSolarix",
+    "content": "its the reason why it wasnt working for me",
+    "time": "2026-12-21T21:19:09.924000+00:00"
   }
 ]
