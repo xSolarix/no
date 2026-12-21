@@ -1,47 +1,5 @@
 [
   {
-    "id": "1584677835052814480",
-    "author": "legend_of_teumessian",
-    "content": "Need to get used to this workflow",
-    "time": "2026-12-21T21:03:57.767000+00:00"
-  },
-  {
-    "id": "1584679475369746503",
-    "author": "xSolarix",
-    "content": "yall why we using storage.64-130-34-143.sslip.io for the backend? itd be much more robust to use something like storage.clovercode.org",
-    "time": "2026-12-21T21:10:28.849000+00:00"
-  },
-  {
-    "id": "1584679534333001789",
-    "author": "xSolarix",
-    "content": "plus a lot of people here would use school laptops and those block sslip.io for who knows what reason",
-    "time": "2026-12-21T21:10:42.907000+00:00"
-  },
-  {
-    "id": "1584680689926930493",
-    "author": "thatlemongamer",
-    "content": "he's right about this",
-    "time": "2026-12-21T21:15:18.422000+00:00"
-  },
-  {
-    "id": "1584681660916432909",
-    "author": "xSolarix",
-    "content": "its the reason why it wasnt working for me",
-    "time": "2026-12-21T21:19:09.924000+00:00"
-  },
-  {
-    "id": "1584682287180812359",
-    "author": "justasidequestnpc",
-    "content": "wait why is this a bot",
-    "time": "2026-12-21T21:21:39.237000+00:00"
-  },
-  {
-    "id": "1584682506903486568",
-    "author": "thatlemongamer",
-    "content": "he can't have discord",
-    "time": "2026-12-21T21:22:31.623000+00:00"
-  },
-  {
     "id": "1584682574075396147",
     "author": "thatlemongamer",
     "content": "what wasnt working? its blocked for me but the site works just fine",
@@ -178,5 +136,47 @@
     "author": "rollinontheboard",
     "content": "ja",
     "time": "2026-12-21T22:18:57.410000+00:00"
+  },
+  {
+    "id": "1584697459031146782",
+    "author": ".theginger",
+    "content": "I was partial to the AI slop.",
+    "time": "2026-12-21T22:21:56.488000+00:00"
+  },
+  {
+    "id": "1584697476529659986",
+    "author": ".theginger",
+    "content": "Less distracting",
+    "time": "2026-12-21T22:22:00.660000+00:00"
+  },
+  {
+    "id": "1584697509346025624",
+    "author": ".theginger",
+    "content": "But yours draws your eye to the name",
+    "time": "2026-12-21T22:22:08.484000+00:00"
+  },
+  {
+    "id": "1584697849474453595",
+    "author": "justasidequestnpc",
+    "content": "yes",
+    "time": "2026-12-21T22:23:29.577000+00:00"
+  },
+  {
+    "id": "1584698066034761879",
+    "author": "theoculator_78152",
+    "content": "Definitely fair and I think there is room for improvement, but it would be nice to get the ai off for reasons stated earlier today by I don’t remember who.  WOW I am specific.",
+    "time": "2026-12-21T22:24:21.209000+00:00"
+  },
+  {
+    "id": "1584698115384934445",
+    "author": "jade598",
+    "content": "yeah its good",
+    "time": "2026-12-21T22:24:32.975000+00:00"
+  },
+  {
+    "id": "1584698293915615345",
+    "author": "xSolarix",
+    "content": "I have a non-potato computer and its still somehow 3 fps",
+    "time": "2026-12-21T22:25:15.540000+00:00"
   }
 ]
