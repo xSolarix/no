@@ -19,6 +19,11 @@
         --text-muted: #6a737d;
         --accent: #24292e;
         --accent-hover: #3b434b;
+        --link: #0969da;
+        --mention-bg: #e8f1fb;
+        --mention-text: #1a56a0;
+        --mention-me-bg: #fff8e6;
+        --mention-me-bar: #d49b2a;
         --error-bg: #fff5f5;
         --error-border: #e8c4c4;
         --error-text: #7a2323;
@@ -308,6 +313,27 @@
         border-bottom: 1px solid var(--border);
         font-size: 12px;
         color: var(--text-muted);
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .show-older-bar {
+        display: none;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+        justify-content: center;
+      }
+
+      .show-older-bar.is-visible {
+        display: flex;
+      }
+
+      .show-older-btn {
+        height: 28px;
+        padding: 0 12px;
+        font-size: 12px;
+        color: var(--text-secondary);
+        background-color: var(--surface-muted);
       }
 
       .entries-list {
@@ -317,17 +343,57 @@
         padding: 0;
       }
 
+      .gap-divider {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 0;
+        color: var(--text-muted);
+        font-family: var(--font-mono);
+        font-size: 11px;
+        letter-spacing: 0.01em;
+      }
+
+      .gap-divider::before,
+      .gap-divider::after {
+        content: "";
+        flex: 1 1 auto;
+        height: 1px;
+        background-color: var(--border);
+      }
+
+      .gap-divider-label {
+        white-space: nowrap;
+      }
+
       .entry-row {
+        position: relative;
         display: grid;
         grid-template-columns: 152px 1fr;
         gap: 16px;
-        padding: 14px 0;
+        padding: 14px 8px;
+        margin: 0 -8px;
         border-bottom: 1px solid var(--border);
         align-items: start;
+        border-radius: 3px;
+        transition: background-color 120ms ease;
+      }
+
+      .entry-row:hover {
+        background-color: #fafbfc;
       }
 
       .entry-row:last-child {
         border-bottom: none;
+      }
+
+      .entry-row.is-mention-me {
+        background-color: var(--mention-me-bg);
+        box-shadow: inset 3px 0 0 var(--mention-me-bar);
+      }
+
+      .entry-row.is-mention-me:hover {
+        background-color: #fdf3d7;
       }
 
       .entry-meta {
@@ -351,6 +417,11 @@
         font-weight: 500;
       }
 
+      .entry-body {
+        min-width: 0;
+        padding-right: 54px;
+      }
+
       .entry-content {
         font-size: 14px;
         line-height: 1.6;
@@ -363,6 +434,117 @@
       .entry-empty-text {
         color: var(--text-muted);
         font-style: italic;
+      }
+
+      .entry-reply-btn {
+        position: absolute;
+        top: 10px;
+        right: 8px;
+        height: 24px;
+        padding: 0 8px;
+        font-family: var(--font-sans);
+        font-size: 11.5px;
+        font-weight: 500;
+        color: var(--text-secondary);
+        background-color: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
+        cursor: pointer;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 120ms ease, background-color 120ms ease, color 120ms ease;
+      }
+
+      .entry-row:hover .entry-reply-btn,
+      .entry-row:focus-within .entry-reply-btn,
+      .entry-reply-btn:focus-visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .entry-reply-btn:hover {
+        background-color: var(--surface-muted);
+        color: var(--text);
+      }
+
+      .mention-badge {
+        display: inline-block;
+        padding: 0 4px;
+        border-radius: 3px;
+        background-color: var(--mention-bg);
+        color: var(--mention-text);
+        font-weight: 500;
+        font-size: 0.96em;
+        line-height: 1.45;
+      }
+
+      .entry-link {
+        color: var(--link);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        text-decoration-color: rgba(9, 105, 218, 0.35);
+      }
+
+      .entry-link:hover {
+        text-decoration-color: var(--link);
+      }
+
+      .entry-media {
+        margin-top: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start;
+      }
+
+      .entry-image-link {
+        display: inline-block;
+        max-width: 100%;
+        border-radius: 6px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        background-color: var(--surface-muted);
+        line-height: 0;
+        transition: border-color 120ms ease;
+      }
+
+      .entry-image-link:hover {
+        border-color: var(--border-strong);
+      }
+
+      .entry-image {
+        display: block;
+        max-height: 220px;
+        max-width: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        border-radius: 6px;
+      }
+
+      .entry-file-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        max-width: 100%;
+        padding: 5px 10px;
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
+        background-color: var(--surface-muted);
+        color: var(--link);
+        font-family: var(--font-mono);
+        font-size: 12px;
+        text-decoration: none;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        transition: background-color 120ms ease, border-color 120ms ease;
+      }
+
+      .entry-file-link:hover {
+        background-color: #eef1f4;
+        border-color: #adb3ba;
+        text-decoration: underline;
       }
 
       .empty-state {
@@ -386,13 +568,18 @@
 
       /* Composer */
       .composer {
-        padding: 18px 28px 22px;
+        position: sticky;
+        bottom: 0;
+        padding: 16px 28px 20px;
         border-top: 1px solid var(--border);
         background-color: var(--surface-muted);
+        z-index: 10;
       }
 
       .composer-label {
-        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         margin-bottom: 8px;
         font-size: 12px;
         font-weight: 600;
@@ -401,23 +588,43 @@
         letter-spacing: 0.04em;
       }
 
+      .composer-as {
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        font-weight: 400;
+        color: var(--text-muted);
+        text-transform: none;
+        letter-spacing: 0;
+      }
+
       .composer-form {
         display: flex;
-        align-items: center;
+        align-items: flex-end;
         gap: 8px;
       }
 
-      .composer-input {
+      .composer-input-wrap {
+        position: relative;
         flex: 1 1 auto;
-        height: 36px;
-        padding: 0 11px;
+        min-width: 0;
+      }
+
+      .composer-input {
+        display: block;
+        width: 100%;
+        min-height: 36px;
+        max-height: 160px;
+        padding: 7px 11px;
         font-family: var(--font-sans);
         font-size: 13.5px;
+        line-height: 1.45;
         color: var(--text);
         background-color: var(--surface);
         border: 1px solid var(--border-strong);
         border-radius: 4px;
         outline: none;
+        resize: none;
+        overflow-y: auto;
         transition: border-color 120ms ease;
       }
 
@@ -432,6 +639,54 @@
       .composer-submit {
         height: 36px;
         padding: 0 16px;
+        flex-shrink: 0;
+      }
+
+      /* @mention autocomplete */
+      .mention-menu {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: calc(100% + 6px);
+        max-height: 220px;
+        overflow-y: auto;
+        background-color: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 6px;
+        box-shadow: 0 6px 18px rgba(36, 41, 46, 0.12);
+        list-style: none;
+        margin: 0;
+        padding: 4px;
+        display: none;
+        z-index: 20;
+      }
+
+      .mention-menu.is-open {
+        display: block;
+      }
+
+      .mention-option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 6px 10px;
+        border-radius: 4px;
+        font-size: 13px;
+        color: var(--text);
+        cursor: pointer;
+      }
+
+      .mention-option:hover,
+      .mention-option.is-active {
+        background-color: var(--mention-bg);
+        color: var(--mention-text);
+      }
+
+      .mention-option-id {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--text-muted);
       }
 
       .composer-hint {
@@ -440,8 +695,9 @@
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        font-size: 12px;
+        font-size: 11.5px;
         color: var(--text-muted);
+        flex-wrap: wrap;
       }
 
       .mono {
@@ -565,17 +821,28 @@
         .entry-row {
           grid-template-columns: 1fr;
           gap: 4px;
-          padding: 12px 0;
+          padding: 12px 6px;
+          margin: 0 -6px;
         }
 
         .entry-meta {
           display: flex;
           align-items: baseline;
           gap: 10px;
+          padding-right: 54px;
         }
 
         .entry-author {
           margin-top: 0;
+        }
+
+        .entry-body {
+          padding-right: 0;
+        }
+
+        .entry-reply-btn {
+          opacity: 0.72;
+          pointer-events: auto;
         }
 
         .composer-form {
@@ -614,6 +881,10 @@
           <span id="syncText" class="mono">Refreshes every 4s</span>
         </div>
 
+        <div class="show-older-bar" id="showOlderBar">
+          <button type="button" class="btn show-older-btn" id="showOlderBtn">Show older messages</button>
+        </div>
+
         <ul class="entries-list" id="entryList">
           <li class="empty-state">
             <h2>Loading entries&hellip;</h2>
@@ -623,20 +894,28 @@
       </main>
 
       <footer class="composer">
-        <label class="composer-label" for="entryInput">Add Note / Changelog Entry</label>
+        <label class="composer-label" for="entryInput">
+          <span>Add Note / Changelog Entry</span>
+          <span class="composer-as" id="composerAs">Posting as xSolarix</span>
+        </label>
         <form class="composer-form" id="postForm" autocomplete="off">
-          <input
-            type="text"
-            class="composer-input"
-            id="entryInput"
-            placeholder="Describe an update or note, then press Enter&hellip;"
-            maxlength="2000"
-            aria-label="Changelog entry"
-          />
+          <div class="composer-input-wrap">
+            <ul class="mention-menu" id="mentionMenu" role="listbox" aria-label="Mention suggestions"></ul>
+            <textarea
+              rows="1"
+              class="composer-input"
+              id="entryInput"
+              placeholder="Write a note, type @ to mention someone, Enter to send…"
+              maxlength="2000"
+              aria-label="Changelog entry"
+              aria-autocomplete="list"
+              aria-controls="mentionMenu"
+            ></textarea>
+          </div>
           <button type="submit" class="btn btn-primary composer-submit" id="postBtn">Post Entry</button>
         </form>
         <div class="composer-hint">
-          <span>Dispatches <span class="mono">send.yml</span> on <span class="mono">main</span> and checks for updates after 8s, 13s, and 18s.</span>
+          <span>Enter sends &middot; Shift+Enter newline &middot; &uarr; recalls last sent &middot; checks at 8s, 13s, 18s.</span>
           <span class="mono" id="charCount">0 / 2000</span>
         </div>
       </footer>
@@ -654,12 +933,20 @@
 
         <div class="field">
           <label for="ghUserInput">GitHub Username</label>
-          <input id="ghUserInput" type="text" placeholder="octocat" required />
+          <input id="ghUserInput" type="text" placeholder="xSolarix" required />
         </div>
 
         <div class="field">
           <label for="ghRepoInput">Repository Name</label>
-          <input id="ghRepoInput" type="text" placeholder="project-notes" required />
+          <input id="ghRepoInput" type="text" placeholder="no" required />
+        </div>
+
+        <div class="field">
+          <label for="displayNameInput">Display Name</label>
+          <input id="displayNameInput" type="text" placeholder="xSolarix" maxlength="80" />
+          <div class="field-hint">
+            Passed as <span class="mono">username</span> when dispatching <span class="mono">send.yml</span> (defaults to <span class="mono">xSolarix</span>).
+          </div>
         </div>
 
         <div class="field">
@@ -688,15 +975,23 @@
           user: 'relay_gh_username',
           repo: 'relay_gh_repo',
           pat: 'relay_gh_pat',
+          displayName: 'relay_display_name',
+          userMap: 'relay_user_map',
+          lastSent: 'relay_last_sent',
         };
 
         var BASE_TITLE = 'Project Changelog & Notes';
         var DEFAULT_OWNER = 'xSolarix';
         var DEFAULT_REPO = 'no';
+        var DEFAULT_DISPLAY_NAME = 'xSolarix';
+        var DEFAULT_BRANCH = 'main';
         var POLL_INTERVAL_MS = 4000;
         var LIVE_SYNC_INTERVAL_MS = 45000;
-        var DEFAULT_BRANCH = 'main';
+        var SEND_COOLDOWN_MS = 3000;
+        var TIME_GAP_MS = 15 * 60 * 1000;
         var AUTO_SCROLL_THRESHOLD_PX = 120;
+        var INITIAL_VISIBLE_COUNT = 25;
+        var OLDER_BATCH_SIZE = 25;
 
         var repoLabel = document.getElementById('repoLabel');
         var liveSyncLabel = document.getElementById('liveSyncLabel');
@@ -708,38 +1003,111 @@
         var noticeClose = document.getElementById('noticeClose');
         var entryCount = document.getElementById('entryCount');
         var syncText = document.getElementById('syncText');
+        var showOlderBar = document.getElementById('showOlderBar');
+        var showOlderBtn = document.getElementById('showOlderBtn');
         var entryList = document.getElementById('entryList');
         var postForm = document.getElementById('postForm');
         var entryInput = document.getElementById('entryInput');
         var postBtn = document.getElementById('postBtn');
+        var composerAs = document.getElementById('composerAs');
+        var mentionMenu = document.getElementById('mentionMenu');
         var charCount = document.getElementById('charCount');
         var settingsModal = document.getElementById('settingsModal');
         var settingsForm = document.getElementById('settingsForm');
         var settingsError = document.getElementById('settingsError');
         var ghUserInput = document.getElementById('ghUserInput');
         var ghRepoInput = document.getElementById('ghRepoInput');
+        var displayNameInput = document.getElementById('displayNameInput');
         var ghPatInput = document.getElementById('ghPatInput');
         var resetSettingsBtn = document.getElementById('resetSettingsBtn');
         var cancelSettingsBtn = document.getElementById('cancelSettingsBtn');
 
         var lastPayloadKey = null;
+        var currentEntries = [];
+        var visibleCount = INITIAL_VISIBLE_COUNT;
+        var hasExpandedOlder = false;
         var hasLoadedOnce = false;
         var seenEntryKeys = new Set();
         var unreadCount = 0;
         var scheduledTimers = [];
         var liveSyncTimer = null;
         var noticeTimer = null;
+        var cooldownTimer = null;
         var isPosting = false;
+        var isCooldownActive = false;
         var isSyncing = false;
         var isLiveSyncEnabled = false;
+        var userIdToName = readUserMap();
+        var lastSentMessage = readLastSent();
+        var mentionMatches = [];
+        var activeMentionIndex = 0;
+        var activeMentionRange = null;
 
-        function escapeHtml(value) {
-          return String(value == null ? '' : value)
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;')
-            .replace(/'/g, '&#39;');
+        function readDisplayName() {
+          try {
+            var name = (localStorage.getItem(STORAGE_KEYS.displayName) || '').trim();
+            return name || DEFAULT_DISPLAY_NAME;
+          } catch (_err) {
+            return DEFAULT_DISPLAY_NAME;
+          }
+        }
+
+        function saveDisplayName(name) {
+          var clean = (name || '').trim().slice(0, 80) || DEFAULT_DISPLAY_NAME;
+          try {
+            localStorage.setItem(STORAGE_KEYS.displayName, clean);
+          } catch (_err) {
+            // Ignore storage errors
+          }
+          return clean;
+        }
+
+        function readUserMap() {
+          try {
+            var raw = localStorage.getItem(STORAGE_KEYS.userMap);
+            if (!raw) return {};
+            var parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+              var clean = {};
+              var keys = Object.keys(parsed);
+              for (var i = 0; i < keys.length; i++) {
+                var id = keys[i];
+                var uname = parsed[id];
+                if (/^\d+$/.test(id) && typeof uname === 'string' && uname.trim()) {
+                  clean[id] = uname.trim();
+                }
+              }
+              return clean;
+            }
+          } catch (_err) {
+            return {};
+          }
+          return {};
+        }
+
+        function saveUserMap() {
+          try {
+            localStorage.setItem(STORAGE_KEYS.userMap, JSON.stringify(userIdToName));
+          } catch (_err) {
+            // Ignore storage errors
+          }
+        }
+
+        function readLastSent() {
+          try {
+            return localStorage.getItem(STORAGE_KEYS.lastSent) || '';
+          } catch (_err) {
+            return '';
+          }
+        }
+
+        function saveLastSent(text) {
+          lastSentMessage = text;
+          try {
+            localStorage.setItem(STORAGE_KEYS.lastSent, text);
+          } catch (_err) {
+            // Ignore storage errors
+          }
         }
 
         function readSettings() {
@@ -748,7 +1116,7 @@
             var repo = (localStorage.getItem(STORAGE_KEYS.repo) || '').trim();
             var pat = (localStorage.getItem(STORAGE_KEYS.pat) || '').trim();
             if (user && repo && pat) {
-              return { user: user, repo: repo, pat: pat };
+              return { user: user, repo: repo, pat: pat, displayName: readDisplayName() };
             }
           } catch (_err) {
             return null;
@@ -756,10 +1124,11 @@
           return null;
         }
 
-        function saveSettings(user, repo, pat) {
+        function saveSettings(user, repo, pat, displayName) {
           localStorage.setItem(STORAGE_KEYS.user, user);
           localStorage.setItem(STORAGE_KEYS.repo, repo);
           localStorage.setItem(STORAGE_KEYS.pat, pat);
+          saveDisplayName(displayName);
         }
 
         function clearSettings() {
@@ -767,6 +1136,7 @@
             localStorage.removeItem(STORAGE_KEYS.user);
             localStorage.removeItem(STORAGE_KEYS.repo);
             localStorage.removeItem(STORAGE_KEYS.pat);
+            localStorage.removeItem(STORAGE_KEYS.displayName);
           } catch (_err) {
             // Ignore storage errors
           }
@@ -813,9 +1183,11 @@
 
         function updateHeaderRepo() {
           var settings = readSettings();
+          var displayName = readDisplayName();
           repoLabel.textContent = settings
             ? settings.user + '/' + settings.repo + ' · ' + DEFAULT_BRANCH
             : 'Repository not configured';
+          composerAs.textContent = 'Posting as ' + displayName;
         }
 
         function openSettingsModal() {
@@ -823,8 +1195,9 @@
           settingsError.textContent = '';
           settingsError.className = 'modal-error';
 
-          ghUserInput.value = current ? current.user : '';
-          ghRepoInput.value = current ? current.repo : '';
+          ghUserInput.value = current ? current.user : DEFAULT_OWNER;
+          ghRepoInput.value = current ? current.repo : DEFAULT_REPO;
+          displayNameInput.value = readDisplayName();
           ghPatInput.value = current ? current.pat : '';
 
           resetSettingsBtn.style.display = current ? 'inline' : 'none';
@@ -842,6 +1215,58 @@
 
         function isValidGhName(value) {
           return /^[A-Za-z0-9_.-]+$/.test(value);
+        }
+
+        function safeHttpUrl(raw) {
+          if (typeof raw !== 'string') return null;
+          var trimmed = raw.trim();
+          if (!trimmed) return null;
+          try {
+            var parsed = new URL(trimmed);
+            if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+              return parsed.href;
+            }
+          } catch (_err) {
+            return null;
+          }
+          return null;
+        }
+
+        function isLikelyImageUrl(url, contentType) {
+          if (typeof contentType === 'string' && contentType.toLowerCase().indexOf('image/') === 0) {
+            return true;
+          }
+          var safe = safeHttpUrl(url);
+          if (!safe) return false;
+          try {
+            var parsed = new URL(safe);
+            var pathname = parsed.pathname.toLowerCase();
+            if (/\.(png|jpe?g|gif|webp|avif|bmp|svg)$/.test(pathname)) {
+              return true;
+            }
+            var host = parsed.hostname.toLowerCase();
+            if (
+              (host === 'media.tenor.com' || host === 'c.tenor.com' || host === 'media.giphy.com' || host === 'i.giphy.com') &&
+              !pathname.endsWith('.mp4') &&
+              !pathname.endsWith('.webm')
+            ) {
+              return true;
+            }
+          } catch (_err) {
+            return false;
+          }
+          return false;
+        }
+
+        function extractFilenameFromUrl(url) {
+          try {
+            var parsed = new URL(url);
+            var parts = parsed.pathname.split('/');
+            var last = parts[parts.length - 1] || '';
+            return decodeURIComponent(last) || parsed.hostname;
+          } catch (_err) {
+            return 'attachment';
+          }
         }
 
         function formatTimestamp(isoString) {
@@ -866,12 +1291,316 @@
           );
         }
 
+        function formatDividerDate(date) {
+          try {
+            return date.toLocaleString(undefined, {
+              month: 'short',
+              day: 'numeric',
+              hour: 'numeric',
+              minute: '2-digit',
+            });
+          } catch (_err) {
+            return formatTimestamp(date.toISOString());
+          }
+        }
+
+        function formatGapDuration(diffMs) {
+          var totalMinutes = Math.round(diffMs / 60000);
+          if (totalMinutes < 60) {
+            return totalMinutes + 'm later';
+          }
+          var totalHours = Math.floor(totalMinutes / 60);
+          var remMinutes = totalMinutes % 60;
+          if (totalHours < 24) {
+            return remMinutes > 0 ? totalHours + 'h ' + remMinutes + 'm later' : totalHours + 'h later';
+          }
+          var days = Math.floor(totalHours / 24);
+          var remHours = totalHours % 24;
+          return remHours > 0 ? days + 'd ' + remHours + 'h later' : days + 'd later';
+        }
+
+        function updateUserMapFromEntries(entries) {
+          var changed = false;
+          for (var i = 0; i < entries.length; i++) {
+            var item = entries[i] || {};
+            if (
+              typeof item.author_id === 'string' &&
+              /^\d+$/.test(item.author_id) &&
+              typeof item.author === 'string' &&
+              item.author.trim()
+            ) {
+              var aName = item.author.trim();
+              if (userIdToName[item.author_id] !== aName) {
+                userIdToName[item.author_id] = aName;
+                changed = true;
+              }
+            }
+            if (item.mentions && typeof item.mentions === 'object' && !Array.isArray(item.mentions)) {
+              var ids = Object.keys(item.mentions);
+              for (var j = 0; j < ids.length; j++) {
+                var mid = ids[j];
+                var mname = item.mentions[mid];
+                if (/^\d+$/.test(mid) && typeof mname === 'string' && mname.trim()) {
+                  var cleanName = mname.trim();
+                  if (userIdToName[mid] !== cleanName) {
+                    userIdToName[mid] = cleanName;
+                    changed = true;
+                  }
+                }
+              }
+            }
+          }
+          if (changed) {
+            saveUserMap();
+          }
+        }
+
+        function getKnownUsersList() {
+          var byLower = Object.create(null);
+          var ids = Object.keys(userIdToName);
+          for (var i = 0; i < ids.length; i++) {
+            var id = ids[i];
+            var name = userIdToName[id];
+            if (!name) continue;
+            var lower = name.toLowerCase();
+            if (!byLower[lower]) {
+              byLower[lower] = { id: id, username: name };
+            }
+          }
+          var list = Object.keys(byLower).map(function (k) {
+            return byLower[k];
+          });
+          list.sort(function (a, b) {
+            return b.username.length - a.username.length || a.username.localeCompare(b.username);
+          });
+          return list;
+        }
+
+        function getMyUserIds(displayNameLower) {
+          var ids = Object.create(null);
+          if (!displayNameLower) return ids;
+          var keys = Object.keys(userIdToName);
+          for (var i = 0; i < keys.length; i++) {
+            var id = keys[i];
+            if ((userIdToName[id] || '').toLowerCase() === displayNameLower) {
+              ids[id] = true;
+            }
+          }
+          return ids;
+        }
+
+        function escapeRegExp(str) {
+          return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        }
+
+        function convertOutgoingMentions(text) {
+          if (!text || text.indexOf('@') === -1) return text;
+          var users = getKnownUsersList();
+          if (users.length === 0) return text;
+
+          var output = text;
+          for (var i = 0; i < users.length; i++) {
+            var u = users[i];
+            var pattern = new RegExp('(^|[\\s([>{,;:])@' + escapeRegExp(u.username) + '(?=$|[\\s)\\]}.,!?;:])', 'gi');
+            output = output.replace(pattern, '$1<@' + u.id + '>');
+          }
+          return output;
+        }
+
+        function splitTrailingPunctuation(rawUrl) {
+          var url = rawUrl;
+          var trailing = '';
+          while (url.length > 0 && /[.,!?;:'")\]]/.test(url.charAt(url.length - 1))) {
+            var last = url.charAt(url.length - 1);
+            if (last === ')' && url.indexOf('(') !== -1) {
+              var openCount = (url.match(/\(/g) || []).length;
+              var closeCount = (url.match(/\)/g) || []).length;
+              if (closeCount <= openCount) break;
+            }
+            trailing = last + trailing;
+            url = url.slice(0, -1);
+          }
+          return { url: url, trailing: trailing };
+        }
+
+        function createLinkElement(url, labelText, className) {
+          var safe = safeHttpUrl(url);
+          if (!safe) {
+            return document.createTextNode(labelText);
+          }
+          var a = document.createElement('a');
+          a.href = safe;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.className = className || 'entry-link';
+          a.textContent = labelText;
+          return a;
+        }
+
+        function createImagePreviewElement(url, altText) {
+          var safe = safeHttpUrl(url);
+          if (!safe) return null;
+
+          var link = document.createElement('a');
+          link.href = safe;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.className = 'entry-image-link';
+          link.title = 'Open full image in a new tab';
+
+          var img = document.createElement('img');
+          img.src = safe;
+          img.alt = altText || 'Image attachment';
+          img.loading = 'lazy';
+          img.className = 'entry-image';
+          img.addEventListener('error', function () {
+            var fallback = createLinkElement(safe, altText || extractFilenameFromUrl(safe), 'entry-file-link');
+            if (link.parentNode) {
+              link.parentNode.replaceChild(fallback, link);
+            }
+          });
+
+          link.appendChild(img);
+          return link;
+        }
+
+        function createFileAttachmentElement(url, filename) {
+          var safe = safeHttpUrl(url);
+          if (!safe) return null;
+
+          var a = document.createElement('a');
+          a.href = safe;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.className = 'entry-file-link';
+          a.title = filename || safe;
+          a.textContent = 'File: ' + (filename || extractFilenameFromUrl(safe));
+          return a;
+        }
+
+        function buildMessageContentAndDetectMention(content, itemMentions, myNameLower, myIds, inlineImageUrls) {
+          var container = document.createElement('div');
+          container.className = 'entry-content';
+
+          var mentionsMe = false;
+          var tokenRegex = /<@!?(\d+)>|https?:\/\/[^\s<>]+/g;
+          var lastIndex = 0;
+          var match;
+
+          while ((match = tokenRegex.exec(content)) !== null) {
+            if (match.index > lastIndex) {
+              var plainChunk = content.slice(lastIndex, match.index);
+              container.appendChild(document.createTextNode(plainChunk));
+              if (myNameLower && checkPlainMentionMe(plainChunk, myNameLower)) {
+                mentionsMe = true;
+              }
+            }
+
+            if (match[1]) {
+              var userId = match[1];
+              var resolvedName = (itemMentions && itemMentions[userId]) || userIdToName[userId] || userId;
+              var badge = document.createElement('span');
+              badge.className = 'mention-badge';
+              badge.textContent = '@' + resolvedName;
+              badge.title = resolvedName === userId ? 'User ID ' + userId : '@' + resolvedName + ' (' + userId + ')';
+              container.appendChild(badge);
+
+              if (myIds[userId] || (myNameLower && resolvedName.toLowerCase() === myNameLower)) {
+                mentionsMe = true;
+              }
+            } else {
+              var split = splitTrailingPunctuation(match[0]);
+              var safeUrl = safeHttpUrl(split.url);
+              if (safeUrl) {
+                container.appendChild(createLinkElement(safeUrl, split.url, 'entry-link'));
+                if (isLikelyImageUrl(safeUrl, '')) {
+                  inlineImageUrls.push(safeUrl);
+                }
+              } else {
+                container.appendChild(document.createTextNode(split.url));
+              }
+              if (split.trailing) {
+                container.appendChild(document.createTextNode(split.trailing));
+              }
+            }
+
+            lastIndex = tokenRegex.lastIndex;
+          }
+
+          if (lastIndex < content.length) {
+            var tailChunk = content.slice(lastIndex);
+            container.appendChild(document.createTextNode(tailChunk));
+            if (myNameLower && checkPlainMentionMe(tailChunk, myNameLower)) {
+              mentionsMe = true;
+            }
+          }
+
+          return { node: container, mentionsMe: mentionsMe };
+        }
+
+        function checkPlainMentionMe(text, myNameLower) {
+          if (!text || !myNameLower || text.indexOf('@') === -1) return false;
+          var re = new RegExp('(^|[\\s([>{,;:])@' + escapeRegExp(myNameLower) + '(?=$|[\\s)\\]}.,!?;:])', 'i');
+          return re.test(text);
+        }
+
+        function normalizeAttachments(item) {
+          var raw = Array.isArray(item.attachments) ? item.attachments : [];
+          var result = [];
+          for (var i = 0; i < raw.length; i++) {
+            var att = raw[i];
+            if (typeof att === 'string') {
+              var strUrl = safeHttpUrl(att);
+              if (strUrl) {
+                result.push({ url: strUrl, filename: extractFilenameFromUrl(strUrl), contentType: '' });
+              }
+            } else if (att && typeof att === 'object') {
+              var objUrl = safeHttpUrl(att.url);
+              if (objUrl) {
+                result.push({
+                  url: objUrl,
+                  filename: typeof att.filename === 'string' && att.filename.trim() ? att.filename.trim() : extractFilenameFromUrl(objUrl),
+                  contentType: typeof att.content_type === 'string' ? att.content_type : '',
+                });
+              }
+            }
+          }
+          return result;
+        }
+
+        function normalizeEmbeds(item) {
+          var raw = Array.isArray(item.embeds) ? item.embeds : [];
+          var result = [];
+          for (var i = 0; i < raw.length; i++) {
+            var emb = raw[i];
+            var candidate = null;
+            if (typeof emb === 'string') {
+              candidate = emb;
+            } else if (emb && typeof emb === 'object') {
+              candidate = (emb.image && emb.image.url) || (emb.thumbnail && emb.thumbnail.url) || emb.url || null;
+            }
+            var safe = safeHttpUrl(candidate);
+            if (safe) {
+              result.push(safe);
+            }
+          }
+          return result;
+        }
+
         function renderEmpty(title, description) {
-          entryList.innerHTML =
-            '<li class="empty-state">' +
-            '<h2>' + escapeHtml(title) + '</h2>' +
-            '<p>' + escapeHtml(description) + '</p>' +
-            '</li>';
+          while (entryList.firstChild) {
+            entryList.removeChild(entryList.firstChild);
+          }
+          var li = document.createElement('li');
+          li.className = 'empty-state';
+          var h2 = document.createElement('h2');
+          h2.textContent = title;
+          var p = document.createElement('p');
+          p.textContent = description;
+          li.appendChild(h2);
+          li.appendChild(p);
+          entryList.appendChild(li);
+          showOlderBar.classList.remove('is-visible');
         }
 
         function getEntryKey(item) {
@@ -914,8 +1643,50 @@
           }
         }
 
-        function renderEntries(entries) {
-          if (!Array.isArray(entries) || entries.length === 0) {
+        function autoResizeComposer() {
+          entryInput.style.height = 'auto';
+          var nextHeight = Math.min(entryInput.scrollHeight, 160);
+          entryInput.style.height = Math.max(nextHeight, 36) + 'px';
+        }
+
+        function makeReplySnippet(author, content, hasAttachments) {
+          var clean = (content || '')
+            .replace(/<@!?(\d+)>/g, function (_m, id) {
+              return '@' + (userIdToName[id] || id);
+            })
+            .replace(/\s+/g, ' ')
+            .trim();
+          if (!clean) {
+            clean = hasAttachments ? '[attachment]' : '[message]';
+          }
+          if (clean.length > 80) {
+            clean = clean.slice(0, 77).trimEnd() + '…';
+          }
+          return '> @' + author + ': ' + clean + '\n@' + author + ' ';
+        }
+
+        function insertReply(author, content, hasAttachments) {
+          var replyText = makeReplySnippet(author, content, hasAttachments);
+          var existing = entryInput.value;
+          if (!existing.trim()) {
+            entryInput.value = replyText;
+          } else {
+            entryInput.value = existing.replace(/\s*$/, '') + '\n' + replyText;
+          }
+          charCount.textContent = entryInput.value.length + ' / 2000';
+          autoResizeComposer();
+          updatePostButtonState();
+          hideMentionMenu();
+          entryInput.focus();
+          var end = entryInput.value.length;
+          entryInput.setSelectionRange(end, end);
+        }
+
+        function renderEntries(entries, options) {
+          var opts = options || {};
+          currentEntries = Array.isArray(entries) ? entries : [];
+
+          if (currentEntries.length === 0) {
             entryCount.textContent = '0 entries';
             renderEmpty(
               'No entries recorded yet',
@@ -926,49 +1697,190 @@
             return;
           }
 
+          updateUserMapFromEntries(currentEntries);
+
           var wasNearBottom = isNearBottom();
           var isInitialLoad = !hasLoadedOnce;
           var newEntryCount = 0;
 
-          for (var j = 0; j < entries.length; j++) {
-            var key = getEntryKey(entries[j] || {});
-            if (!seenEntryKeys.has(key)) {
-              seenEntryKeys.add(key);
-              if (!isInitialLoad) {
-                newEntryCount++;
+          if (!opts.skipNewCount) {
+            for (var j = 0; j < currentEntries.length; j++) {
+              var key = getEntryKey(currentEntries[j] || {});
+              if (!seenEntryKeys.has(key)) {
+                seenEntryKeys.add(key);
+                if (!isInitialLoad) {
+                  newEntryCount++;
+                }
               }
             }
           }
 
-          entryCount.textContent = entries.length + (entries.length === 1 ? ' entry' : ' entries');
-
-          var html = '';
-          for (var i = 0; i < entries.length; i++) {
-            var item = entries[i] || {};
-            var author = typeof item.author === 'string' && item.author.trim() ? item.author : 'unknown';
-            var content = typeof item.content === 'string' ? item.content : '';
-            var rawTime = typeof item.time === 'string' ? item.time : '';
-            var safeTime = escapeHtml(formatTimestamp(rawTime));
-            var safeRawTime = escapeHtml(rawTime);
-            var safeAuthor = escapeHtml(author);
-            var contentHtml = content.length > 0
-              ? escapeHtml(content)
-              : '<span class="entry-empty-text">[empty entry or attachment]</span>';
-
-            html +=
-              '<li class="entry-row">' +
-              '<div class="entry-meta">' +
-              '<time class="entry-time"' +
-              (rawTime ? ' datetime="' + safeRawTime + '" title="' + safeRawTime + '"' : '') +
-              '>' + safeTime + '</time>' +
-              '<span class="entry-author">' + safeAuthor + '</span>' +
-              '</div>' +
-              '<div class="entry-content">' + contentHtml + '</div>' +
-              '</li>';
+          if (hasExpandedOlder && newEntryCount > 0) {
+            visibleCount += newEntryCount;
           }
 
-          entryList.innerHTML = html;
+          var total = currentEntries.length;
+          var startIdx = Math.max(0, total - visibleCount);
+          var hiddenCount = startIdx;
+          var displayed = currentEntries.slice(startIdx);
+
+          if (hiddenCount > 0) {
+            showOlderBtn.textContent =
+              'Show older messages (' + hiddenCount + ' earlier)';
+            showOlderBar.classList.add('is-visible');
+          } else {
+            showOlderBar.classList.remove('is-visible');
+          }
+
+          entryCount.textContent =
+            hiddenCount > 0
+              ? 'Showing ' + displayed.length + ' of ' + total + ' entries'
+              : total + (total === 1 ? ' entry' : ' entries');
+
+          var myNameLower = readDisplayName().toLowerCase();
+          var myIds = getMyUserIds(myNameLower);
+          var fragment = document.createDocumentFragment();
+          var prevDate = null;
+
+          for (var i = 0; i < displayed.length; i++) {
+            var item = displayed[i] || {};
+            var author = typeof item.author === 'string' && item.author.trim() ? item.author.trim() : 'unknown';
+            var content = typeof item.content === 'string' ? item.content : '';
+            var rawTime = typeof item.time === 'string' ? item.time : '';
+            var currDate = rawTime ? new Date(rawTime) : null;
+            var hasValidDate = currDate && !Number.isNaN(currDate.getTime());
+
+            if (prevDate && hasValidDate) {
+              var diffMs = currDate.getTime() - prevDate.getTime();
+              if (diffMs > TIME_GAP_MS) {
+                var divider = document.createElement('li');
+                divider.className = 'gap-divider';
+                divider.setAttribute('role', 'separator');
+                var dividerLabel = document.createElement('span');
+                dividerLabel.className = 'gap-divider-label';
+                dividerLabel.textContent =
+                  formatDividerDate(currDate) + ' (' + formatGapDuration(diffMs) + ')';
+                divider.appendChild(dividerLabel);
+                fragment.appendChild(divider);
+              }
+            }
+            if (hasValidDate) {
+              prevDate = currDate;
+            }
+
+            var attachments = normalizeAttachments(item);
+            var embeds = normalizeEmbeds(item);
+            var inlineImageUrls = [];
+            var renderedUrls = Object.create(null);
+
+            var li = document.createElement('li');
+            li.className = 'entry-row';
+
+            var meta = document.createElement('div');
+            meta.className = 'entry-meta';
+
+            var timeEl = document.createElement('time');
+            timeEl.className = 'entry-time';
+            timeEl.textContent = formatTimestamp(rawTime);
+            if (rawTime) {
+              timeEl.setAttribute('datetime', rawTime);
+              timeEl.title = rawTime;
+            }
+
+            var authorEl = document.createElement('span');
+            authorEl.className = 'entry-author';
+            authorEl.textContent = author;
+
+            meta.appendChild(timeEl);
+            meta.appendChild(authorEl);
+
+            var body = document.createElement('div');
+            body.className = 'entry-body';
+
+            var mentionsMe = false;
+            if (content.length > 0) {
+              var built = buildMessageContentAndDetectMention(
+                content,
+                item.mentions && typeof item.mentions === 'object' ? item.mentions : null,
+                myNameLower,
+                myIds,
+                inlineImageUrls
+              );
+              body.appendChild(built.node);
+              mentionsMe = built.mentionsMe;
+            } else if (attachments.length === 0 && embeds.length === 0) {
+              var emptyDiv = document.createElement('div');
+              emptyDiv.className = 'entry-content';
+              var emptySpan = document.createElement('span');
+              emptySpan.className = 'entry-empty-text';
+              emptySpan.textContent = '[empty entry or attachment]';
+              emptyDiv.appendChild(emptySpan);
+              body.appendChild(emptyDiv);
+            }
+
+            if (mentionsMe) {
+              li.classList.add('is-mention-me');
+            }
+
+            var mediaContainer = document.createElement('div');
+            mediaContainer.className = 'entry-media';
+
+            for (var aIdx = 0; aIdx < attachments.length; aIdx++) {
+              var att = attachments[aIdx];
+              if (renderedUrls[att.url]) continue;
+              renderedUrls[att.url] = true;
+              var attNode = isLikelyImageUrl(att.url, att.contentType)
+                ? createImagePreviewElement(att.url, att.filename)
+                : createFileAttachmentElement(att.url, att.filename);
+              if (attNode) mediaContainer.appendChild(attNode);
+            }
+
+            for (var eIdx = 0; eIdx < embeds.length; eIdx++) {
+              var embUrl = embeds[eIdx];
+              if (renderedUrls[embUrl]) continue;
+              renderedUrls[embUrl] = true;
+              var embNode = createImagePreviewElement(embUrl, 'Embedded image');
+              if (embNode) mediaContainer.appendChild(embNode);
+            }
+
+            for (var iIdx = 0; iIdx < inlineImageUrls.length; iIdx++) {
+              var imgUrl = inlineImageUrls[iIdx];
+              if (renderedUrls[imgUrl]) continue;
+              renderedUrls[imgUrl] = true;
+              var inlineNode = createImagePreviewElement(imgUrl, 'Image preview');
+              if (inlineNode) mediaContainer.appendChild(inlineNode);
+            }
+
+            if (mediaContainer.childNodes.length > 0) {
+              body.appendChild(mediaContainer);
+            }
+
+            var replyBtn = document.createElement('button');
+            replyBtn.type = 'button';
+            replyBtn.className = 'entry-reply-btn';
+            replyBtn.textContent = 'Reply';
+            replyBtn.setAttribute('aria-label', 'Reply to ' + author);
+            (function (repAuthor, repContent, repHasMedia) {
+              replyBtn.addEventListener('click', function () {
+                insertReply(repAuthor, repContent, repHasMedia);
+              });
+            })(author, content, attachments.length > 0 || embeds.length > 0);
+
+            li.appendChild(meta);
+            li.appendChild(body);
+            li.appendChild(replyBtn);
+            fragment.appendChild(li);
+          }
+
+          while (entryList.firstChild) {
+            entryList.removeChild(entryList.firstChild);
+          }
+          entryList.appendChild(fragment);
           hasLoadedOnce = true;
+
+          if (opts.preserveScroll) {
+            return;
+          }
 
           if (isInitialLoad) {
             requestAnimationFrame(function () {
@@ -985,6 +1897,129 @@
               updateUnreadTitle();
             }
           }
+        }
+
+        function handleShowOlder() {
+          var prevHeight = document.documentElement.scrollHeight;
+          var prevScroll = window.scrollY || document.documentElement.scrollTop || 0;
+          hasExpandedOlder = true;
+          visibleCount = Math.min(currentEntries.length, visibleCount + OLDER_BATCH_SIZE);
+          renderEntries(currentEntries, { skipNewCount: true, preserveScroll: true });
+          requestAnimationFrame(function () {
+            var nextHeight = document.documentElement.scrollHeight;
+            window.scrollTo(0, prevScroll + (nextHeight - prevHeight));
+          });
+        }
+
+        /* Mention Autocomplete */
+        function hideMentionMenu() {
+          mentionMatches = [];
+          activeMentionIndex = 0;
+          activeMentionRange = null;
+          mentionMenu.classList.remove('is-open');
+          while (mentionMenu.firstChild) {
+            mentionMenu.removeChild(mentionMenu.firstChild);
+          }
+        }
+
+        function renderMentionMenu() {
+          while (mentionMenu.firstChild) {
+            mentionMenu.removeChild(mentionMenu.firstChild);
+          }
+          if (mentionMatches.length === 0) {
+            mentionMenu.classList.remove('is-open');
+            return;
+          }
+
+          for (var i = 0; i < mentionMatches.length; i++) {
+            var user = mentionMatches[i];
+            var li = document.createElement('li');
+            li.className = 'mention-option' + (i === activeMentionIndex ? ' is-active' : '');
+            li.setAttribute('role', 'option');
+            li.setAttribute('aria-selected', i === activeMentionIndex ? 'true' : 'false');
+
+            var nameSpan = document.createElement('span');
+            nameSpan.textContent = '@' + user.username;
+            var idSpan = document.createElement('span');
+            idSpan.className = 'mention-option-id';
+            idSpan.textContent = user.id;
+
+            li.appendChild(nameSpan);
+            li.appendChild(idSpan);
+
+            (function (idx) {
+              li.addEventListener('mousedown', function (event) {
+                event.preventDefault();
+                applyMentionSelection(idx);
+              });
+            })(i);
+
+            mentionMenu.appendChild(li);
+          }
+          mentionMenu.classList.add('is-open');
+        }
+
+        function updateMentionMenu() {
+          var cursor = entryInput.selectionStart;
+          if (typeof cursor !== 'number' || cursor !== entryInput.selectionEnd) {
+            hideMentionMenu();
+            return;
+          }
+
+          var before = entryInput.value.slice(0, cursor);
+          var match = /(^|[\s([>{,;:])@([^\s@]{0,32})$/.exec(before);
+          if (!match) {
+            hideMentionMenu();
+            return;
+          }
+
+          var query = match[2].toLowerCase();
+          var startPos = cursor - match[2].length - 1;
+          var allUsers = getKnownUsersList();
+          var prefix = [];
+          var contains = [];
+
+          for (var i = 0; i < allUsers.length; i++) {
+            var unameLower = allUsers[i].username.toLowerCase();
+            if (!query || unameLower.indexOf(query) === 0) {
+              prefix.push(allUsers[i]);
+            } else if (unameLower.indexOf(query) !== -1) {
+              contains.push(allUsers[i]);
+            }
+          }
+
+          mentionMatches = prefix.concat(contains).slice(0, 8);
+          if (mentionMatches.length === 0) {
+            hideMentionMenu();
+            return;
+          }
+
+          activeMentionRange = { start: startPos, end: cursor };
+          if (activeMentionIndex >= mentionMatches.length) {
+            activeMentionIndex = 0;
+          }
+          renderMentionMenu();
+        }
+
+        function applyMentionSelection(index) {
+          var user = mentionMatches[index];
+          if (!user || !activeMentionRange) {
+            hideMentionMenu();
+            return;
+          }
+          var value = entryInput.value;
+          var insertion = '@' + user.username + ' ';
+          entryInput.value =
+            value.slice(0, activeMentionRange.start) +
+            insertion +
+            value.slice(activeMentionRange.end);
+          var nextPos = activeMentionRange.start + insertion.length;
+          entryInput.setSelectionRange(nextPos, nextPos);
+          charCount.textContent = entryInput.value.length + ' / 2000';
+          autoResizeComposer();
+          updatePostButtonState();
+          hideMentionMenu();
+          entryInput.focus();
         }
 
         function buildRawMessagesUrl() {
@@ -1115,8 +2150,22 @@
         }
 
         function updatePostButtonState() {
-          postBtn.disabled = isPosting || entryInput.value.trim().length === 0;
-          postBtn.textContent = isPosting ? 'Posting…' : 'Post Entry';
+          var busy = isPosting || isCooldownActive;
+          postBtn.disabled = busy || entryInput.value.trim().length === 0;
+          postBtn.textContent = busy ? 'Sending…' : 'Post Entry';
+        }
+
+        function startSendCooldown() {
+          if (cooldownTimer) {
+            clearTimeout(cooldownTimer);
+          }
+          isCooldownActive = true;
+          updatePostButtonState();
+          cooldownTimer = setTimeout(function () {
+            cooldownTimer = null;
+            isCooldownActive = false;
+            updatePostButtonState();
+          }, SEND_COOLDOWN_MS);
         }
 
         function setSyncBusy(busy) {
@@ -1209,25 +2258,32 @@
 
         function handlePost(event) {
           event.preventDefault();
-          if (isPosting) return;
+          if (isPosting || isCooldownActive) return;
 
-          var text = entryInput.value.trim();
-          if (!text) return;
+          var rawText = entryInput.value.trim();
+          if (!rawText) return;
 
           if (!readSettings()) {
             openSettingsModal();
             return;
           }
 
+          var displayName = readDisplayName();
+          var wireMessage = convertOutgoingMentions(rawText);
+
           isPosting = true;
+          hideMentionMenu();
           updatePostButtonState();
           hideNotice();
 
-          dispatchWorkflow('send.yml', { message: text })
+          dispatchWorkflow('send.yml', { message: wireMessage, username: displayName })
             .then(function () {
+              saveLastSent(rawText);
               entryInput.value = '';
               charCount.textContent = '0 / 2000';
-              showNotice('Entry dispatched to send.yml. Checking messages.json at 8s, 13s, and 18s.', false, 10000);
+              autoResizeComposer();
+              startSendCooldown();
+              showNotice('Entry dispatched to send.yml as "' + displayName + '". Checking at 8s, 13s, and 18s.', false, 10000);
               schedulePoll(8000);
               schedulePoll(13000);
               schedulePoll(18000);
@@ -1269,6 +2325,7 @@
           event.preventDefault();
           var user = ghUserInput.value.trim();
           var repo = ghRepoInput.value.trim();
+          var displayName = displayNameInput.value.trim() || DEFAULT_DISPLAY_NAME;
           var pat = ghPatInput.value.trim();
 
           if (!user || !isValidGhName(user)) {
@@ -1289,9 +2346,12 @@
             return;
           }
 
-          saveSettings(user, repo, pat);
+          saveSettings(user, repo, pat, displayName);
           updateHeaderRepo();
           closeSettingsModal();
+          if (currentEntries.length > 0) {
+            renderEntries(currentEntries, { skipNewCount: true, preserveScroll: true });
+          }
           showNotice('Settings saved in localStorage.', false, 4000);
           fetchEntries();
         }
@@ -1307,10 +2367,53 @@
 
         entryInput.addEventListener('input', function () {
           charCount.textContent = entryInput.value.length + ' / 2000';
+          autoResizeComposer();
           updatePostButtonState();
+          updateMentionMenu();
+        });
+
+        entryInput.addEventListener('click', updateMentionMenu);
+        entryInput.addEventListener('blur', function () {
+          setTimeout(hideMentionMenu, 120);
         });
 
         entryInput.addEventListener('keydown', function (event) {
+          if (mentionMatches.length > 0) {
+            if (event.key === 'ArrowDown') {
+              event.preventDefault();
+              activeMentionIndex = (activeMentionIndex + 1) % mentionMatches.length;
+              renderMentionMenu();
+              return;
+            }
+            if (event.key === 'ArrowUp') {
+              event.preventDefault();
+              activeMentionIndex = (activeMentionIndex - 1 + mentionMatches.length) % mentionMatches.length;
+              renderMentionMenu();
+              return;
+            }
+            if (event.key === 'Enter' || event.key === 'Tab') {
+              event.preventDefault();
+              applyMentionSelection(activeMentionIndex);
+              return;
+            }
+            if (event.key === 'Escape') {
+              event.preventDefault();
+              hideMentionMenu();
+              return;
+            }
+          }
+
+          if (event.key === 'ArrowUp' && entryInput.value.length === 0 && lastSentMessage) {
+            event.preventDefault();
+            entryInput.value = lastSentMessage;
+            charCount.textContent = entryInput.value.length + ' / 2000';
+            autoResizeComposer();
+            updatePostButtonState();
+            var end = entryInput.value.length;
+            entryInput.setSelectionRange(end, end);
+            return;
+          }
+
           if (event.key === 'Enter' && !event.shiftKey) {
             event.preventDefault();
             postForm.requestSubmit();
@@ -1318,6 +2421,7 @@
         });
 
         postForm.addEventListener('submit', handlePost);
+        showOlderBtn.addEventListener('click', handleShowOlder);
         liveSyncToggle.addEventListener('change', handleLiveSyncChange);
         syncBtn.addEventListener('click', handleSync);
         settingsBtn.addEventListener('click', openSettingsModal);
@@ -1335,6 +2439,7 @@
         });
 
         // Initialize
+        autoResizeComposer();
         updatePostButtonState();
         updateHeaderRepo();
         if (!readSettings()) {

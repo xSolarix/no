@@ -7,6 +7,11 @@ on:
         description: 'Entry text to post to the channel'
         required: true
         type: string
+      username:
+        description: 'Display name to post as'
+        required: false
+        default: 'xSolarix'
+        type: string
 
 permissions:
   contents: write
@@ -30,6 +35,7 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           DC_CHANNEL_ID: ${{ secrets.DC_CHANNEL_ID }}
           MSG_TEXT: ${{ inputs.message }}
+          DISP_NAME: ${{ github.event.inputs.username || 'xSolarix' }}
         run: |
           set -euo pipefail
 
@@ -53,12 +59,17 @@ jobs:
             exit 1
           fi
 
+          SAFE_NAME="$(printf '%s' "${DISP_NAME}" | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' | cut -c1-80)"
+          if [ -z "${SAFE_NAME}" ]; then
+            SAFE_NAME="xSolarix"
+          fi
+
           POST_RESP="$(mktemp)"
           RAW_FILE="$(mktemp)"
           OUT_FILE="$(mktemp)"
           trap 'rm -f "${POST_RESP}" "${RAW_FILE}" "${OUT_FILE}"' EXIT
 
-          PAYLOAD="$(jq -n --arg content "${MSG_TEXT}" '{"username": "xSolarix", "content": $content}')"
+          PAYLOAD="$(jq -n --arg username "${SAFE_NAME}" --arg content "${MSG_TEXT}" '{"username": $username, "content": $content}')"
 
           POST_STATUS="$(curl -sS -o "${POST_RESP}" -w '%{http_code}' \
             -X POST \
@@ -75,7 +86,7 @@ jobs:
 
           GET_STATUS="$(curl -sS -o "${RAW_FILE}" -w '%{http_code}' \
             -H "Authorization: Bot ${BOT_TOKEN}" \
-            "https://discord.com/api/v10/channels/${DC_CHANNEL_ID}/messages?limit=30")"
+            "https://discord.com/api/v10/channels/${DC_CHANNEL_ID}/messages?limit=50")"
 
           if [ "${GET_STATUS}" -lt 200 ] || [ "${GET_STATUS}" -ge 300 ]; then
             echo "Error: Message sent, but failed to refresh messages (HTTP ${GET_STATUS})." >&2
@@ -83,8 +94,24 @@ jobs:
           fi
 
           jq -e 'type == "array"' "${RAW_FILE}" > /dev/null
-          jq 'map({id: .id, author: .author.username, content: .content, time: .timestamp}) | reverse' \
-            "${RAW_FILE}" > "${OUT_FILE}"
+          jq 'map({
+            id: .id,
+            author: .author.username,
+            author_id: .author.id,
+            content: (.content // ""),
+            time: .timestamp,
+            attachments: ((.attachments // []) | map({
+              url: .url,
+              filename: (.filename // "attachment"),
+              content_type: (.content_type // "")
+            }) | map(select(.url | type == "string" and (startswith("https://") or startswith("http://"))))),
+            embeds: ([
+              (.embeds // [])[]
+              | (.image.url, .thumbnail.url, (if .type == "image" then .url else empty end))
+              | select(type == "string" and (startswith("https://") or startswith("http://")))
+            ] | unique),
+            mentions: ((.mentions // []) | reduce .[] as $m ({}; if ($m.id and $m.username) then .[$m.id] = $m.username else . end))
+          }) | reverse' "${RAW_FILE}" > "${OUT_FILE}"
 
           mv "${OUT_FILE}" messages.json
 

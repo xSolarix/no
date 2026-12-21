@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Fetch latest 30 messages
+      - name: Fetch latest 50 messages
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           DC_CHANNEL_ID: ${{ secrets.DC_CHANNEL_ID }}
@@ -44,7 +44,7 @@ jobs:
 
           HTTP_STATUS="$(curl -sS -o "${RAW_FILE}" -w '%{http_code}' \
             -H "Authorization: Bot ${BOT_TOKEN}" \
-            "https://discord.com/api/v10/channels/${DC_CHANNEL_ID}/messages?limit=30")"
+            "https://discord.com/api/v10/channels/${DC_CHANNEL_ID}/messages?limit=50")"
 
           if [ "${HTTP_STATUS}" -lt 200 ] || [ "${HTTP_STATUS}" -ge 300 ]; then
             echo "Error: Failed to fetch messages (HTTP ${HTTP_STATUS})." >&2
@@ -52,8 +52,24 @@ jobs:
           fi
 
           jq -e 'type == "array"' "${RAW_FILE}" > /dev/null
-          jq 'map({id: .id, author: .author.username, content: .content, time: .timestamp}) | reverse' \
-            "${RAW_FILE}" > "${OUT_FILE}"
+          jq 'map({
+            id: .id,
+            author: .author.username,
+            author_id: .author.id,
+            content: (.content // ""),
+            time: .timestamp,
+            attachments: ((.attachments // []) | map({
+              url: .url,
+              filename: (.filename // "attachment"),
+              content_type: (.content_type // "")
+            }) | map(select(.url | type == "string" and (startswith("https://") or startswith("http://"))))),
+            embeds: ([
+              (.embeds // [])[]
+              | (.image.url, .thumbnail.url, (if .type == "image" then .url else empty end))
+              | select(type == "string" and (startswith("https://") or startswith("http://")))
+            ] | unique),
+            mentions: ((.mentions // []) | reduce .[] as $m ({}; if ($m.id and $m.username) then .[$m.id] = $m.username else . end))
+          }) | reverse' "${RAW_FILE}" > "${OUT_FILE}"
 
           mv "${OUT_FILE}" messages.json
 
