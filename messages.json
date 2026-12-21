@@ -1,182 +1,182 @@
 [
   {
-    "id": "1584354014592634972",
-    "author": ".theginger",
-    "content": "Which may be what they're flagging.",
-    "time": "2026-12-20T23:37:12.953000+00:00"
+    "id": "1584431420149993553",
+    "author": "jade598",
+    "content": "alright so ur gonna need to pass a function into the editor from its parent component",
+    "time": "2026-12-21T04:44:47.876000+00:00"
   },
   {
-    "id": "1584354109794947102",
-    "author": ".theginger",
-    "content": "",
-    "time": "2026-12-20T23:37:35.651000+00:00"
-  },
-  {
-    "id": "1584354227701158011",
-    "author": ".theginger",
-    "content": "let me know if it's different for you if you type 'clovercode.org' and exclude the www",
-    "time": "2026-12-20T23:38:03.762000+00:00"
-  },
-  {
-    "id": "1584354554856734984",
-    "author": ".theginger",
-    "content": "I have an email to SSL support on the host and I'll ask them to add both to the cert.",
-    "time": "2026-12-20T23:39:21.762000+00:00"
-  },
-  {
-    "id": "1584354924748345386",
-    "author": "theoculator_78152",
-    "content": "I just gave this link trying to advertise on KA, `https://clovercode.org/`\nwhich seems fine, so as long as he copied and pasted the link instead of just typing it out like that it must be his side.",
-    "time": "2026-12-20T23:40:49.951000+00:00"
-  },
-  {
-    "id": "1584355170458800289",
-    "author": ".theginger",
-    "content": "yeah that resolves without issue for me.",
-    "time": "2026-12-20T23:41:48.533000+00:00"
-  },
-  {
-    "id": "1584362205858504886",
-    "author": "kestron06",
-    "content": "Just make www subdomain redirect to the non-www domain",
-    "time": "2026-12-21T00:09:45.903000+00:00"
-  },
-  {
-    "id": "1584364925826891889",
-    "author": "legend_of_teumessian",
-    "content": "I will add that",
-    "time": "2026-12-21T00:20:34.394000+00:00"
-  },
-  {
-    "id": "1584365033230704641",
-    "author": ".theginger",
-    "content": "sounds like something worth tryin",
-    "time": "2026-12-21T00:21:00.001000+00:00"
-  },
-  {
-    "id": "1584365298071642123",
-    "author": ".theginger",
-    "content": "google says no. The user has to establish a trusted connection to the www site before the redirect can happen.",
-    "time": "2026-12-21T00:22:03.144000+00:00"
-  },
-  {
-    "id": "1584365391067746387",
-    "author": "legend_of_teumessian",
-    "content": "done",
-    "time": "2026-12-21T00:22:25.316000+00:00"
-  },
-  {
-    "id": "1584365410684506224",
-    "author": "kestron06",
-    "content": "Wrong kind of redirect",
-    "time": "2026-12-21T00:22:29.993000+00:00"
-  },
-  {
-    "id": "1584365420813754500",
-    "author": "kestron06",
-    "content": "Meant a DNS redirect",
-    "time": "2026-12-21T00:22:32.408000+00:00"
-  },
-  {
-    "id": "1584365495392403546",
-    "author": ".theginger",
-    "content": "https://klipy.com/gifs/tkt-smart",
-    "time": "2026-12-21T00:22:50.189000+00:00"
-  },
-  {
-    "id": "1584365668009246861",
+    "id": "1584431446616182847",
     "author": "justasidequestnpc",
-    "content": "<@1326968964533981275> did you PR the update where you added the console?\nif not then i'll merge it into my branch, link it to the JS environment, and then PR everything",
-    "time": "2026-12-21T00:23:31.344000+00:00"
+    "content": "yes",
+    "time": "2026-12-21T04:44:54.186000+00:00"
   },
   {
-    "id": "1584365827606581310",
-    "author": "thatlemongamer",
-    "content": "If y'all need me to see if it works for school filters lmk",
-    "time": "2026-12-21T00:24:09.395000+00:00"
+    "id": "1584431465863708826",
+    "author": "jade598",
+    "content": "and then have that function change the ui",
+    "time": "2026-12-21T04:44:58.775000+00:00"
   },
   {
-    "id": "1584366010696335461",
+    "id": "1584431474445394033",
     "author": "justasidequestnpc",
-    "content": "also loop protection seems to be working\ni'm sure it's possible to trick it if you do some very weird formatting with multiple loops on the same line and stuff\nbut if you're sane it should be fine",
-    "time": "2026-12-21T00:24:53.047000+00:00"
+    "content": "which i can't do",
+    "time": "2026-12-21T04:45:00.821000+00:00"
   },
   {
-    "id": "1584366172093022210",
-    "author": "legend_of_teumessian",
-    "content": "Kestron knows ball",
-    "time": "2026-12-21T00:25:31.527000+00:00"
+    "id": "1584431491163750441",
+    "author": "jade598",
+    "content": "why not?",
+    "time": "2026-12-21T04:45:04.807000+00:00"
   },
   {
-    "id": "1584366188555927563",
+    "id": "1584433092876304480",
     "author": "justasidequestnpc",
-    "content": "also i added jshint for error checking so you might need to run that through npm",
-    "time": "2026-12-21T00:25:35.452000+00:00"
+    "content": "so the structure is this (minus a whole lot of divs and stuff in between)\n```\n<main window>\n  console lives here\n  <iframe>\n     <embedded window>\n        code lives here\n```\nso i need to get something through the iframe and into the embedded window\niframes are usually for displaying apps that you pull from a different url\nto communicate you're supposed to give both of them some stuff to pass messages around\ni can't do that on the embedded window because a) it doesn't use react, it's just a webpage and b) it only ever gets stored as a string on our end\ni could probably do it by having the embedded window claw its way all the way up to the main window but breaking the sandboxing like that that feels like a security breach waiting to happen",
+    "time": "2026-12-21T04:51:26.685000+00:00"
   },
   {
-    "id": "1584366190975782976",
-    "author": "qbitcat",
-    "content": "No I didn't cause it was unfunctional. \nGo ahead and merge it with yours",
-    "time": "2026-12-21T00:25:36.029000+00:00"
+    "id": "1584433259473928319",
+    "author": "justasidequestnpc",
+    "content": "if i could inject literally *anything* into the embedded window we'd be just fine",
+    "time": "2026-12-21T04:52:06.405000+00:00"
   },
   {
-    "id": "1584366227130683506",
+    "id": "1584433472473268440",
+    "author": "tyrant_tx",
+    "content": "What happened today catch me up",
+    "time": "2026-12-21T04:52:57.188000+00:00"
+  },
+  {
+    "id": "1584433921888624731",
+    "author": "jade598",
+    "content": "arent the console.log calls being called from inside of the embedded window?",
+    "time": "2026-12-21T04:54:44.337000+00:00"
+  },
+  {
+    "id": "1584433947918467205",
+    "author": "justasidequestnpc",
+    "content": "yeah",
+    "time": "2026-12-21T04:54:50.543000+00:00"
+  },
+  {
+    "id": "1584433979539460107",
+    "author": "justasidequestnpc",
+    "content": "that's the problem",
+    "time": "2026-12-21T04:54:58.082000+00:00"
+  },
+  {
+    "id": "1584434048347152575",
+    "author": "jade598",
+    "content": "I see",
+    "time": "2026-12-21T04:55:14.487000+00:00"
+  },
+  {
+    "id": "1584434243289882687",
+    "author": "justasidequestnpc",
+    "content": "the core issue is that because of how the editor works, the js environment and everything else are completely separate websites that can't talk to each other",
+    "time": "2026-12-21T04:56:00.965000+00:00"
+  },
+  {
+    "id": "1584434333970866260",
+    "author": "jade598",
+    "content": "maybe we can figure out how KA does it",
+    "time": "2026-12-21T04:56:22.585000+00:00"
+  },
+  {
+    "id": "1584434606575452181",
+    "author": "justasidequestnpc",
+    "content": "what ka does is not use react at all",
+    "time": "2026-12-21T04:57:27.579000+00:00"
+  },
+  {
+    "id": "1584434669888348293",
+    "author": "omnix7_______",
+    "content": "i swear ka used react",
+    "time": "2026-12-21T04:57:42.674000+00:00"
+  },
+  {
+    "id": "1584434716554035334",
+    "author": "omnix7_______",
+    "content": "i mean i looked through their code and i saw tsx",
+    "time": "2026-12-21T04:57:53.800000+00:00"
+  },
+  {
+    "id": "1584434759684329633",
+    "author": "omnix7_______",
+    "content": "i dont recall if they had all the react fns tho",
+    "time": "2026-12-21T04:58:04.083000+00:00"
+  },
+  {
+    "id": "1584434846779056251",
+    "author": "omnix7_______",
+    "content": "and i believe react devtools worked on ka",
+    "time": "2026-12-21T04:58:24.848000+00:00"
+  },
+  {
+    "id": "1584435111586299988",
+    "author": "justasidequestnpc",
+    "content": "i'm looking at the live editor github right now and it's pure js with a touch of jquery i think",
+    "time": "2026-12-21T04:59:27.983000+00:00"
+  },
+  {
+    "id": "1584435426473676883",
+    "author": "justasidequestnpc",
+    "content": "the only possible way i can think to maybe do this is to make a custom error subclass and throw one every time you try to print something",
+    "time": "2026-12-21T05:00:43.058000+00:00"
+  },
+  {
+    "id": "1584436113047814196",
+    "author": "jade598",
+    "content": "yeah i got nothing",
+    "time": "2026-12-21T05:03:26.750000+00:00"
+  },
+  {
+    "id": "1584436763395624970",
+    "author": "justasidequestnpc",
+    "content": "also while i work on this, we have to standardize our indentation, half this code is with two spaces and half of it is with four",
+    "time": "2026-12-21T05:06:01.805000+00:00"
+  },
+  {
+    "id": "1584439822880084100",
+    "author": "jade598",
+    "content": "the half with four is obviosly superior",
+    "time": "2026-12-21T05:18:11.243000+00:00"
+  },
+  {
+    "id": "1584440681659629619",
+    "author": "justasidequestnpc",
+    "content": "yeah",
+    "time": "2026-12-21T05:21:35.992000+00:00"
+  },
+  {
+    "id": "1584442088068743281",
+    "author": "tyrant_tx",
+    "content": "Yay, the new login looks great! All my work was for naught though 😭 I needed to brush up my web dev anyhow. I haven't done anything in a while.",
+    "time": "2026-12-21T05:27:11.306000+00:00"
+  },
+  {
+    "id": "1584443067879002264",
+    "author": "1day6bananas",
+    "content": "Only one issue remains (that I'll leave here): clicking \"sign-up\" on the landing page for clovercode.org takes you to https://clovercode.org/app/#/signup (not an existing page) when it should instead be redirecting to https://clovercode.org/app/#/register",
+    "time": "2026-12-21T05:31:04.911000+00:00"
+  },
+  {
+    "id": "1584443437095329963",
     "author": ".theginger",
-    "content": "That means a DNS migration which could take 15mn to 24 hours. I'll wait o see if we can get a dual url ssl cert before jumping to that.",
-    "time": "2026-12-21T00:25:44.649000+00:00"
+    "content": "SSL cert on www.clovercode.org is now fixed.",
+    "time": "2026-12-21T05:32:32.939000+00:00"
   },
   {
-    "id": "1584366312371781643",
-    "author": "legend_of_teumessian",
-    "content": "want to check what omnix said in general",
-    "time": "2026-12-21T00:26:04.972000+00:00"
+    "id": "1584445406023000085",
+    "author": "debugranger",
+    "content": "fixed",
+    "time": "2026-12-21T05:40:22.368000+00:00"
   },
   {
-    "id": "1584366461558849617",
-    "author": "kestron06",
-    "content": "You should be using Cloudflare, which means it'll only take a few mins",
-    "time": "2026-12-21T00:26:40.541000+00:00"
-  },
-  {
-    "id": "1584366508966940834",
-    "author": "kestron06",
-    "content": "If you're using anything else I highly recommend swapping to Cloudflare",
-    "time": "2026-12-21T00:26:51.844000+00:00"
-  },
-  {
-    "id": "1584366660704407643",
-    "author": "kestron06",
-    "content": "This is also the setup you genuinely want; you don't need two URLs to manage",
-    "time": "2026-12-21T00:27:28.021000+00:00"
-  },
-  {
-    "id": "1584366685295476908",
-    "author": "kestron06",
-    "content": "www is wildly outdated",
-    "time": "2026-12-21T00:27:33.884000+00:00"
-  },
-  {
-    "id": "1584373179369922611",
-    "author": ".theginger",
-    "content": "I got 15mn-24hr from their documentation. I'm not currently willing to open us up to that much down time, regress back to github during a possible transition, etc. If for some odd reason we can't get the cert applied correctly we'll consider migrating.",
-    "time": "2026-12-21T00:53:22.192000+00:00"
-  },
-  {
-    "id": "1584375477143994450",
-    "author": "kestron06",
-    "content": "That's not how it works; there's no downtime at all, and the \"24hr\" is being conservative so their help center doesn't get spammed when people have an aggressive cache",
-    "time": "2026-12-21T01:02:30.024000+00:00"
-  },
-  {
-    "id": "1584375686414602364",
-    "author": "kestron06",
-    "content": "Also this is an in-progress in-dev site, not a final prod one. You should be trying to get it to where it should be, not hacking together secondary solutions to manufactured problems working around arbitrary roadblocks 🤷‍♂️",
-    "time": "2026-12-21T01:03:19.918000+00:00"
-  },
-  {
-    "id": "1584377014989889559",
-    "author": ".theginger",
-    "content": "Thanks for the advice.",
-    "time": "2026-12-21T01:08:36.675000+00:00"
+    "id": "1584445942663225480",
+    "author": "justasidequestnpc",
+    "content": "<@1326968964533981275> you're obviously vastly better at react than i am, any ideas on how to get the console hooked up?\neven my idea to make a custom error class doesn't work because i can't figure out where to catch it",
+    "time": "2026-12-21T05:42:30.313000+00:00"
   }
 ]
