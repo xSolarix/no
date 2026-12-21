@@ -1,470 +1,5 @@
 [
   {
-    "id": "1584702712132542566",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "oh this setup for you now?",
-    "time": "2026-12-21T22:42:48.925000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584702735360721028",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "",
-    "time": "2026-12-21T22:42:54.463000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584702735050084464/image.png?ex=6b2afcee&is=6b29ab6e&hm=a6d72c10dd5df344507cff90cc1a6c92dea950e49ee4bb14825207b11eb7f526&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584702759452811299",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "uhh <@1455645686216396843>",
-    "time": "2026-12-21T22:43:00.207000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584702772710735943",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "can yall see the pinned comment here?https://clovercode.org/app/#/project/3e3f157f-7cb7-436b-add9-d0ea1f7d1611",
-    "time": "2026-12-21T22:43:03.368000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584702808551329925",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "yes",
-    "time": "2026-12-21T22:43:11.913000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1584702920501231706",
-    "author": "kqwq",
-    "author_id": "596474684980330526",
-    "content": "I can (I'm on mobile)",
-    "time": "2026-12-21T22:43:38.604000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584702924662243362",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "nice! time to update it then to look better  :)",
-    "time": "2026-12-21T22:43:39.596000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584702938952106087",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "yes",
-    "time": "2026-12-21T22:43:43.003000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1584702967628701838",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "awesome tysm guys :)",
-    "time": "2026-12-21T22:43:49.840000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584703379400032389",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "hows the progress on moving backend?",
-    "time": "2026-12-21T22:45:28.014000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584703419287867503",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "yes",
-    "time": "2026-12-21T22:45:37.524000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584703418969235658/image.png?ex=6b2afd91&is=6b29ac11&hm=e30e2ddb8f500782e6f2a61b476012e6be98f3288899ea1a1661291630f48af6&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584703440028700713",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Happens to me as well",
-    "time": "2026-12-21T22:45:42.469000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584703494810632293",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@1236477149272346644> Wild guess but I think this is you as well",
-    "time": "2026-12-21T22:45:55.530000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1236477149272346644": "jade598"
-    }
-  },
-  {
-    "id": "1584703528264401028",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Probably",
-    "time": "2026-12-21T22:46:03.506000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584704112589672652",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "uhhhhhhhhhhhhhhh",
-    "time": "2026-12-21T22:48:22.820000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584704293569700091",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "yeah probably",
-    "time": "2026-12-21T22:49:05.969000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584705708299915407",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "quick fix https://github.com/Arrow-programming/KACP-Alternative-WIP/pull/168/changes",
-    "time": "2026-12-21T22:54:43.267000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://avatars.githubusercontent.com/u/252966335?s=400&v=4"
-    ],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584706385143140533",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "nice we got pinned comments",
-    "time": "2026-12-21T22:57:24.639000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584706472514949262",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "that was me i need to upgrade it yet :)",
-    "time": "2026-12-21T22:57:45.470000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584706483726057503",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "I'm going to try to make notifications work with subscribing",
-    "time": "2026-12-21T22:57:48.143000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584706741084356840",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Production vs Test",
-    "time": "2026-12-21T22:58:49.502000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584706807081734356",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "am I supposed to not see my subber's yet?",
-    "time": "2026-12-21T22:59:05.237000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584707612241305781",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "looks like it was on purpose 😭",
-    "time": "2026-12-21T23:02:17.202000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584707664888471604",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "it requires supabase stuff",
-    "time": "2026-12-21T23:02:29.754000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1584707698354561165",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "so not working yet",
-    "time": "2026-12-21T23:02:37.733000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584707720328646716",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "is this better?\n or is the blue too much?",
-    "time": "2026-12-21T23:02:42.972000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584707720009744526/image.png?ex=6b2b0192&is=6b29b012&hm=08376ae4bf1635f0d44a982182b343cedbf96886b05ed0ea55855cdc2035fd7e&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584708083589058562",
-    "author": "tyrant_tx",
-    "author_id": "1556870622083162190",
-    "content": "too much imo",
-    "time": "2026-12-21T23:04:09.580000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584708150286614608",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "this is it in light mode:",
-    "time": "2026-12-21T23:04:25.482000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584708149993021471/image.png?ex=6b2b01f9&is=6b29b079&hm=77af67367f2acc05886177f7e85ffeef2cf277b8bfafe4032bf232c03d991e91&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584708202212233228",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "ok so tone it down a bit or go dif color?",
-    "time": "2026-12-21T23:04:37.862000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1556870622083162190": "tyrant_tx"
-    }
-  },
-  {
-    "id": "1584708274354266165",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "greenish grey",
-    "time": "2026-12-21T23:04:55.062000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1584708334668218509",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "k ill try give me a sec :)",
-    "time": "2026-12-21T23:05:09.442000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1582859019020669173": "goose_26613"
-    }
-  },
-  {
-    "id": "1584708337579327572",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "that's whats been used for the rest of site",
-    "time": "2026-12-21T23:05:10.136000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584708421003771905",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "yo we are just way ahead of KACP atp",
-    "time": "2026-12-21T23:05:30.026000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584708616043368460",
-    "author": "tyrant_tx",
-    "author_id": "1556870622083162190",
-    "content": "it looks fine in light mode but maybe something slightly more green to match a little better with the rest of the site",
-    "time": "2026-12-21T23:06:16.527000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584708990019833886",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "like this?",
-    "time": "2026-12-21T23:07:45.690000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584708989260927139/image.png?ex=6b2b02c1&is=6b29b141&hm=dcc5dde218e1f2e8d1fbe302487bd950aa19ec61bdbfd01e6a55f38c945fe3e2&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      },
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584708989562650724/image.png?ex=6b2b02c1&is=6b29b141&hm=79d04306272e252093d3a08a5852b371deb904128c0bfdad9ff30da71b2f6522&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584709290927595721",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "This looks like D&K’s site lowk",
-    "time": "2026-12-21T23:08:57.432000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1584709380539158674",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "oof rats... suggestions to fix?",
-    "time": "2026-12-21T23:09:18.797000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1584709428274536583",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "The old blue one",
-    "time": "2026-12-21T23:09:30.178000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1584709464626565314",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "the one now is fine",
-    "time": "2026-12-21T23:09:38.845000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584709472884883550",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "i think",
-    "time": "2026-12-21T23:09:40.814000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1584709480329904231",
     "author": "bristlefrost_97",
     "author_id": "1497621722952630402",
@@ -585,6 +120,462 @@
     "embeds": [
       "https://static.klipy.com/ii/c3a19a0b747a76e98651f2b9a3cca5ff/c1/62/VDw6qSlS.webp"
     ],
+    "mentions": {}
+  },
+  {
+    "id": "1584710095051423927",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Huhhhh????",
+    "time": "2026-12-21T23:12:09.150000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1584711011599130859",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "Is the subscribe bug getting fixed?",
+    "time": "2026-12-21T23:15:47.672000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711092905574543",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "What is the subscribe buggg",
+    "time": "2026-12-21T23:16:07.057000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1582859019020669173": "goose_26613"
+    }
+  },
+  {
+    "id": "1584711095916961843",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "i made a pr waiting for a review",
+    "time": "2026-12-21T23:16:07.775000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1582859019020669173": "goose_26613"
+    }
+  },
+  {
+    "id": "1584711099792625807",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "r",
+    "time": "2026-12-21T23:16:08.699000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711104049717393",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "and is the comment sorting getting fixed, plus the threads starting open",
+    "time": "2026-12-21T23:16:09.714000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711124626972724",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "<@762050459510636554>",
+    "time": "2026-12-21T23:16:14.620000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584711130952106017",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "thank you",
+    "time": "2026-12-21T23:16:16.128000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1584711162497470565",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "pls",
+    "time": "2026-12-21T23:16:23.649000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711163734790382",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Yea?",
+    "time": "2026-12-21T23:16:23.944000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1584711166423334915",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "ha",
+    "time": "2026-12-21T23:16:24.585000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584711167107010752",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "",
+    "time": "2026-12-21T23:16:24.748000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584711166838571078/image.png?ex=6b2b04c8&is=6b29b348&hm=16253c845a274661c9ee7ea42944327568a2f1223f2aa6fed571e79b00230401&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711188691026081",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Oh",
+    "time": "2026-12-21T23:16:29.894000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711196500561931",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "very bad",
+    "time": "2026-12-21T23:16:31.756000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711216209727489",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "*for me",
+    "time": "2026-12-21T23:16:36.455000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711237982486570",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "168",
+    "time": "2026-12-21T23:16:41.646000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584711244508823615",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "I might take a look @ it",
+    "time": "2026-12-21T23:16:43.202000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711294005547052",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "I need my d__n subscribers 😠",
+    "time": "2026-12-21T23:16:55.003000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711295347720255",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "not might",
+    "time": "2026-12-21T23:16:55.323000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711305019924491",
+    "author": "tyrant_tx",
+    "author_id": "1556870622083162190",
+    "content": "noice!",
+    "time": "2026-12-21T23:16:57.629000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1584711343905185802",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "lol",
+    "time": "2026-12-21T23:17:06.900000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1584711384862564405",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Damn “damn” is a curse word for you? Damn",
+    "time": "2026-12-21T23:17:16.665000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1582859019020669173": "goose_26613"
+    }
+  },
+  {
+    "id": "1584711388926840873",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "you WILL.",
+    "time": "2026-12-21T23:17:17.634000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584711425354633290",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "just for the kiddies",
+    "time": "2026-12-21T23:17:26.319000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584711438268891404",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "yk?",
+    "time": "2026-12-21T23:17:29.398000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711462578823189",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Kk",
+    "time": "2026-12-21T23:17:35.194000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711476269031567",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "I say it all the time tho",
+    "time": "2026-12-21T23:17:38.458000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711485299499177",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "that dosent look like reviewing prs",
+    "time": "2026-12-21T23:17:40.611000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584711494111727859",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "lock in",
+    "time": "2026-12-21T23:17:42.712000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711615981428868",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Look bro ppl are at my house and I lowk can’t review prs rn",
+    "time": "2026-12-21T23:18:11.768000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1584711638873931861",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "i never say any profanic words and don't plan on starting :) (idk if profanic even is a word)",
+    "time": "2026-12-21T23:18:17.226000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584711721539608759",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "its like three lines just to fix the bug",
+    "time": "2026-12-21T23:18:36.935000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1584713665968472156",
+    "author": "timothythedefender",
+    "author_id": "768522201858441216",
+    "content": "looks great IMO",
+    "time": "2026-12-21T23:26:20.523000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1584713713871491203",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "fixing sorting rn",
+    "time": "2026-12-21T23:26:31.944000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1582859019020669173": "goose_26613"
+    }
+  },
+  {
+    "id": "1584713780259196939",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "will add fix to threads later",
+    "time": "2026-12-21T23:26:47.772000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1582859019020669173": "goose_26613"
+    }
+  },
+  {
+    "id": "1584713798885969971",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "seems fixed for me rn",
+    "time": "2026-12-21T23:26:52.213000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1584713961738215548",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "we want oldest to youngest not youngest to oldest",
+    "time": "2026-12-21T23:27:31.040000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584713960882446429/image.png?ex=6b2b0762&is=6b29b5e2&hm=f676798ba600aec4c93c9614735c46b778e39e48217e1df97d4c65dc085df49b&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1584714144676839445",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "oh yeah u are right... I was on a old tab i think",
+    "time": "2026-12-21T23:28:14.656000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1584714228986814478",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I have it fixed in a branch rn",
+    "time": "2026-12-21T23:28:34.757000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1584714255138168963",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "just fixing some other small things",
+    "time": "2026-12-21T23:28:40.992000+00:00",
+    "attachments": [],
+    "embeds": [],
     "mentions": {}
   }
 ]
