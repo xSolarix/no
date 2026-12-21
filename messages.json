@@ -1,182 +1,182 @@
 [
   {
-    "id": "1584431420149993553",
-    "author": "jade598",
-    "content": "alright so ur gonna need to pass a function into the editor from its parent component",
-    "time": "2026-12-21T04:44:47.876000+00:00"
+    "id": "1584617365788950683",
+    "author": "classicnoah",
+    "content": "Cause I do have it",
+    "time": "2026-12-21T17:03:40.771000+00:00"
   },
   {
-    "id": "1584431446616182847",
-    "author": "justasidequestnpc",
-    "content": "yes",
-    "time": "2026-12-21T04:44:54.186000+00:00"
+    "id": "1584617373665853505",
+    "author": "legend_of_teumessian",
+    "content": "Now Ctrl C, npm install, rpm run dev (and close any current open tabs)",
+    "time": "2026-12-21T17:03:42.649000+00:00"
   },
   {
-    "id": "1584431465863708826",
-    "author": "jade598",
-    "content": "and then have that function change the ui",
-    "time": "2026-12-21T04:44:58.775000+00:00"
+    "id": "1584617404640796683",
+    "author": "legend_of_teumessian",
+    "content": "first",
+    "time": "2026-12-21T17:03:50.034000+00:00"
   },
   {
-    "id": "1584431474445394033",
-    "author": "justasidequestnpc",
-    "content": "which i can't do",
-    "time": "2026-12-21T04:45:00.821000+00:00"
+    "id": "1584617415205978124",
+    "author": "classicnoah",
+    "content": "I already did that",
+    "time": "2026-12-21T17:03:52.553000+00:00"
   },
   {
-    "id": "1584431491163750441",
-    "author": "jade598",
-    "content": "why not?",
-    "time": "2026-12-21T04:45:04.807000+00:00"
+    "id": "1584617435980374237",
+    "author": "classicnoah",
+    "content": "That's how I got the site back up in the first place",
+    "time": "2026-12-21T17:03:57.506000+00:00"
   },
   {
-    "id": "1584433092876304480",
-    "author": "justasidequestnpc",
-    "content": "so the structure is this (minus a whole lot of divs and stuff in between)\n```\n<main window>\n  console lives here\n  <iframe>\n     <embedded window>\n        code lives here\n```\nso i need to get something through the iframe and into the embedded window\niframes are usually for displaying apps that you pull from a different url\nto communicate you're supposed to give both of them some stuff to pass messages around\ni can't do that on the embedded window because a) it doesn't use react, it's just a webpage and b) it only ever gets stored as a string on our end\ni could probably do it by having the embedded window claw its way all the way up to the main window but breaking the sandboxing like that that feels like a security breach waiting to happen",
-    "time": "2026-12-21T04:51:26.685000+00:00"
-  },
-  {
-    "id": "1584433259473928319",
-    "author": "justasidequestnpc",
-    "content": "if i could inject literally *anything* into the embedded window we'd be just fine",
-    "time": "2026-12-21T04:52:06.405000+00:00"
-  },
-  {
-    "id": "1584433472473268440",
-    "author": "tyrant_tx",
-    "content": "What happened today catch me up",
-    "time": "2026-12-21T04:52:57.188000+00:00"
-  },
-  {
-    "id": "1584433921888624731",
-    "author": "jade598",
-    "content": "arent the console.log calls being called from inside of the embedded window?",
-    "time": "2026-12-21T04:54:44.337000+00:00"
-  },
-  {
-    "id": "1584433947918467205",
-    "author": "justasidequestnpc",
-    "content": "yeah",
-    "time": "2026-12-21T04:54:50.543000+00:00"
-  },
-  {
-    "id": "1584433979539460107",
-    "author": "justasidequestnpc",
-    "content": "that's the problem",
-    "time": "2026-12-21T04:54:58.082000+00:00"
-  },
-  {
-    "id": "1584434048347152575",
-    "author": "jade598",
-    "content": "I see",
-    "time": "2026-12-21T04:55:14.487000+00:00"
-  },
-  {
-    "id": "1584434243289882687",
-    "author": "justasidequestnpc",
-    "content": "the core issue is that because of how the editor works, the js environment and everything else are completely separate websites that can't talk to each other",
-    "time": "2026-12-21T04:56:00.965000+00:00"
-  },
-  {
-    "id": "1584434333970866260",
-    "author": "jade598",
-    "content": "maybe we can figure out how KA does it",
-    "time": "2026-12-21T04:56:22.585000+00:00"
-  },
-  {
-    "id": "1584434606575452181",
-    "author": "justasidequestnpc",
-    "content": "what ka does is not use react at all",
-    "time": "2026-12-21T04:57:27.579000+00:00"
-  },
-  {
-    "id": "1584434669888348293",
-    "author": "omnix7_______",
-    "content": "i swear ka used react",
-    "time": "2026-12-21T04:57:42.674000+00:00"
-  },
-  {
-    "id": "1584434716554035334",
-    "author": "omnix7_______",
-    "content": "i mean i looked through their code and i saw tsx",
-    "time": "2026-12-21T04:57:53.800000+00:00"
-  },
-  {
-    "id": "1584434759684329633",
-    "author": "omnix7_______",
-    "content": "i dont recall if they had all the react fns tho",
-    "time": "2026-12-21T04:58:04.083000+00:00"
-  },
-  {
-    "id": "1584434846779056251",
-    "author": "omnix7_______",
-    "content": "and i believe react devtools worked on ka",
-    "time": "2026-12-21T04:58:24.848000+00:00"
-  },
-  {
-    "id": "1584435111586299988",
-    "author": "justasidequestnpc",
-    "content": "i'm looking at the live editor github right now and it's pure js with a touch of jquery i think",
-    "time": "2026-12-21T04:59:27.983000+00:00"
-  },
-  {
-    "id": "1584435426473676883",
-    "author": "justasidequestnpc",
-    "content": "the only possible way i can think to maybe do this is to make a custom error subclass and throw one every time you try to print something",
-    "time": "2026-12-21T05:00:43.058000+00:00"
-  },
-  {
-    "id": "1584436113047814196",
-    "author": "jade598",
-    "content": "yeah i got nothing",
-    "time": "2026-12-21T05:03:26.750000+00:00"
-  },
-  {
-    "id": "1584436763395624970",
-    "author": "justasidequestnpc",
-    "content": "also while i work on this, we have to standardize our indentation, half this code is with two spaces and half of it is with four",
-    "time": "2026-12-21T05:06:01.805000+00:00"
-  },
-  {
-    "id": "1584439822880084100",
-    "author": "jade598",
-    "content": "the half with four is obviosly superior",
-    "time": "2026-12-21T05:18:11.243000+00:00"
-  },
-  {
-    "id": "1584440681659629619",
-    "author": "justasidequestnpc",
-    "content": "yeah",
-    "time": "2026-12-21T05:21:35.992000+00:00"
-  },
-  {
-    "id": "1584442088068743281",
-    "author": "tyrant_tx",
-    "content": "Yay, the new login looks great! All my work was for naught though 😭 I needed to brush up my web dev anyhow. I haven't done anything in a while.",
-    "time": "2026-12-21T05:27:11.306000+00:00"
-  },
-  {
-    "id": "1584443067879002264",
-    "author": "1day6bananas",
-    "content": "Only one issue remains (that I'll leave here): clicking \"sign-up\" on the landing page for clovercode.org takes you to https://clovercode.org/app/#/signup (not an existing page) when it should instead be redirecting to https://clovercode.org/app/#/register",
-    "time": "2026-12-21T05:31:04.911000+00:00"
-  },
-  {
-    "id": "1584443437095329963",
-    "author": ".theginger",
-    "content": "SSL cert on www.clovercode.org is now fixed.",
-    "time": "2026-12-21T05:32:32.939000+00:00"
-  },
-  {
-    "id": "1584445406023000085",
+    "id": "1584617457933361174",
     "author": "debugranger",
-    "content": "fixed",
-    "time": "2026-12-21T05:40:22.368000+00:00"
+    "content": "not me",
+    "time": "2026-12-21T17:04:02.740000+00:00"
   },
   {
-    "id": "1584445942663225480",
-    "author": "justasidequestnpc",
-    "content": "<@1326968964533981275> you're obviously vastly better at react than i am, any ideas on how to get the console hooked up?\neven my idea to make a custom error class doesn't work because i can't figure out where to catch it",
-    "time": "2026-12-21T05:42:30.313000+00:00"
+    "id": "1584617475667136613",
+    "author": "thatlemongamer",
+    "content": "mb",
+    "time": "2026-12-21T17:04:06.968000+00:00"
+  },
+  {
+    "id": "1584617491915874437",
+    "author": "debugranger",
+    "content": "lol",
+    "time": "2026-12-21T17:04:10.842000+00:00"
+  },
+  {
+    "id": "1584617530603868262",
+    "author": "thatlemongamer",
+    "content": "it happened when I merged with your pr so",
+    "time": "2026-12-21T17:04:20.066000+00:00"
+  },
+  {
+    "id": "1584617554893086863",
+    "author": "legend_of_teumessian",
+    "content": "hum",
+    "time": "2026-12-21T17:04:25.857000+00:00"
+  },
+  {
+    "id": "1584617555870486611",
+    "author": "thatlemongamer",
+    "content": "but it was goose who added the logs",
+    "time": "2026-12-21T17:04:26.090000+00:00"
+  },
+  {
+    "id": "1584617559720857651",
+    "author": "legend_of_teumessian",
+    "content": "weird",
+    "time": "2026-12-21T17:04:27.008000+00:00"
+  },
+  {
+    "id": "1584617587243884606",
+    "author": "classicnoah",
+    "content": "Oh wait that worked",
+    "time": "2026-12-21T17:04:33.570000+00:00"
+  },
+  {
+    "id": "1584617597163409481",
+    "author": "thatlemongamer",
+    "content": "is the thing with the profile editor fixed?",
+    "time": "2026-12-21T17:04:35.935000+00:00"
+  },
+  {
+    "id": "1584617615123292321",
+    "author": "classicnoah",
+    "content": "It's gone now",
+    "time": "2026-12-21T17:04:40.217000+00:00"
+  },
+  {
+    "id": "1584617781767442464",
+    "author": "classicnoah",
+    "content": "Ok all good then. I'll start working on the browse section, then add the hamburger menu stuff",
+    "time": "2026-12-21T17:05:19.948000+00:00"
+  },
+  {
+    "id": "1584618143668506767",
+    "author": "theoculator_78152",
+    "content": "I fixed everything just accept the pull and it will be fine.  Shaders were still running cause i'm a doofus and thought it would be a fine and dandy idea to save each shader program with all the boilerplate.  So it just didn't need that file unless you were making a new shader.  But it's in a pull now and even the old shaders are fixed now.",
+    "time": "2026-12-21T17:06:46.232000+00:00"
+  },
+  {
+    "id": "1584619320275898448",
+    "author": "legend_of_teumessian",
+    "content": "shaders do not compile in pull",
+    "time": "2026-12-21T17:11:26.757000+00:00"
+  },
+  {
+    "id": "1584619930144219147",
+    "author": "theoculator_78152",
+    "content": "Working fine on my end, up to date on the git version of my branch and main.  Any errors in console?",
+    "time": "2026-12-21T17:13:52.161000+00:00"
+  },
+  {
+    "id": "1584620181068710009",
+    "author": "legend_of_teumessian",
+    "content": "same bro",
+    "time": "2026-12-21T17:14:51.986000+00:00"
+  },
+  {
+    "id": "1584620198571548712",
+    "author": "legend_of_teumessian",
+    "content": "Nothing relevant",
+    "time": "2026-12-21T17:14:56.159000+00:00"
+  },
+  {
+    "id": "1584620367601999965",
+    "author": "theoculator_78152",
+    "content": "I mean is the shader just black?  Try new shader.",
+    "time": "2026-12-21T17:15:36.459000+00:00"
+  },
+  {
+    "id": "1584620393447166052",
+    "author": "legend_of_teumessian",
+    "content": "",
+    "time": "2026-12-21T17:15:42.621000+00:00"
+  },
+  {
+    "id": "1584620413902655530",
+    "author": "legend_of_teumessian",
+    "content": "And for your peace of mind",
+    "time": "2026-12-21T17:15:47.498000+00:00"
+  },
+  {
+    "id": "1584620465220223140",
+    "author": "legend_of_teumessian",
+    "content": "yeah",
+    "time": "2026-12-21T17:15:59.733000+00:00"
+  },
+  {
+    "id": "1584620471859544115",
+    "author": "legend_of_teumessian",
+    "content": "will do",
+    "time": "2026-12-21T17:16:01.316000+00:00"
+  },
+  {
+    "id": "1584620536712134759",
+    "author": "legend_of_teumessian",
+    "content": "WAIT",
+    "time": "2026-12-21T17:16:16.778000+00:00"
+  },
+  {
+    "id": "1584620557318488266",
+    "author": "legend_of_teumessian",
+    "content": "restarting does this",
+    "time": "2026-12-21T17:16:21.691000+00:00"
+  },
+  {
+    "id": "1584620634787545110",
+    "author": "legend_of_teumessian",
+    "content": "i.e. shader-runtime.js is tweaking out",
+    "time": "2026-12-21T17:16:40.161000+00:00"
+  },
+  {
+    "id": "1584620696657461269",
+    "author": "legend_of_teumessian",
+    "content": "wait WHERE DID IT Go",
+    "time": "2026-12-21T17:16:54.912000+00:00"
   }
 ]
