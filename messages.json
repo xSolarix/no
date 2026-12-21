@@ -1,29 +1,5 @@
 [
   {
-    "id": "1584672681750429728",
-    "author": "goose_26613",
-    "content": "😭",
-    "time": "2026-12-21T20:43:29.124000+00:00"
-  },
-  {
-    "id": "1584673701985656964",
-    "author": "qbitcat",
-    "content": "Hey guys I'm back",
-    "time": "2026-12-21T20:47:32.367000+00:00"
-  },
-  {
-    "id": "1584674399926091829",
-    "author": "xSolarix",
-    "content": "fixed dark mode for flag button",
-    "time": "2026-12-21T20:50:18.769000+00:00"
-  },
-  {
-    "id": "1584674469115334767",
-    "author": "xSolarix",
-    "content": "pr submitted",
-    "time": "2026-12-21T20:50:35.265000+00:00"
-  },
-  {
     "id": "1584674621951844373",
     "author": "thatlemongamer",
     "content": "thanks man!",
@@ -178,5 +154,29 @@
     "author": "legend_of_teumessian",
     "content": "Then when done you can close it",
     "time": "2026-12-21T21:03:03.589000+00:00"
+  },
+  {
+    "id": "1584677620090544129",
+    "author": "legend_of_teumessian",
+    "content": "Yes",
+    "time": "2026-12-21T21:03:06.516000+00:00"
+  },
+  {
+    "id": "1584677815830192290",
+    "author": "legend_of_teumessian",
+    "content": "That way we know who is doing what.",
+    "time": "2026-12-21T21:03:53.184000+00:00"
+  },
+  {
+    "id": "1584677835052814480",
+    "author": "legend_of_teumessian",
+    "content": "Need to get used to this workflow",
+    "time": "2026-12-21T21:03:57.767000+00:00"
+  },
+  {
+    "id": "1584679475369746503",
+    "author": "xSolarix",
+    "content": "yall why we using storage.64-130-34-143.sslip.io for the backend? itd be much more robust to use something like storage.clovercode.org",
+    "time": "2026-12-21T21:10:28.849000+00:00"
   }
 ]
