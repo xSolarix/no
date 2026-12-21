@@ -1,11 +1,5 @@
 [
   {
-    "id": "1584674621951844373",
-    "author": "thatlemongamer",
-    "content": "thanks man!",
-    "time": "2026-12-21T20:51:11.704000+00:00"
-  },
-  {
     "id": "1584674679296098509",
     "author": "legend_of_teumessian",
     "content": "Thanks!",
@@ -178,5 +172,11 @@
     "author": "xSolarix",
     "content": "yall why we using storage.64-130-34-143.sslip.io for the backend? itd be much more robust to use something like storage.clovercode.org",
     "time": "2026-12-21T21:10:28.849000+00:00"
+  },
+  {
+    "id": "1584679534333001789",
+    "author": "xSolarix",
+    "content": "plus a lot of people here would use school laptops and those block sslip.io for who knows what reason",
+    "time": "2026-12-21T21:10:42.907000+00:00"
   }
 ]
