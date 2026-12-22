@@ -1,151 +1,5 @@
 [
   {
-    "id": "1584989035737383155",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "At some point",
-    "time": "2026-12-22T17:40:33.792000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989136610267187",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I know you go to UCF and I’m impressed by what you already know",
-    "time": "2026-12-22T17:40:57.842000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1584989356223889563",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Let me know once you reach two years in college and if you are looking for internships in the Orlando area",
-    "time": "2026-12-22T17:41:50.202000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989395386114162",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I actually recently switched to IT",
-    "time": "2026-12-22T17:41:59.539000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989434699317389",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Ah dang it okay",
-    "time": "2026-12-22T17:42:08.912000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989478106304543",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Still want to learn CS on the side but for now it's not my main major",
-    "time": "2026-12-22T17:42:19.261000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989500046712974",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I don’t hire IT",
-    "time": "2026-12-22T17:42:24.492000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989523983732930",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "<@1455645686216396843> are you fixing underlining on 'browse' and 'login'? Or should I",
-    "time": "2026-12-22T17:42:30.199000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584989559593242655",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Haha no worries",
-    "time": "2026-12-22T17:42:38.689000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1584989560687820862",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I only do CS unfortunately:/",
-    "time": "2026-12-22T17:42:38.950000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989579864314047",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Yeah understandable",
-    "time": "2026-12-22T17:42:43.522000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989641977634858",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Thanks for the offer though :)",
-    "time": "2026-12-22T17:42:58.331000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989740984311819",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yeah ofc! Orlando is also a great area for IT",
-    "time": "2026-12-22T17:43:21.936000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584989767807012989",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Yeah that's what I've heard",
-    "time": "2026-12-22T17:43:28.331000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1584989770428194961",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -533,6 +387,171 @@
     "author_id": "1455645686216396843",
     "content": "add to issues pls",
     "time": "2026-12-22T17:51:58.906000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585000712507760770",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "We could always go back to OG KA style lol",
+    "time": "2026-12-22T18:26:57.751000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585000712037867570/IMG_1527.png?ex=6b2c1271&is=6b2ac0f1&hm=63d01d0fcd5f89835c93f789e683b4530c2404cef8d0d46960f334a2e7914af1&",
+        "filename": "IMG_1527.png",
+        "content_type": "image/jpeg"
+      },
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585000712277069885/IMG_1528.png?ex=6b2c1271&is=6b2ac0f1&hm=0b3bf38e39c0c23d416642c446ef2b2673eb315518542be0f5172e4cb5bfbc68&",
+        "filename": "IMG_1528.png",
+        "content_type": "image/jpeg"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585002331517493309",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I wish I was there in that era",
+    "time": "2026-12-22T18:33:23.753000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585002804945228020",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "😢 me too",
+    "time": "2026-12-22T18:35:16.627000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585002873614373108",
+    "author": "goose_26613",
+    "author_id": "1582859019020669173",
+    "content": "Wehn it was easy to get on the votes",
+    "time": "2026-12-22T18:35:32.999000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585003019303518733",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "<@1582859019020669173> can you try sending a message in a random place on the site?",
+    "time": "2026-12-22T18:36:07.734000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1582859019020669173": "goose_26613"
+    }
+  },
+  {
+    "id": "1585003039914205217",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Wanna see if what I have is a me problem or everyone has it too",
+    "time": "2026-12-22T18:36:12.648000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585005978456166421",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Yeahhh this might not just be a you problem",
+    "time": "2026-12-22T18:47:53.251000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1585006119464730768",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Okay. it is multiple people",
+    "time": "2026-12-22T18:48:26.870000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585006177673281607",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "",
+    "time": "2026-12-22T18:48:40.748000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585006176981229628/image.png?ex=6b2c1788&is=6b2ac608&hm=d4e7711c7f5f8820d604a9baaf103ebd1180f01a979274631833d3175d30879c&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585006180118569222",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Not undoing the 100s of lines i've already done 😭",
+    "time": "2026-12-22T18:48:41.331000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585007507234099373",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "But OG KA Style Is Better Than CloverCode",
+    "time": "2026-12-22T18:53:57.740000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585008426990182492",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "WOAH people made a lot of spin-offs back then.",
+    "time": "2026-12-22T18:57:37.027000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585013935277482159",
+    "author": "vexcess",
+    "author_id": "480905025112244234",
+    "content": "ping?",
+    "time": "2026-12-22T19:19:30.305000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585014140873736258",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I didn’t get one",
+    "time": "2026-12-22T19:20:19.323000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
