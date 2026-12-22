@@ -1,480 +1,23 @@
 [
   {
-    "id": "1584989931451842701",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I know friends who are good friends with him too",
-    "time": "2026-12-22T17:44:07.347000+00:00",
+    "id": "1585035107088208044",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Right",
+    "time": "2026-12-22T20:43:38.058000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1584989949210398841",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "don't touch any CSS",
-    "time": "2026-12-22T17:44:11.581000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1584989975525720067",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "browse is being worked on",
-    "time": "2026-12-22T17:44:17.855000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990032073199800",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "ginger advised removing the code tab",
-    "time": "2026-12-22T17:44:31.337000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1584990033033822299",
+    "id": "1585035107125829754",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Dude the KnightHacks president works at my company MITRE",
-    "time": "2026-12-22T17:44:31.566000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1584990080202707121",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Yo that's crazy 😂",
-    "time": "2026-12-22T17:44:42.812000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990117221634075",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yep! Actually a lot of them are interns here",
-    "time": "2026-12-22T17:44:51.638000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990138264584214",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<#1582848650034421762> 😭",
-    "time": "2026-12-22T17:44:56.655000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990141695660217",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "cool",
-    "time": "2026-12-22T17:44:57.473000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584990150935707749",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "He’s becoming a full time hire though in Cyber",
-    "time": "2026-12-22T17:44:59.676000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990176965300275",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "<@1455645686216396843> project viewing does not work for people who have filters",
-    "time": "2026-12-22T17:45:05.882000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584990222486343681",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yeah good idea",
-    "time": "2026-12-22T17:45:16.735000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584990225783066758",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "can i see the error code",
-    "time": "2026-12-22T17:45:17.521000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1584990239435268260",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Bit busy rn",
-    "time": "2026-12-22T17:45:20.776000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990265049878539",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "Project storage request failed (502).",
-    "time": "2026-12-22T17:45:26.883000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990323728195605",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "not good for someone trying to migrate on a school laptop...",
-    "time": "2026-12-22T17:45:40.873000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1584990376526217327",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "We poach knights hacks people left and right lol",
-    "time": "2026-12-22T17:45:53.461000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1584990395887001651",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "They are insanely smart bro",
-    "time": "2026-12-22T17:45:58.077000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990443178037321",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "It’s like a gold mine",
-    "time": "2026-12-22T17:46:09.352000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990634803069032",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I switched to <#1582848650034421762> btw so they can keep working 😂",
-    "time": "2026-12-22T17:46:55.039000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990683461058701",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Oh right my b",
-    "time": "2026-12-22T17:47:06.640000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584990688599220297",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "ty ty",
-    "time": "2026-12-22T17:47:07.865000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1584990716080427131",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Its alr",
-    "time": "2026-12-22T17:47:14.417000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991199071309854",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@1162957555941785620> I whitelisted https://storage.clovercode.org",
-    "time": "2026-12-22T17:49:09.571000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1584991227315757258",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Try again",
-    "time": "2026-12-22T17:49:16.305000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991607118364873",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "https://klipy.com/gifs/funny-driving",
-    "time": "2026-12-22T17:50:46.857000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/36/34/v3lMBQDq.webp"
-    ],
-    "mentions": {}
-  },
-  {
-    "id": "1584991639309394012",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "its parked",
-    "time": "2026-12-22T17:50:54.532000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991655122182185",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "lets go",
-    "time": "2026-12-22T17:50:58.302000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991685165719685",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "that means its blocked 💀",
-    "time": "2026-12-22T17:51:05.465000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991698394550465",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "bruh",
-    "time": "2026-12-22T17:51:08.619000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991821065486479",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I will use my proxy but that doesnt fix for other people",
-    "time": "2026-12-22T17:51:37.866000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991833342087222",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "working links!",
-    "time": "2026-12-22T17:51:40.793000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1584991833262661723/image.png?ex=6b2c0a2c&is=6b2ab8ac&hm=97165e5f268d4712f0fd1096e319c71fc31cb65262dc7b41f48d45355995216d&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1584991878816735303",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "yeah true",
-    "time": "2026-12-22T17:51:51.635000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1584991909313642557",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "add to issues pls",
-    "time": "2026-12-22T17:51:58.906000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585000712507760770",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "We could always go back to OG KA style lol",
-    "time": "2026-12-22T18:26:57.751000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585000712037867570/IMG_1527.png?ex=6b2c1271&is=6b2ac0f1&hm=63d01d0fcd5f89835c93f789e683b4530c2404cef8d0d46960f334a2e7914af1&",
-        "filename": "IMG_1527.png",
-        "content_type": "image/jpeg"
-      },
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585000712277069885/IMG_1528.png?ex=6b2c1271&is=6b2ac0f1&hm=0b3bf38e39c0c23d416642c446ef2b2673eb315518542be0f5172e4cb5bfbc68&",
-        "filename": "IMG_1528.png",
-        "content_type": "image/jpeg"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585002331517493309",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I wish I was there in that era",
-    "time": "2026-12-22T18:33:23.753000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585002804945228020",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "😢 me too",
-    "time": "2026-12-22T18:35:16.627000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585002873614373108",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "Wehn it was easy to get on the votes",
-    "time": "2026-12-22T18:35:32.999000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585003019303518733",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "<@1582859019020669173> can you try sending a message in a random place on the site?",
-    "time": "2026-12-22T18:36:07.734000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1582859019020669173": "goose_26613"
-    }
-  },
-  {
-    "id": "1585003039914205217",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Wanna see if what I have is a me problem or everyone has it too",
-    "time": "2026-12-22T18:36:12.648000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585005978456166421",
-    "author": "theoculator_78152",
-    "author_id": "1153822750243291196",
-    "content": "Yeahhh this might not just be a you problem",
-    "time": "2026-12-22T18:47:53.251000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1585006119464730768",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Okay. it is multiple people",
-    "time": "2026-12-22T18:48:26.870000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585006177673281607",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
     "content": "",
-    "time": "2026-12-22T18:48:40.748000+00:00",
+    "time": "2026-12-22T20:43:38.067000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585006176981229628/image.png?ex=6b2c1788&is=6b2ac608&hm=d4e7711c7f5f8820d604a9baaf103ebd1180f01a979274631833d3175d30879c&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585035106806927490/image.png?ex=6b2c3279&is=6b2ae0f9&hm=0a1c393a4a243550a63f07f09d6e445f9d047461c08a146dd98adb135cfb8a76&",
         "filename": "image.png",
         "content_type": "image/webp"
       }
@@ -483,75 +26,521 @@
     "mentions": {}
   },
   {
-    "id": "1585006180118569222",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Not undoing the 100s of lines i've already done 😭",
-    "time": "2026-12-22T18:48:41.331000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1585007507234099373",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "But OG KA Style Is Better Than CloverCode",
-    "time": "2026-12-22T18:53:57.740000+00:00",
+    "id": "1585035122871115830",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "See?",
+    "time": "2026-12-22T20:43:41.821000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585008426990182492",
+    "id": "1585035134028226743",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yes",
+    "time": "2026-12-22T20:43:44.481000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035205197176853",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "So I think I need to be added to code owners... right?",
+    "time": "2026-12-22T20:44:01.449000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035219462005021",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "No",
+    "time": "2026-12-22T20:44:04.850000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035230702600234",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "You don't",
+    "time": "2026-12-22T20:44:07.530000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035244237488259",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "weird",
+    "time": "2026-12-22T20:44:10.757000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035255440609342",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "why do I get that error",
+    "time": "2026-12-22T20:44:13.428000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035274864435341",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "let me investigate",
+    "time": "2026-12-22T20:44:18.059000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035286306365571",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "20 other people here doing PRs without code bearing rights",
+    "time": "2026-12-22T20:44:20.787000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035350819078245",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I can help if you can't figure it out",
+    "time": "2026-12-22T20:44:36.168000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035364416889007",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I gotta go but I will check back later tonight",
+    "time": "2026-12-22T20:44:39.410000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035381718524175",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Bet! thanks",
+    "time": "2026-12-22T20:44:43.535000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585035387800264817",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Right now tho I have to get this dumb ah pr to work",
+    "time": "2026-12-22T20:44:44.985000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585037927334019146",
+    "author": "commandrew.",
+    "author_id": "1005224310983634985",
+    "content": "Misspelling 'plagarism' (should be plagiarism)",
+    "time": "2026-12-22T20:54:50.457000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585038219177631918",
+    "author": "qbitcat",
+    "author_id": "1326968964533981275",
+    "content": "<@1455645686216396843> I'm going to start working on contests (submitted issue + assigned myself). Do you think it would be best to have a separate table for this or should I keep them in projects. I was thinking of adding a start/end dates and other things different from regular programs",
+    "time": "2026-12-22T20:56:00.038000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1585038312962261033",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I'm not Arrow but a new table would allow for more control",
+    "time": "2026-12-22T20:56:22.398000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585038446513234092",
+    "author": "qbitcat",
+    "author_id": "1326968964533981275",
+    "content": "Yeah, but I wasn't sure if that would cause any issues with storage",
+    "time": "2026-12-22T20:56:54.239000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1585038466855739475",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "ah ok",
+    "time": "2026-12-22T20:56:59.089000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585038555258949710",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "sep table probably",
+    "time": "2026-12-22T20:57:20.166000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1326968964533981275": "qbitcat"
+    }
+  },
+  {
+    "id": "1585039051923390586",
     "author": "omnix7_______",
     "author_id": "762050459510636554",
-    "content": "WOAH people made a lot of spin-offs back then.",
-    "time": "2026-12-22T18:57:37.027000+00:00",
+    "content": "Ehh fully AI posts shouldn’t be allowed",
+    "time": "2026-12-22T20:59:18.580000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1162957555941785620": "thatlemongamer"
     }
   },
   {
-    "id": "1585013935277482159",
-    "author": "vexcess",
-    "author_id": "480905025112244234",
-    "content": "ping?",
-    "time": "2026-12-22T19:19:30.305000+00:00",
+    "id": "1585039173574991943",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "If u ever confused read the Guidelines I’ve wrote",
+    "time": "2026-12-22T20:59:47.584000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585014140873736258",
+    "id": "1585039181103632519",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "yeah but how often do you see that...",
+    "time": "2026-12-22T20:59:49.379000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1585039227807080600",
+    "author": "kestron06",
+    "author_id": "949401296404905995",
+    "content": "No way to get to profile mobile",
+    "time": "2026-12-22T21:00:00.514000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585039227530518598/Screen_Recording_20261222_125843_Brave.mp4?ex=6b2c3650&is=6b2ae4d0&hm=a8792e9422b4a9a418e0382b4025a72c3700e801dcbd0be1cd7523261d4c0492&",
+        "filename": "Screen_Recording_20261222_125843_Brave.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585039235927248939",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Sometimes",
+    "time": "2026-12-22T21:00:02.450000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1585039283343990896",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "yeah first is working on it",
+    "time": "2026-12-22T21:00:13.755000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "949401296404905995": "kestron06"
+    }
+  },
+  {
+    "id": "1585039386658087054",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "it's not really flag worthy imo, unless someone else objects too. it can still be flagged for \"AI-Generated\", you just need to use the Other category",
+    "time": "2026-12-22T21:00:38.387000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1585039519693021286",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "True, it’s less common for comments than for programs",
+    "time": "2026-12-22T21:01:10.105000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1585039880377991421",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Adding anything to supsbase tables will cause issues with storage",
+    "time": "2026-12-22T21:02:36.099000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1326968964533981275": "qbitcat"
+    }
+  },
+  {
+    "id": "1585039947553837110",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "If the tables store reference pointers to objects in storage that's fine",
+    "time": "2026-12-22T21:02:52.115000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040031280795840",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "> “Super Bass”\n— The Ginger, *The Art of Mispeling*",
+    "time": "2026-12-22T21:03:12.077000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1585040037412601947",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "-# \"Super Bass\" 😭",
+    "time": "2026-12-22T21:03:13.539000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040085689180274",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Voice texting sucks",
+    "time": "2026-12-22T21:03:25.049000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1585040148155080776",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "https://klipy.com/gifs/yay-so",
+    "time": "2026-12-22T21:03:39.942000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/f87f46a2c5aeaeed4c68910815f73eaf/a5/78/xr1vBFKw.webp"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585040185601687585",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Remind me I forgot how to do that small text",
+    "time": "2026-12-22T21:03:48.870000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1585040202794274827",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "-#",
+    "time": "2026-12-22T21:03:52.969000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040235522433046",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "-# test",
+    "time": "2026-12-22T21:04:00.772000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040272352346263",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "-# thanks",
+    "time": "2026-12-22T21:04:09.553000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040348655390946",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "-# no problem",
+    "time": "2026-12-22T21:04:27.745000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040464476897300",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "https://klipy.com/gifs/double-bass-bass-fish",
+    "time": "2026-12-22T21:04:55.359000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/39f2394ae36df6e199be9eb7c9fa1012/3b/f6/tqpNj1dd.webp"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585040694790193236",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "A bass catching a bass",
+    "time": "2026-12-22T21:05:50.270000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585040860276330561",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Idk this was just like the first result when I searched for gifs w ”contrabass”",
+    "time": "2026-12-22T21:06:29.725000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585041442735264038",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Works for me",
+    "time": "2026-12-22T21:08:48.594000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585041726429732989",
     "author": "classicnoah",
     "author_id": "592825756095348748",
-    "content": "I didn’t get one",
-    "time": "2026-12-22T19:20:19.323000+00:00",
+    "content": "Not anymore lol Arrow is but yeah that was my fault 😭",
+    "time": "2026-12-22T21:09:56.232000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1585041785485402156",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I got replaced not by AI but by Arrow",
+    "time": "2026-12-22T21:10:10.312000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585015190200520778",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "yo we actually moved the servers",
-    "time": "2026-12-22T19:24:29.502000+00:00",
+    "id": "1585042231264546878",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "the fact that Arrow was talkin about some \"I run in boots for good training\"",
+    "time": "2026-12-22T21:11:56.594000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585015252322353223",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "nice project search page guys",
-    "time": "2026-12-22T19:24:44.313000+00:00",
+    "id": "1585042240311660566",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "got me thinkin",
+    "time": "2026-12-22T21:11:58.751000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585042269210288259",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "https://klipy.com/gifs/oliver-queen-mask",
+    "time": "2026-12-22T21:12:05.641000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/78/c3/Pr17fLxB.webp"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585042281751380020",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "is this bro???",
+    "time": "2026-12-22T21:12:08.631000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
