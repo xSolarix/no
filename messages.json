@@ -1,235 +1,125 @@
 [
   {
-    "id": "1585164567099740193",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "npm audit fix --force installs security updates for your project's dependencies even if those updates require breaking changes.",
-    "time": "2026-12-23T05:18:03.730000+00:00",
+    "id": "1585336081358917715",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "ig",
+    "time": "2026-12-23T16:39:35.916000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585164590013223024",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Uh oh the --force flag...",
-    "time": "2026-12-23T05:18:09.193000+00:00",
+    "id": "1585336171951816737",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "I should show you my zkproof driven crypto wallet",
+    "time": "2026-12-23T16:39:57.515000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585164620912402535",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Dangerous",
-    "time": "2026-12-23T05:18:16.560000+00:00",
+    "id": "1585336401170534563",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Its a smart contract on evm, you dont need a seed phrase to interact. Just prove you know the secret",
+    "time": "2026-12-23T16:40:52.165000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585164627036209274",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I wouldn't run the force flag",
-    "time": "2026-12-23T05:18:18.020000+00:00",
+    "id": "1585336455247560957",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Interesting",
+    "time": "2026-12-23T16:41:05.058000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585164640298475612",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "yeah",
-    "time": "2026-12-23T05:18:21.182000+00:00",
+    "id": "1585336502710177845",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Never heard of that ngl",
+    "time": "2026-12-23T16:41:16.374000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585164654672609312",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I will resolve though",
-    "time": "2026-12-23T05:18:24.609000+00:00",
+    "id": "1585336545299267706",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Its the only wallet which can get stolen which you can steal back",
+    "time": "2026-12-23T16:41:26.528000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585164856372240497",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "I was able to revert without an issue",
-    "time": "2026-12-23T05:19:12.698000+00:00",
+    "id": "1585336580862640139",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Nobody has. It's novel",
+    "time": "2026-12-23T16:41:35.007000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1585165510922870916",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "DO NOT RUN npm audit fix",
-    "time": "2026-12-23T05:21:48.755000+00:00",
+    "id": "1585336600114761852",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Unreleased",
+    "time": "2026-12-23T16:41:39.597000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585165529772073071",
+    "id": "1585336654506365022",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Your production?",
+    "time": "2026-12-23T16:41:52.565000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585336728598745129",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Yes. Solely mine. Been in Development for three years.",
+    "time": "2026-12-23T16:42:10.230000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585336784840040469",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "That’s actually mad cool",
+    "time": "2026-12-23T16:42:23.639000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585336841723449416",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "^",
-    "time": "2026-12-23T05:21:53.249000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165536864632894",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Also Isaac DO NOT RESOLVE",
-    "time": "2026-12-23T05:21:54.940000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165562978242721",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "This is NOT YOUR ISSUE",
-    "time": "2026-12-23T05:22:01.166000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165597744832583",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "One sec",
-    "time": "2026-12-23T05:22:09.455000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165615864217613",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Oh shoot",
-    "time": "2026-12-23T05:22:13.775000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165635615195219",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Standing by lol",
-    "time": "2026-12-23T05:22:18.484000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165649431371847",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I won't fix",
-    "time": "2026-12-23T05:22:21.778000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165917246201928",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "The flagged functions are .template, .unset, .omit and .pullAt, JShints linter does NOT CALL any of them \nCalling them WILL RESULT in a security failure\nThe reason they are there is so that jshint runs smoothly\nThey are not accessible unles you MAKE THEM ACCESSIBLE",
-    "time": "2026-12-23T05:23:25.630000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585165982035345423",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Fixing them is impossible fyi",
-    "time": "2026-12-23T05:23:41.077000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166028281749527",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I can remove it from the linter manually",
-    "time": "2026-12-23T05:23:52.103000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166052398997637",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yeah good idea",
-    "time": "2026-12-23T05:23:57.853000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166095881470005",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But if it goes from 5 to 6 then you know you have a problem 💀",
-    "time": "2026-12-23T05:24:08.220000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166162155540552",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Anyway gotta sleep",
-    "time": "2026-12-23T05:24:24.021000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166166278672435",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "gn",
-    "time": "2026-12-23T05:24:25.004000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166281169174618",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Pushing some final changes and then I gotta go to sleep and won't be back online until after work tmw most likel",
-    "time": "2026-12-23T05:24:52.396000+00:00",
+    "content": "okay it works now, I had todo some hacking to get it to work, and also some hacking to get the collapsed blocks to be saved as well when coming back to a program.",
+    "time": "2026-12-23T16:42:37.201000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585166280846086174/image.png?ex=6b2caca4&is=6b2b5b24&hm=9588e8c891821b87415ff360c7e976bb4a493333586b2ed82ec0ecb5556ff4d4&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585336841429852231/image.png?ex=6b2d4b7d&is=6b2bf9fd&hm=612c5a7c1a8fc11892e889d00d652f17c69e6eb23250ab95f6e2c3a38fbd0a0e&",
         "filename": "image.png",
         "content_type": "image/webp"
       }
@@ -238,287 +128,417 @@
     "mentions": {}
   },
   {
-    "id": "1585166305797865524",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Okay. we'll work on the pr in the morning then",
-    "time": "2026-12-23T05:24:58.268000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166331978850315",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "If it does get approved, yall can feel free to merge it in tmw",
-    "time": "2026-12-23T05:25:04.510000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166399637164137",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "But I am assuming I will have changes to resolve tmw",
-    "time": "2026-12-23T05:25:20.641000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585166412564004900",
+    "id": "1585336914897018991",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "If it is approved we typically merge automatically",
-    "time": "2026-12-23T05:25:23.723000+00:00",
+    "content": "hacking xD",
+    "time": "2026-12-23T16:42:54.647000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585166437855797371",
+    "id": "1585336925739417734",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Rust backend, flutter for the front end, and can be interacted with directly via rpc on chain so you dont need an app",
+    "time": "2026-12-23T16:42:57.232000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585336970656088095",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "https://klipy.com/gifs/hacker-pc",
+    "time": "2026-12-23T16:43:07.941000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/e2/f1/fFPQl8fI.webp"
+    ],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585337054508621866",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I need this",
+    "time": "2026-12-23T16:43:27.933000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337132010971409",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "You never saw that gif before?",
+    "time": "2026-12-23T16:43:46.411000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337133302947972",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Oh perfect",
-    "time": "2026-12-23T05:25:29.753000+00:00",
+    "content": "let me just access the mainframe really quick... checking boundaries... okay we are in",
+    "time": "2026-12-23T16:43:46.719000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585166483489558620",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yeah, only if something is touchy w security",
-    "time": "2026-12-23T05:25:40.633000+00:00",
+    "id": "1585337186943897615",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "'Im in'",
+    "time": "2026-12-23T16:43:59.508000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585166506705031211",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "And requires more than 1 review",
-    "time": "2026-12-23T05:25:46.168000+00:00",
+    "id": "1585337193680085195",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Not we",
+    "time": "2026-12-23T16:44:01.114000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585166518893944973",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Anyway",
-    "time": "2026-12-23T05:25:49.074000+00:00",
+    "id": "1585337286462013556",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "https://klipy.com/gifs/hacker-hackers-2",
+    "time": "2026-12-23T16:44:23.235000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/925f17378dd1893b674a723c07535afe/40/46/0KDDXcVA.webp"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585337333241356308",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Quote the world's greatest movie correctly",
+    "time": "2026-12-23T16:44:34.388000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585166526795874357",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Good night",
-    "time": "2026-12-23T05:25:50.958000+00:00",
+    "id": "1585337404271886347",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "wait are these the passwords of the clovercode users...",
+    "time": "2026-12-23T16:44:51.323000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
   },
   {
-    "id": "1585168246678753312",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Arrow says while still being in vc",
-    "time": "2026-12-23T05:32:41.010000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585168801404813334",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Oh nvm lol",
-    "time": "2026-12-23T05:34:53.267000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585170343730085969",
+    "id": "1585337484504600719",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Okay, I have a lot of test steps and images in my PR body now, so you guys can use that as your testing guide as far as the interface is concerned.",
-    "time": "2026-12-23T05:41:00.986000+00:00",
+    "content": "in this pr I also got lazy load for loading projects in the browse",
+    "time": "2026-12-23T16:45:10.452000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585171052915466382",
+    "id": "1585337500476506133",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "No. I gave him permission to hack my bank account",
+    "time": "2026-12-23T16:45:14.260000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585337508940619992",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "So hopefully this helps yall, Arrow and DebugRanger. I am heading to bed but I will be available around 6 pm EST tmw after work.",
-    "time": "2026-12-23T05:43:50.069000+00:00",
+    "content": "I got tired of clicking next",
+    "time": "2026-12-23T16:45:16.278000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585171179482644553",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Nice",
-    "time": "2026-12-23T05:44:20.245000+00:00",
+    "id": "1585337515718615121",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Its legal",
+    "time": "2026-12-23T16:45:17.894000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585171285116330035",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Unless they call me into work I should be able to actually work on this a lot more lol",
-    "time": "2026-12-23T05:44:45.430000+00:00",
+    "id": "1585337605837430969",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Nah those are all mine",
+    "time": "2026-12-23T16:45:39.380000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585337768077172757",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I was going to add that 😢",
+    "time": "2026-12-23T16:46:18.061000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585337799304020262",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Thx lol",
+    "time": "2026-12-23T16:46:25.506000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585171856254836749",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "do you think our environment allows for multiplayer games?",
-    "time": "2026-12-23T05:47:01.600000+00:00",
+    "id": "1585337813472247889",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oh shoot my b, I can revert those changes lol",
+    "time": "2026-12-23T16:46:28.884000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585171925737672796",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "and if they could make stuff there",
-    "time": "2026-12-23T05:47:18.166000+00:00",
+    "id": "1585337833324023882",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "No xD",
+    "time": "2026-12-23T16:46:33.617000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585172161969000449",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "cool seems to be less issues when `npm` installing",
-    "time": "2026-12-23T05:48:14.488000+00:00",
+    "id": "1585337835412791531",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I just pushed em up lol",
+    "time": "2026-12-23T16:46:34.115000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337848867848194",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "okay good good haha",
+    "time": "2026-12-23T16:46:37.323000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337861845164216",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Nah its fine",
+    "time": "2026-12-23T16:46:40.417000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337872633045034",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "lol",
+    "time": "2026-12-23T16:46:42.989000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337940270387438",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "okay this pr has a lot of goodness: https://github.com/Arrow-programming/KACP-Alternative-WIP/pull/263",
+    "time": "2026-12-23T16:46:59.115000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://opengraph.githubassets.com/fe0c182a2acc122d97ed0df742a43451556eb4e747075c30fd75e963fb5adf5e/Arrow-programming/KACP-Alternative-WIP/pull/263"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585337959572578436",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "404 updates",
+    "time": "2026-12-23T16:47:03.717000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585337985136599153",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "the new editor stuff",
+    "time": "2026-12-23T16:47:09.812000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585338031525597185",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "and some better loading screens / skeletons",
+    "time": "2026-12-23T16:47:20.872000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585338064451014820",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Sweet Ill check it out",
+    "time": "2026-12-23T16:47:28.722000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585338116540207145",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Although not going to blind merge",
+    "time": "2026-12-23T16:47:41.141000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585338141911285922",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "gotta get home first",
+    "time": "2026-12-23T16:47:47.190000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585338167471378606",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Got it sounds good",
+    "time": "2026-12-23T16:47:53.284000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585341652132700283",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "<@378359558806044683> Did you make the target types program|user|comment instead of post?",
+    "time": "2026-12-23T17:01:44.092000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1585342451785277451",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Speaking of sound",
+    "time": "2026-12-23T17:04:54.744000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585172161570799779/image.png?ex=6b2cb21e&is=6b2b609e&hm=a7f2ba34d2f4cd21bae799cba2fb2ad0ce73f6d4dc550b6504b9e735a821cb39&",
-        "filename": "image.png",
-        "content_type": "image/webp"
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585342451109859490/2026-12-23_12-04-06.mp4?ex=6b2d50b6&is=6b2bff36&hm=a56b3fcf3321e15226f4b13ca0548113b2ef7468416853b54e899907a5c600a0&",
+        "filename": "2026-12-23_12-04-06.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585343939135676530",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "<@1455645686216396843>",
+    "time": "2026-12-23T17:10:49.356000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585343938200604823/2026-12-23_12-10-08.mp4?ex=6b2d5219&is=6b2c0099&hm=12c34483af65defab92c0f4be56404ecbf07f0cfc8334e6f7e43da13d7747087&",
+        "filename": "2026-12-23_12-10-08.mp4",
+        "content_type": "video/mp4"
       }
     ],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1585172217535143977",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "I'll be free most of the day tomorrow",
-    "time": "2026-12-23T05:48:27.736000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585172290004586507",
+    "id": "1585343980806348881",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "I am sure I will send some messages here and there while at work",
-    "time": "2026-12-23T05:48:45.014000+00:00",
+    "content": "Headphones on",
+    "time": "2026-12-23T17:10:59.291000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585172317636530318",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "But won't be able to code till 6",
-    "time": "2026-12-23T05:48:51.602000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585172343318257778",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Uhh that will take a bit of setting up but I'm sure we could try to figure it out",
-    "time": "2026-12-23T05:48:57.725000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585172364763594915",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "cool gn",
-    "time": "2026-12-23T05:49:02.838000+00:00",
+    "id": "1585344577806667920",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Ye",
+    "time": "2026-12-23T17:13:21.627000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1162957555941785620": "thatlemongamer"
     }
   },
   {
-    "id": "1585176032598692021",
-    "author": "petros741",
-    "author_id": "1341857773218168936",
-    "content": "Maybe we could make an in-house API with WebRTC?",
-    "time": "2026-12-23T06:03:37.318000+00:00",
+    "id": "1585344603111039140",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "ah ok",
+    "time": "2026-12-23T17:13:27.660000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
-  },
-  {
-    "id": "1585176812617597070",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "If jshint is the only vuln we should be fine. Non callable functions caught by static analysis tools run by npm.",
-    "time": "2026-12-23T06:06:43.289000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1585177074946015305",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "The tool has no idea what relationship the user and the function have with eachother. It doesnt know they cant execute those functions. And...we aren't executing them.",
-    "time": "2026-12-23T06:07:45.833000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585178195840340100",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "That would be awesome",
-    "time": "2026-12-23T06:12:13.075000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
   }
 ]
