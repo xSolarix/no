@@ -1,505 +1,153 @@
 [
   {
-    "id": "1585041785485402156",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I got replaced not by AI but by Arrow",
-    "time": "2026-12-22T21:10:10.312000+00:00",
+    "id": "1585126739166629970",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "yeah thats what u were doing",
+    "time": "2026-12-23T02:47:44.848000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585042231264546878",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "the fact that Arrow was talkin about some \"I run in boots for good training\"",
-    "time": "2026-12-22T21:11:56.594000+00:00",
+    "id": "1585126751938420739",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "right?",
+    "time": "2026-12-23T02:47:47.893000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585042240311660566",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "got me thinkin",
-    "time": "2026-12-22T21:11:58.751000+00:00",
+    "id": "1585126763397128224",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "in the screenshot",
+    "time": "2026-12-23T02:47:50.625000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585042269210288259",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "https://klipy.com/gifs/oliver-queen-mask",
-    "time": "2026-12-22T21:12:05.641000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/78/c3/Pr17fLxB.webp"
+    "id": "1585126866283536424",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "oh right -u is the same thing",
+    "time": "2026-12-23T02:48:15.155000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585126865981407333/image.png?ex=6b2c87ef&is=6b2b366f&hm=0bd49452a719b7a13de3b40210e299ba003c7de623552a1120a96d34e3f5164b&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
     ],
+    "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585042281751380020",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "is this bro???",
-    "time": "2026-12-22T21:12:08.631000+00:00",
+    "id": "1585126892057403505",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "just a little semantic change",
+    "time": "2026-12-23T02:48:21.300000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585043648498761890",
+    "id": "1585126905986683011",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "but yeah the same thing",
+    "time": "2026-12-23T02:48:24.621000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585127012102701097",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oh shoot I see Arrows status says he is done for the day",
+    "time": "2026-12-23T02:48:49.921000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585127021288366141",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "No worries",
+    "time": "2026-12-23T02:48:52.111000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585127153748541442",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "<@1005224310983634985> you have access to the repo, no?",
+    "time": "2026-12-23T02:49:23.692000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1005224310983634985": "commandrew."
+    }
+  },
+  {
+    "id": "1585127589423353893",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "oh you know what it could be an ssh key issue, let me look into that...",
+    "time": "2026-12-23T02:51:07.565000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585128724431634563",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "hold up what xD",
-    "time": "2026-12-22T21:17:34.489000+00:00",
+    "content": "Hi whats up",
+    "time": "2026-12-23T02:55:38.172000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "592825756095348748": "classicnoah"
+      "322803239563296768": "iss6015"
     }
   },
   {
-    "id": "1585043824764387453",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Are you working on the hamburger menu too?",
-    "time": "2026-12-22T21:18:16.514000+00:00",
+    "id": "1585128904673468470",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "See above it's not letting me push to a branch",
+    "time": "2026-12-23T02:56:21.145000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585043883719659782",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I got called into work so I can’t work on anything now anyways til tonight",
-    "time": "2026-12-22T21:18:30.570000+00:00",
+    "id": "1585128938114646160",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Saying permission denied",
+    "time": "2026-12-23T02:56:29.118000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585046919431065640",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "is it obvious which one of these buttons is to clear the console?",
-    "time": "2026-12-22T21:30:34.340000+00:00",
+    "id": "1585128943453999284",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "",
+    "time": "2026-12-23T02:56:30.391000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585046919019892988/image.png?ex=6b2c3d7a&is=6b2aebfa&hm=064db3b0fef2e3d40081beb0eb2348eb1df42e4c2ca6240886ec525b09702ac9&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585047571049480274",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "I'm gonna have to guess the restart one",
-    "time": "2026-12-22T21:33:09.698000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1585047600174731275",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "X should make sense to close it?",
-    "time": "2026-12-22T21:33:16.642000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585047630990287022",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "ok so it is obvious",
-    "time": "2026-12-22T21:33:23.989000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585047636895998006",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "cool",
-    "time": "2026-12-22T21:33:25.397000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585047696601911317",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Or I just guessed right",
-    "time": "2026-12-22T21:33:39.632000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1585047789916651592",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "But it is pretty obvious",
-    "time": "2026-12-22T21:34:01.880000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585047863132426282",
-    "author": "qbitcat",
-    "author_id": "1326968964533981275",
-    "content": "If you wanted to make it more obvious, maybe a trash can symbol instead?",
-    "time": "2026-12-22T21:34:19.336000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1585047997807337705",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "also i got errors to print to the console ~~until someone finds another way to crash it~~",
-    "time": "2026-12-22T21:34:51.445000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048059925242038",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "🗑︎",
-    "time": "2026-12-22T21:35:06.255000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1326968964533981275": "qbitcat"
-    }
-  },
-  {
-    "id": "1585048124593012878",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "unicode trashcan does not look like a trashcan from here",
-    "time": "2026-12-22T21:35:21.673000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048214657302639",
-    "author": "qbitcat",
-    "author_id": "1326968964533981275",
-    "content": "yeah... what you have is fine then. unless you want to do an svg or something",
-    "time": "2026-12-22T21:35:43.146000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048318390566923",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "i probably would have installed material design and used it for every button\nbut idk how much work that'd require now to switch all the icons",
-    "time": "2026-12-22T21:36:07.878000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048392457916570",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "anyway i'm going to work on getting preset image loading to work",
-    "time": "2026-12-22T21:36:25.537000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048476994109553",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I think I already installed material design\nif you merged with main since today",
-    "time": "2026-12-22T21:36:45.692000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048486406131907",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "and then probably the same for sound effects",
-    "time": "2026-12-22T21:36:47.936000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585048532258131982",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "you dont have to do it for all of them(?)",
-    "time": "2026-12-22T21:36:58.868000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1585048733727461488",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "actually should i pr now that the editor is functional at least on the \"tell you what you did wrong and don't break the website\" side of things?",
-    "time": "2026-12-22T21:37:46.902000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585058822416896023",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "No break the website",
-    "time": "2026-12-22T22:17:52.233000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1585058844839772303",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Survival of the fittest bro",
-    "time": "2026-12-22T22:17:57.579000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585059388735885464",
-    "author": "haydenpros",
-    "author_id": "1223417830725255280",
-    "content": "so i was trying to create an account and test some things when doing it and the verification button didnt work neither did the link on a phone\nand then when trying again it never sends another code when my link expired...",
-    "time": "2026-12-22T22:20:07.254000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585073051580633249",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "what have we added since yesterday",
-    "time": "2026-12-22T23:14:24.730000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585073201245855745",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "A bunch of pretty small updates",
-    "time": "2026-12-22T23:15:00.413000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585078862713196646",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "<@1455645686216396843> what do you think?\n\neverone else?",
-    "time": "2026-12-22T23:37:30.212000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585078862042374186/image.png?ex=6b2c5b3a&is=6b2b09ba&hm=1d3731b29ae5b5781116f589f97e2e352b86551b8b758946e8b661fce83a2e94&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1585079014677282928",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "this is good",
-    "time": "2026-12-22T23:38:06.443000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585079150685982812",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "does the text work? I tried to sound like a 404 page ;-;",
-    "time": "2026-12-22T23:38:38.870000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585079291170001068",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "also do you want me to push it? or do any sort of modifications?",
-    "time": "2026-12-22T23:39:12.364000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585080069184037030",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "AWESOME",
-    "time": "2026-12-22T23:42:17.857000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1585080235265626134",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "You should make the text random",
-    "time": "2026-12-22T23:42:57.454000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585080254534524999",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "\"Well, this is awkward\" is overused. Maybe \"We're just as confused as you are...\"",
-    "time": "2026-12-22T23:43:02.048000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585080257931907205",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "I can come up with some",
-    "time": "2026-12-22T23:43:02.858000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585080848812867688",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "(Home button below text)\n\nLooks like this route returned nothing but empty promises.\n\nWe looked everywhere, but this page is nowhere to be found.\nMaybe it never existed. Maybe it escaped.\nEither way, let's get you somewhere useful.\n\nThis page has pulled off the greatest escape in internet history.\nWe've checked everywhere. It's gone.\n\nThis page called in sick.",
-    "time": "2026-12-22T23:45:23.735000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585081016371126383",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "plus the current one",
-    "time": "2026-12-22T23:46:03.684000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585081258457694319",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "going w/ this...",
-    "time": "2026-12-22T23:47:01.402000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585081258126606529/image.png?ex=6b2c5d75&is=6b2b0bf5&hm=cf6a7a52bf870788aa1d04ff52b45383a369b1a0441d2595769eb3c512673f07&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585081595889721405",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "\"Thank you coder! But our webpage is in another castle.\"",
-    "time": "2026-12-22T23:48:21.852000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585081858226389063",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "looks like something to make someone crash out. awesome.",
-    "time": "2026-12-22T23:49:24.398000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1585082305339195541",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "we could also just randomize it",
-    "time": "2026-12-22T23:51:10.998000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1585100863452745789",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "do we need both of these?\n I feel there is a lot of white space between the 2?",
-    "time": "2026-12-23T01:04:55.597000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585100863196762373/image.png?ex=6b2c6fb7&is=6b2b1e37&hm=f31db5a2c7919987586662985b6515ef1b7a2f18b1a4075a2e870b37404ad6e3&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585128943042699344/image.png?ex=6b2c89de&is=6b2b385e&hm=a3f92cca4ab4f5a15ebb59b9baf6c12570d528b62fd8359f635479f66707eca7&",
         "filename": "image.png",
         "content_type": "image/png"
       }
@@ -508,43 +156,373 @@
     "mentions": {}
   },
   {
-    "id": "1585101901454774303",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "fair I could add that :)",
-    "time": "2026-12-23T01:09:03.076000+00:00",
+    "id": "1585128959547281471",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yes because you need to accept invite",
+    "time": "2026-12-23T02:56:34.228000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585128976463171665",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oh my b",
+    "time": "2026-12-23T02:56:38.261000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585128991294234655",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Its alr",
+    "time": "2026-12-23T02:56:41.797000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585129074555232419",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Let me know what you see after retry",
+    "time": "2026-12-23T02:57:01.648000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585130872938430645",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Ok I think I heard zushah was now doing responsive stuff so…",
+    "time": "2026-12-23T03:04:10.416000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585131069584183397",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Just got done with work so I can start again",
+    "time": "2026-12-23T03:04:57.300000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585131304305827871",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@589511428088791041> Is this true?",
+    "time": "2026-12-23T03:05:53.262000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "499244799518441473": "justasidequestnpc"
+      "589511428088791041": "surfaceintegration"
     }
   },
   {
-    "id": "1585104687026143333",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "Lets lean into the clover thing",
-    "time": "2026-12-23T01:20:07.208000+00:00",
+    "id": "1585131631436501095",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Because that is great",
+    "time": "2026-12-23T03:07:11.256000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585104744467271812",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "for the rest of the site",
-    "time": "2026-12-23T01:20:20.903000+00:00",
+    "id": "1585132023960567859",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "i suggested that i could do that https://discord.com/channels/1582848649044430880/1582848650034421762/1585066382100406500 if you want me to.",
+    "time": "2026-12-23T03:08:44.841000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585116351318593606",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "how does collaboration work yall?",
-    "time": "2026-12-23T02:06:28.192000+00:00",
+    "id": "1585132065697955972",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "What are you planning to work on",
+    "time": "2026-12-23T03:08:54.792000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132084765392899",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@592825756095348748>",
+    "time": "2026-12-23T03:08:59.338000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "592825756095348748": "classicnoah"
+    }
+  },
+  {
+    "id": "1585132115517907019",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Don’t really know lol",
+    "time": "2026-12-23T03:09:06.670000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132178273075262",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I got a lot of it done but def a ton of bugs. And I mean a TON",
+    "time": "2026-12-23T03:09:21.632000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585132190931492946",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I mainly do fronted stuff so anything with that",
+    "time": "2026-12-23T03:09:24.650000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132271244021811",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I don’t even know what’s happening in the backend ngl 😂",
+    "time": "2026-12-23T03:09:43.798000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132372159111357",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "lol",
+    "time": "2026-12-23T03:10:07.858000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132375472476161",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Only backend experience I have is with discord bots",
+    "time": "2026-12-23T03:10:08.648000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132450806505522",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "https://github.com/Arrow-programming/KACP-Alternative-WIP/issues?q=is%3Aissue+state%3Aopen&page=1",
+    "time": "2026-12-23T03:10:26.609000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132468925767721",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "You could go through these",
+    "time": "2026-12-23T03:10:30.929000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132472469946409",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Zushah and I can just take different parts of the responsive design",
+    "time": "2026-12-23T03:10:31.774000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132505609015389",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "True, allocate work",
+    "time": "2026-12-23T03:10:39.675000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132517910908989",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Claim files",
+    "time": "2026-12-23T03:10:42.608000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132555236016139",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Profile is easy and he can work on the editor",
+    "time": "2026-12-23T03:10:51.507000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585132711486423121",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "<@589511428088791041> you wanna work on the editor? We’re thinking of just removing the actual editor and leaving the actual program for mobile only",
+    "time": "2026-12-23T03:11:28.760000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585132897222791169",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I’ll work on the settings and profile mobile stuff",
+    "time": "2026-12-23T03:12:13.043000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585133385708470374",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "what about making a toggle for the editor. so in general the editor is toggled on by default when the screen is wide enough (but it can still be toggled off) and the editor is toggled off by default when the screen is too narrow (but it can still be toggled on).",
+    "time": "2026-12-23T03:14:09.507000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "592825756095348748": "classicnoah"
+    }
+  },
+  {
+    "id": "1585133454318768189",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Oh true",
+    "time": "2026-12-23T03:14:25.865000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585133581687070772",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "And we can just have the editor on top",
+    "time": "2026-12-23T03:14:56.232000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585133886910767227",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I’ll start working on profiles and settings cause that’ll be easy enough. The editor is the hardest cause like the vote button is messed up, the editor and canvas are next to each other, and the tabs for discussion, spin offs, etc are too wide",
+    "time": "2026-12-23T03:16:09.003000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585134004951318542",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "So I’ll let you have fun with that 😂",
+    "time": "2026-12-23T03:16:37.146000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585134087616856105",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I’ll see what I can do to make the hamburger menu look a tad better too although it does look nice already",
+    "time": "2026-12-23T03:16:56.855000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585134230390968361",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "That was what I wanted",
+    "time": "2026-12-23T03:17:30.895000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585134276528181343",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But people mentioned that we would need to add support for mobile code editing",
+    "time": "2026-12-23T03:17:41.895000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585134299496325242",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "That would be a lot of work.",
+    "time": "2026-12-23T03:17:47.371000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585134340898037922",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But if you are done for it that would be insanely useful to me at least",
+    "time": "2026-12-23T03:17:57.242000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585134584536899666",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "does mass collapsing work?\nwhen I did ctrl-alt-0 it did nothing unless there is another shortcut i missed?",
+    "time": "2026-12-23T03:18:55.330000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
