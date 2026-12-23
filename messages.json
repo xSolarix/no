@@ -1,119 +1,5 @@
 [
   {
-    "id": "1585163186271821857",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "you are the frontend",
-    "time": "2026-12-23T05:12:34.515000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585163737982046241",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "",
-    "time": "2026-12-23T05:14:46.053000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585163737659351090/programmerhumor-io-javascript-memes-frontend-memes-5a403e5d7fb0c07.png?ex=6b2caa45&is=6b2b58c5&hm=aaec5bcfe236899137bf72feb165a25070c536d382b0b4538673e1b2e89c3a02&",
-        "filename": "programmerhumor-io-javascript-memes-frontend-memes-5a403e5d7fb0c07.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585163867879645194",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "<@322803239563296768> ```npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.\nnpm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me\n\nadded 33 packages, and audited 330 packages in 3s\n\n55 packages are looking for funding\n  run `npm fund` for details\n\n5 high severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.```",
-    "time": "2026-12-23T05:15:17.023000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1585163921998876674",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "After `npm install`",
-    "time": "2026-12-23T05:15:29.926000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585164021676638420",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "oh shoot yeah I can change that",
-    "time": "2026-12-23T05:15:53.691000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585164076739334155",
-    "author": "kestron06",
-    "author_id": "949401296404905995",
-    "content": "I am also PST",
-    "time": "2026-12-23T05:16:06.819000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1585164124462256230",
-    "author": "kestron06",
-    "author_id": "949401296404905995",
-    "content": "It is late",
-    "time": "2026-12-23T05:16:18.197000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585164127658049557",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Ik we in same state",
-    "time": "2026-12-23T05:16:18.959000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "949401296404905995": "kestron06"
-    }
-  },
-  {
-    "id": "1585164192602787873",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "LOL",
-    "time": "2026-12-23T05:16:34.443000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585164461243633838",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "ran `npm audit fix --force` and it went away?",
-    "time": "2026-12-23T05:17:38.492000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
     "id": "1585164567099740193",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -520,5 +406,119 @@
     "attachments": [],
     "embeds": [],
     "mentions": {}
+  },
+  {
+    "id": "1585172161969000449",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "cool seems to be less issues when `npm` installing",
+    "time": "2026-12-23T05:48:14.488000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585172161570799779/image.png?ex=6b2cb21e&is=6b2b609e&hm=a7f2ba34d2f4cd21bae799cba2fb2ad0ce73f6d4dc550b6504b9e735a821cb39&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585172217535143977",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I'll be free most of the day tomorrow",
+    "time": "2026-12-23T05:48:27.736000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585172290004586507",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I am sure I will send some messages here and there while at work",
+    "time": "2026-12-23T05:48:45.014000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585172317636530318",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "But won't be able to code till 6",
+    "time": "2026-12-23T05:48:51.602000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585172343318257778",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Uhh that will take a bit of setting up but I'm sure we could try to figure it out",
+    "time": "2026-12-23T05:48:57.725000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585172364763594915",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "cool gn",
+    "time": "2026-12-23T05:49:02.838000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585176032598692021",
+    "author": "petros741",
+    "author_id": "1341857773218168936",
+    "content": "Maybe we could make an in-house API with WebRTC?",
+    "time": "2026-12-23T06:03:37.318000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585176812617597070",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "If jshint is the only vuln we should be fine. Non callable functions caught by static analysis tools run by npm.",
+    "time": "2026-12-23T06:06:43.289000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1585177074946015305",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "The tool has no idea what relationship the user and the function have with eachother. It doesnt know they cant execute those functions. And...we aren't executing them.",
+    "time": "2026-12-23T06:07:45.833000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585178195840340100",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "That would be awesome",
+    "time": "2026-12-23T06:12:13.075000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
   }
 ]
