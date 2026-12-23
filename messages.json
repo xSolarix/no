@@ -1,43 +1,371 @@
 [
   {
-    "id": "1585126739166629970",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "yeah thats what u were doing",
-    "time": "2026-12-23T02:47:44.848000+00:00",
+    "id": "1585163145519960126",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "you",
+    "time": "2026-12-23T05:12:24.799000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1004478173897031710": "hyunwastaken."
+    }
+  },
+  {
+    "id": "1585163166831214673",
+    "author": "hyunwastaken.",
+    "author_id": "1004478173897031710",
+    "content": "ok",
+    "time": "2026-12-23T05:12:29.880000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585126751938420739",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "right?",
-    "time": "2026-12-23T02:47:47.893000+00:00",
+    "id": "1585163186271821857",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "you are the frontend",
+    "time": "2026-12-23T05:12:34.515000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585126763397128224",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "in the screenshot",
-    "time": "2026-12-23T02:47:50.625000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585126866283536424",
+    "id": "1585163737982046241",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "oh right -u is the same thing",
-    "time": "2026-12-23T02:48:15.155000+00:00",
+    "content": "",
+    "time": "2026-12-23T05:14:46.053000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585126865981407333/image.png?ex=6b2c87ef&is=6b2b366f&hm=0bd49452a719b7a13de3b40210e299ba003c7de623552a1120a96d34e3f5164b&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585163737659351090/programmerhumor-io-javascript-memes-frontend-memes-5a403e5d7fb0c07.png?ex=6b2caa45&is=6b2b58c5&hm=aaec5bcfe236899137bf72feb165a25070c536d382b0b4538673e1b2e89c3a02&",
+        "filename": "programmerhumor-io-javascript-memes-frontend-memes-5a403e5d7fb0c07.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585163867879645194",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "<@322803239563296768> ```npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.\nnpm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me\n\nadded 33 packages, and audited 330 packages in 3s\n\n55 packages are looking for funding\n  run `npm fund` for details\n\n5 high severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.```",
+    "time": "2026-12-23T05:15:17.023000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585163921998876674",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "After `npm install`",
+    "time": "2026-12-23T05:15:29.926000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164021676638420",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "oh shoot yeah I can change that",
+    "time": "2026-12-23T05:15:53.691000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164076739334155",
+    "author": "kestron06",
+    "author_id": "949401296404905995",
+    "content": "I am also PST",
+    "time": "2026-12-23T05:16:06.819000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1585164124462256230",
+    "author": "kestron06",
+    "author_id": "949401296404905995",
+    "content": "It is late",
+    "time": "2026-12-23T05:16:18.197000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164127658049557",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Ik we in same state",
+    "time": "2026-12-23T05:16:18.959000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "949401296404905995": "kestron06"
+    }
+  },
+  {
+    "id": "1585164192602787873",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "LOL",
+    "time": "2026-12-23T05:16:34.443000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164461243633838",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "ran `npm audit fix --force` and it went away?",
+    "time": "2026-12-23T05:17:38.492000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585164567099740193",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "npm audit fix --force installs security updates for your project's dependencies even if those updates require breaking changes.",
+    "time": "2026-12-23T05:18:03.730000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164590013223024",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Uh oh the --force flag...",
+    "time": "2026-12-23T05:18:09.193000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164620912402535",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Dangerous",
+    "time": "2026-12-23T05:18:16.560000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164627036209274",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I wouldn't run the force flag",
+    "time": "2026-12-23T05:18:18.020000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164640298475612",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "yeah",
+    "time": "2026-12-23T05:18:21.182000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164654672609312",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I will resolve though",
+    "time": "2026-12-23T05:18:24.609000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585164856372240497",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I was able to revert without an issue",
+    "time": "2026-12-23T05:19:12.698000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585165510922870916",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "DO NOT RUN npm audit fix",
+    "time": "2026-12-23T05:21:48.755000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165529772073071",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "^",
+    "time": "2026-12-23T05:21:53.249000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165536864632894",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Also Isaac DO NOT RESOLVE",
+    "time": "2026-12-23T05:21:54.940000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165562978242721",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "This is NOT YOUR ISSUE",
+    "time": "2026-12-23T05:22:01.166000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165597744832583",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "One sec",
+    "time": "2026-12-23T05:22:09.455000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165615864217613",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oh shoot",
+    "time": "2026-12-23T05:22:13.775000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165635615195219",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Standing by lol",
+    "time": "2026-12-23T05:22:18.484000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165649431371847",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I won't fix",
+    "time": "2026-12-23T05:22:21.778000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165917246201928",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "The flagged functions are .template, .unset, .omit and .pullAt, JShints linter does NOT CALL any of them \nCalling them WILL RESULT in a security failure\nThe reason they are there is so that jshint runs smoothly\nThey are not accessible unles you MAKE THEM ACCESSIBLE",
+    "time": "2026-12-23T05:23:25.630000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585165982035345423",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Fixing them is impossible fyi",
+    "time": "2026-12-23T05:23:41.077000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166028281749527",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I can remove it from the linter manually",
+    "time": "2026-12-23T05:23:52.103000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166052398997637",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Yeah good idea",
+    "time": "2026-12-23T05:23:57.853000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166095881470005",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But if it goes from 5 to 6 then you know you have a problem 💀",
+    "time": "2026-12-23T05:24:08.220000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166162155540552",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Anyway gotta sleep",
+    "time": "2026-12-23T05:24:24.021000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166166278672435",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "gn",
+    "time": "2026-12-23T05:24:25.004000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166281169174618",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Pushing some final changes and then I gotta go to sleep and won't be back online until after work tmw most likel",
+    "time": "2026-12-23T05:24:52.396000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585166280846086174/image.png?ex=6b2caca4&is=6b2b5b24&hm=9588e8c891821b87415ff360c7e976bb4a493333586b2ed82ec0ecb5556ff4d4&",
         "filename": "image.png",
         "content_type": "image/webp"
       }
@@ -46,483 +374,151 @@
     "mentions": {}
   },
   {
-    "id": "1585126892057403505",
+    "id": "1585166305797865524",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Okay. we'll work on the pr in the morning then",
+    "time": "2026-12-23T05:24:58.268000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166331978850315",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "just a little semantic change",
-    "time": "2026-12-23T02:48:21.300000+00:00",
+    "content": "If it does get approved, yall can feel free to merge it in tmw",
+    "time": "2026-12-23T05:25:04.510000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585126905986683011",
+    "id": "1585166399637164137",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "but yeah the same thing",
-    "time": "2026-12-23T02:48:24.621000+00:00",
+    "content": "But I am assuming I will have changes to resolve tmw",
+    "time": "2026-12-23T05:25:20.641000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585127012102701097",
+    "id": "1585166412564004900",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "If it is approved we typically merge automatically",
+    "time": "2026-12-23T05:25:23.723000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166437855797371",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Oh shoot I see Arrows status says he is done for the day",
-    "time": "2026-12-23T02:48:49.921000+00:00",
+    "content": "Oh perfect",
+    "time": "2026-12-23T05:25:29.753000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585127021288366141",
+    "id": "1585166483489558620",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah, only if something is touchy w security",
+    "time": "2026-12-23T05:25:40.633000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166506705031211",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "And requires more than 1 review",
+    "time": "2026-12-23T05:25:46.168000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166518893944973",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Anyway",
+    "time": "2026-12-23T05:25:49.074000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585166526795874357",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Good night",
+    "time": "2026-12-23T05:25:50.958000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585168246678753312",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Arrow says while still being in vc",
+    "time": "2026-12-23T05:32:41.010000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585168801404813334",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Oh nvm lol",
+    "time": "2026-12-23T05:34:53.267000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585170343730085969",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "No worries",
-    "time": "2026-12-23T02:48:52.111000+00:00",
+    "content": "Okay, I have a lot of test steps and images in my PR body now, so you guys can use that as your testing guide as far as the interface is concerned.",
+    "time": "2026-12-23T05:41:00.986000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585127153748541442",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "<@1005224310983634985> you have access to the repo, no?",
-    "time": "2026-12-23T02:49:23.692000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1005224310983634985": "commandrew."
-    }
-  },
-  {
-    "id": "1585127589423353893",
+    "id": "1585171052915466382",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "oh you know what it could be an ssh key issue, let me look into that...",
-    "time": "2026-12-23T02:51:07.565000+00:00",
+    "content": "So hopefully this helps yall, Arrow and DebugRanger. I am heading to bed but I will be available around 6 pm EST tmw after work.",
+    "time": "2026-12-23T05:43:50.069000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585128724431634563",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Hi whats up",
-    "time": "2026-12-23T02:55:38.172000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1585128904673468470",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "See above it's not letting me push to a branch",
-    "time": "2026-12-23T02:56:21.145000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585128938114646160",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Saying permission denied",
-    "time": "2026-12-23T02:56:29.118000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585128943453999284",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "",
-    "time": "2026-12-23T02:56:30.391000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585128943042699344/image.png?ex=6b2c89de&is=6b2b385e&hm=a3f92cca4ab4f5a15ebb59b9baf6c12570d528b62fd8359f635479f66707eca7&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585128959547281471",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yes because you need to accept invite",
-    "time": "2026-12-23T02:56:34.228000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585128976463171665",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Oh my b",
-    "time": "2026-12-23T02:56:38.261000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585128991294234655",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Its alr",
-    "time": "2026-12-23T02:56:41.797000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585129074555232419",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Let me know what you see after retry",
-    "time": "2026-12-23T02:57:01.648000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585130872938430645",
+    "id": "1585171179482644553",
     "author": "classicnoah",
     "author_id": "592825756095348748",
-    "content": "Ok I think I heard zushah was now doing responsive stuff so…",
-    "time": "2026-12-23T03:04:10.416000+00:00",
+    "content": "Nice",
+    "time": "2026-12-23T05:44:20.245000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585131069584183397",
+    "id": "1585171285116330035",
     "author": "classicnoah",
     "author_id": "592825756095348748",
-    "content": "Just got done with work so I can start again",
-    "time": "2026-12-23T03:04:57.300000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585131304305827871",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@589511428088791041> Is this true?",
-    "time": "2026-12-23T03:05:53.262000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585131631436501095",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Because that is great",
-    "time": "2026-12-23T03:07:11.256000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132023960567859",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "i suggested that i could do that https://discord.com/channels/1582848649044430880/1582848650034421762/1585066382100406500 if you want me to.",
-    "time": "2026-12-23T03:08:44.841000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132065697955972",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "What are you planning to work on",
-    "time": "2026-12-23T03:08:54.792000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132084765392899",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@592825756095348748>",
-    "time": "2026-12-23T03:08:59.338000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1585132115517907019",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Don’t really know lol",
-    "time": "2026-12-23T03:09:06.670000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132178273075262",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I got a lot of it done but def a ton of bugs. And I mean a TON",
-    "time": "2026-12-23T03:09:21.632000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585132190931492946",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I mainly do fronted stuff so anything with that",
-    "time": "2026-12-23T03:09:24.650000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132271244021811",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I don’t even know what’s happening in the backend ngl 😂",
-    "time": "2026-12-23T03:09:43.798000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132372159111357",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "lol",
-    "time": "2026-12-23T03:10:07.858000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132375472476161",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Only backend experience I have is with discord bots",
-    "time": "2026-12-23T03:10:08.648000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132450806505522",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "https://github.com/Arrow-programming/KACP-Alternative-WIP/issues?q=is%3Aissue+state%3Aopen&page=1",
-    "time": "2026-12-23T03:10:26.609000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132468925767721",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "You could go through these",
-    "time": "2026-12-23T03:10:30.929000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132472469946409",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Zushah and I can just take different parts of the responsive design",
-    "time": "2026-12-23T03:10:31.774000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132505609015389",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "True, allocate work",
-    "time": "2026-12-23T03:10:39.675000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132517910908989",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Claim files",
-    "time": "2026-12-23T03:10:42.608000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132555236016139",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Profile is easy and he can work on the editor",
-    "time": "2026-12-23T03:10:51.507000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585132711486423121",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "<@589511428088791041> you wanna work on the editor? We’re thinking of just removing the actual editor and leaving the actual program for mobile only",
-    "time": "2026-12-23T03:11:28.760000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585132897222791169",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I’ll work on the settings and profile mobile stuff",
-    "time": "2026-12-23T03:12:13.043000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585133385708470374",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "what about making a toggle for the editor. so in general the editor is toggled on by default when the screen is wide enough (but it can still be toggled off) and the editor is toggled off by default when the screen is too narrow (but it can still be toggled on).",
-    "time": "2026-12-23T03:14:09.507000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1585133454318768189",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Oh true",
-    "time": "2026-12-23T03:14:25.865000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585133581687070772",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "And we can just have the editor on top",
-    "time": "2026-12-23T03:14:56.232000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585133886910767227",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I’ll start working on profiles and settings cause that’ll be easy enough. The editor is the hardest cause like the vote button is messed up, the editor and canvas are next to each other, and the tabs for discussion, spin offs, etc are too wide",
-    "time": "2026-12-23T03:16:09.003000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585134004951318542",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "So I’ll let you have fun with that 😂",
-    "time": "2026-12-23T03:16:37.146000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585134087616856105",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I’ll see what I can do to make the hamburger menu look a tad better too although it does look nice already",
-    "time": "2026-12-23T03:16:56.855000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585134230390968361",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "That was what I wanted",
-    "time": "2026-12-23T03:17:30.895000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585134276528181343",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But people mentioned that we would need to add support for mobile code editing",
-    "time": "2026-12-23T03:17:41.895000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585134299496325242",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "That would be a lot of work.",
-    "time": "2026-12-23T03:17:47.371000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585134340898037922",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But if you are done for it that would be insanely useful to me at least",
-    "time": "2026-12-23T03:17:57.242000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585134584536899666",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "does mass collapsing work?\nwhen I did ctrl-alt-0 it did nothing unless there is another shortcut i missed?",
-    "time": "2026-12-23T03:18:55.330000+00:00",
+    "content": "Unless they call me into work I should be able to actually work on this a lot more lol",
+    "time": "2026-12-23T05:44:45.430000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
