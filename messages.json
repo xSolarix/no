@@ -1,147 +1,5 @@
 [
   {
-    "id": "1585797890251690106",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "502 ms",
-    "time": "2026-12-24T23:14:39.736000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585797911084662787",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Called three times",
-    "time": "2026-12-24T23:14:44.703000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585797968584515727",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I am working on a patch guys",
-    "time": "2026-12-24T23:14:58.412000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798004580024442",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "it might take me a good hour though",
-    "time": "2026-12-24T23:15:06.994000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798049366671452",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I already have some of it done",
-    "time": "2026-12-24T23:15:17.672000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798108099645515",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Can you do a test for me? Can you hide the code editor locally and open GGs game and see how long it takes then?",
-    "time": "2026-12-24T23:15:31.675000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798159454576794",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "",
-    "time": "2026-12-24T23:15:43.919000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585798158741667840/Screen_Recording_2026-12-24_at_6.15.21_PM.mov?ex=6b2ef91f&is=6b2da79f&hm=eb618175a997ec90b5a222a5337c1ed989aec39743503ebd0af3ef82c75c4433&",
-        "filename": "Screen_Recording_2026-12-24_at_6.15.21_PM.mov",
-        "content_type": "video/quicktime"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798176479121580",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "<@1455645686216396843> did i just embarrass you out of the vc 😭 what happened LOL",
-    "time": "2026-12-24T23:15:47.978000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1585798204325232651",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I have to eat dinner",
-    "time": "2026-12-24T23:15:54.617000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1585798215666634835",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "oh",
-    "time": "2026-12-24T23:15:57.321000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798236155945034",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "that was comedic timing",
-    "time": "2026-12-24T23:16:02.206000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585798236348743852",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I have 50+ tabs open",
-    "time": "2026-12-24T23:16:02.252000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1236477149272346644": "jade598"
-    }
-  },
-  {
-    "id": "1585798247211991242",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "And two VSCs",
-    "time": "2026-12-24T23:16:04.842000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1585798264534339585",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
@@ -560,6 +418,150 @@
     "author_id": "322803239563296768",
     "content": "lol all good it looks like you got it figured out anyway so I don’t think we need to run that test anymore",
     "time": "2026-12-25T00:28:37.793000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585858887477891103",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "<@322803239563296768> what do `supplementalProjectId` and `supplementalReady` do? is there a simpler way?",
+    "time": "2026-12-25T03:17:02.608000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585872334726893618",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "<@322803239563296768> looks like I did fix it I think lol",
+    "time": "2026-12-25T04:10:28.682000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585872334307336293/image0.jpg?ex=6b2f3e34&is=6b2decb4&hm=6c79ed60e887652076754a0f4058f8bf0ff79090ed2e79b2717d5af46fa2ee0c&",
+        "filename": "image0.jpg",
+        "content_type": "image/jpeg"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585872386467827753",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "The avatar isn’t cropped anymore",
+    "time": "2026-12-25T04:10:41.018000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585883402903486528",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I just merged that",
+    "time": "2026-12-25T04:54:27.541000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "592825756095348748": "classicnoah"
+    }
+  },
+  {
+    "id": "1585883456028807221",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "As in 1 hour ish ago",
+    "time": "2026-12-25T04:54:40.207000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585883901237403649",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Glad it worked lol",
+    "time": "2026-12-25T04:56:26.353000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585890395336740995",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "is it an intended feature that you are able to interact with the input box for program titles of programs that are not your own?",
+    "time": "2026-12-25T05:22:14.667000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585890585439506473",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "that's for spin-offs",
+    "time": "2026-12-25T05:22:59.991000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585890647573790851",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Just like you can edit the code",
+    "time": "2026-12-25T05:23:14.805000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585890901245431960",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "yeah but that's a useful feature because you can edit the code without making a spin-off if you want to do a temporary test or something.",
+    "time": "2026-12-25T05:24:15.285000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585891194221764751",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "but you can't do anything by editing the program title or selecting the program type without making a spin-off.",
+    "time": "2026-12-25T05:25:25.136000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585891571952390356",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "so i think editing the program title or selecting the program type for programs that are not your own should be disabled.",
+    "time": "2026-12-25T05:26:55.194000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585891592818921616",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "does anyone agree or disagree?",
+    "time": "2026-12-25T05:27:00.169000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
