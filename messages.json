@@ -1,208 +1,86 @@
 [
   {
-    "id": "1585766308346204287",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "it does look too code-lab like.",
-    "time": "2026-12-24T21:09:10.023000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766332744474768",
-    "author": "kqwq",
-    "author_id": "596474684980330526",
-    "content": "Lol",
-    "time": "2026-12-24T21:09:15.840000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766349920010410",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I think we need a straight layout overhaul",
-    "time": "2026-12-24T21:09:19.935000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766360464756870",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "That's because D&K and ISAAC E. use AI",
-    "time": "2026-12-24T21:09:22.449000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766378949054587",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "wait didn't he say he spent $50 in ai credits on doing that 😭",
-    "time": "2026-12-24T21:09:26.856000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1585766380551020677",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "And AI does everything samely all of ever",
-    "time": "2026-12-24T21:09:27.238000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766411404583094",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "lemme ping isaac rq 😭",
-    "time": "2026-12-24T21:09:34.594000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766422510829630",
+    "id": "1585797890251690106",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Yes 😭",
-    "time": "2026-12-24T21:09:37.242000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585766423676850269",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Because AI makes modern garbage slop",
-    "time": "2026-12-24T21:09:37.520000+00:00",
+    "content": "502 ms",
+    "time": "2026-12-24T23:14:39.736000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585766451686416408",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I did like the first version of the site",
-    "time": "2026-12-24T21:09:44.198000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766470376497307",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "And all these users love the modern garbage slop",
-    "time": "2026-12-24T21:09:48.654000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766474549559499",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Looked pretty unique",
-    "time": "2026-12-24T21:09:49.649000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766479943565353",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "I did too",
-    "time": "2026-12-24T21:09:50.935000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1585766510880886948",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "JUST because something looks MODERN does NOT AUTOMATICALLY mean its SLOP 😭",
-    "time": "2026-12-24T21:09:58.311000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766524994592939",
+    "id": "1585797911084662787",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "this was all me btw",
-    "time": "2026-12-24T21:10:01.676000+00:00",
+    "content": "Called three times",
+    "time": "2026-12-24T23:14:44.703000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585797968584515727",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I am working on a patch guys",
+    "time": "2026-12-24T23:14:58.412000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798004580024442",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "it might take me a good hour though",
+    "time": "2026-12-24T23:15:06.994000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798049366671452",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I already have some of it done",
+    "time": "2026-12-24T23:15:17.672000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798108099645515",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Can you do a test for me? Can you hide the code editor locally and open GGs game and see how long it takes then?",
+    "time": "2026-12-24T23:15:31.675000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798159454576794",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "",
+    "time": "2026-12-24T23:15:43.919000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585766524461781072/image.png?ex=6b2edba9&is=6b2d8a29&hm=186786eee8a5f1174d0dcdc75b152a21c6655e08f084b22f482cef294e999481&",
-        "filename": "image.png",
-        "content_type": "image/png"
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585798158741667840/Screen_Recording_2026-12-24_at_6.15.21_PM.mov?ex=6b2ef91f&is=6b2da79f&hm=eb618175a997ec90b5a222a5337c1ed989aec39743503ebd0af3ef82c75c4433&",
+        "filename": "Screen_Recording_2026-12-24_at_6.15.21_PM.mov",
+        "content_type": "video/quicktime"
       }
     ],
     "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585766580975964205",
-    "author": "kqwq",
-    "author_id": "596474684980330526",
-    "content": "și eu",
-    "time": "2026-12-24T21:10:15.023000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1585766606867398707",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "I do feel like the homepage animations take to long",
-    "time": "2026-12-24T21:10:21.196000+00:00",
-    "attachments": [],
-    "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585766648672030824",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yes",
-    "time": "2026-12-24T21:10:31.163000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1582859019020669173": "goose_26613"
-    }
-  },
-  {
-    "id": "1585766649351508133",
-    "author": "goose_26613",
-    "author_id": "1582859019020669173",
-    "content": "👏",
-    "time": "2026-12-24T21:10:31.325000+00:00",
+    "id": "1585798176479121580",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "<@1455645686216396843> did i just embarrass you out of the vc 😭 what happened LOL",
+    "time": "2026-12-24T23:15:47.978000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -210,71 +88,143 @@
     }
   },
   {
-    "id": "1585766667848253552",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "my point is just that the website needs to look more unique and have more identity.",
-    "time": "2026-12-24T21:10:35.735000+00:00",
+    "id": "1585798204325232651",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I have to eat dinner",
+    "time": "2026-12-24T23:15:54.617000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1585798215666634835",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "oh",
+    "time": "2026-12-24T23:15:57.321000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585766689994444841",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "right now it just looks too generic, if not ai-generated.",
-    "time": "2026-12-24T21:10:41.015000+00:00",
+    "id": "1585798236155945034",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "that was comedic timing",
+    "time": "2026-12-24T23:16:02.206000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585766751835000903",
+    "id": "1585798236348743852",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I have 50+ tabs open",
+    "time": "2026-12-24T23:16:02.252000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1585798247211991242",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "And two VSCs",
+    "time": "2026-12-24T23:16:04.842000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798264534339585",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Plus voice chat and discord",
+    "time": "2026-12-24T23:16:08.972000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798303503884429",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "That load time still sucks btw",
+    "time": "2026-12-24T23:16:18.263000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798340145324113",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "yeah",
+    "time": "2026-12-24T23:16:26.999000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585798347980148807",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "After I eat",
+    "time": "2026-12-24T23:16:28.867000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1585800061579821229",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "I'll look into that",
+    "time": "2026-12-24T23:23:17.421000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1585800191431282702",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "it does not look ai",
-    "time": "2026-12-24T21:10:55.759000+00:00",
+    "content": "<@729409451060101180> your alt is going to be used for mod testing rn",
+    "time": "2026-12-24T23:23:48.380000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
   },
   {
-    "id": "1585766759300862067",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "codelab does",
-    "time": "2026-12-24T21:10:57.539000+00:00",
+    "id": "1585800264806432779",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Fast internet, 128G memory, Ryzen 9 7900...programs still load slow. No tabs open.",
+    "time": "2026-12-24T23:24:05.874000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
   },
   {
-    "id": "1585766764082368674",
-    "author": "kqwq",
-    "author_id": "596474684980330526",
-    "content": "I'm outside and the mosquitos are slowly but surely getting to me",
-    "time": "2026-12-24T21:10:58.679000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766771468673126",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "not ours...",
-    "time": "2026-12-24T21:11:00.440000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766809091571797",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "and it looks a lot like codelab...",
-    "time": "2026-12-24T21:11:09.410000+00:00",
+    "id": "1585800340715077774",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "He's busy playing Twisty Road",
+    "time": "2026-12-24T23:24:23.972000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -282,257 +232,334 @@
     }
   },
   {
-    "id": "1585766813264904323",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Please we can do themes then 😭",
-    "time": "2026-12-24T21:11:10.405000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766862913015961",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "it looks like codelab without slop idk",
-    "time": "2026-12-24T21:11:22.242000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766863755804875",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "And have an ai theme",
-    "time": "2026-12-24T21:11:22.443000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585766898300092589",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "That would be nice",
-    "time": "2026-12-24T21:11:30.679000+00:00",
+    "id": "1585800371820036208",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Trying to beat <@322803239563296768>",
+    "time": "2026-12-24T23:24:31.388000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "592825756095348748": "classicnoah"
+      "322803239563296768": "iss6015"
     }
   },
   {
-    "id": "1585766963559268364",
-    "author": "kqwq",
-    "author_id": "596474684980330526",
-    "content": "Orrr maybe both of you are copying Khan Academy that's why CC and CL look similar?",
-    "time": "2026-12-24T21:11:46.238000+00:00",
+    "id": "1585800416774455338",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "He wont even notice",
+    "time": "2026-12-24T23:24:42.106000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585766974837755998",
+    "id": "1585802104407326873",
     "author": "debugranger",
     "author_id": "729409451060101180",
-    "content": "I think themes are a good idea",
-    "time": "2026-12-24T21:11:48.927000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767020593553490",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "It’s obvious not everyone likes the theme so just make different kinds",
-    "time": "2026-12-24T21:11:59.836000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767069910302851",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "themes: \"classic\", \"modern\", ... ?",
-    "time": "2026-12-24T21:12:11.594000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767081100574904",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "themes like color themes?",
-    "time": "2026-12-24T21:12:14.262000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767085848395817",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Make a ka theme, this theme, etc",
-    "time": "2026-12-24T21:12:15.394000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767095897952320",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "copying? More like sloppying",
-    "time": "2026-12-24T21:12:17.790000+00:00",
+    "content": "k",
+    "time": "2026-12-24T23:31:24.469000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "596474684980330526": "kqwq"
+      "1162957555941785620": "thatlemongamer"
     }
   },
   {
-    "id": "1585767126809977006",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Make a theme that copies discord",
-    "time": "2026-12-24T21:12:25.160000+00:00",
+    "id": "1585807158958886923",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "how fast does this load for you https://clovercode.org/app/#/project/55213086-d7e5-47c8-af73-8da1f28051d0",
+    "time": "2026-12-24T23:51:29.568000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1585807491344892077",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "for me the program appears on the canvas after it's already painted many lines.",
+    "time": "2026-12-24T23:52:48.815000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585767136523980881",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Idk",
-    "time": "2026-12-24T21:12:27.476000+00:00",
+    "id": "1585807565156122695",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "also sometimes the whole page freezes for a few seconds.",
+    "time": "2026-12-24T23:53:06.413000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585767171659796512",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Like vs code has",
-    "time": "2026-12-24T21:12:35.853000+00:00",
+    "id": "1585809880722182165",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "it loads and the background starts filling immediately",
+    "time": "2026-12-25T00:02:18.487000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "589511428088791041": "surfaceintegration"
+    }
+  },
+  {
+    "id": "1585809957138464799",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "loads in around 0.812 of a second",
+    "time": "2026-12-25T00:02:36.706000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585767213384732682",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "",
-    "time": "2026-12-24T21:12:45.801000+00:00",
+    "id": "1585810022041002138",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "maybe it's just my wifi problem.",
+    "time": "2026-12-25T00:02:52.180000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585811086953807935",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "idk",
+    "time": "2026-12-25T00:07:06.075000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585811374062174348",
+    "author": "surfaceintegration",
+    "author_id": "589511428088791041",
+    "content": "there's a related issue here i might try to fix https://github.com/clovercode-org/CloverCode/issues/255",
+    "time": "2026-12-25T00:08:14.527000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://opengraph.githubassets.com/cf9eb8ccdb79c0b7bcf762f217a809322e12034cb8c3715da48c597c80200efd/clovercode-org/CloverCode/issues/255"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585811652803301396",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@322803239563296768> <@378359558806044683> Finally got it!\nBefore: 2,920.5 ms\nAfter: 93.6 ms\nI'll make a PR\n\nOkay so what I figured out:\n`compilePjs` adds a prefix to names like fill and width, so `fill(255)` becomes something like `__cloverOwner0.fill(255)`. Before, it made one edit at a time and rebuilt the whole program after each one. With a `251 kB` sketch and thousands of names, that meant copying a huge amount of text thousands of times.\n\nNow it walks through the program once, from start to finish. It collects the unchanged chunks and the new names in a list, then joins them all at the end",
+    "time": "2026-12-25T00:09:20.984000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585767213091135567/image.png?ex=6b2edc4d&is=6b2d8acd&hm=ffd2326777360726417ed9edc7c103417e95afd171fd31cd27ecc4f74589f0e8&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585811652392124539/image.png?ex=6b2f05b0&is=6b2db430&hm=ad8d90c56cedb89e4327648e157df5c23ea99c9f6eb1d9f1cdb77f1c8dee7de4&",
         "filename": "image.png",
         "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015",
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1585811741579681823",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Pretty happy with the load time now",
+    "time": "2026-12-25T00:09:42.150000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585811796164481126",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Although... let me see if I can make it better",
+    "time": "2026-12-25T00:09:55.164000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585811887030018210",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "29 second load time is insane",
+    "time": "2026-12-25T00:10:16.828000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585811919749783573",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "vibe coders could do better",
+    "time": "2026-12-25T00:10:24.629000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585811940050083972",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "https://klipy.com/gifs/toddlers-and-tiaras-big-grin-1",
+    "time": "2026-12-25T00:10:29.469000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/d6b0ce929193df3c242ac34b5654d2ce/67/1f/vvwMxrwq.webp"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1585812043875881001",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "wdym 😭",
+    "time": "2026-12-25T00:10:54.223000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1585812108883267616",
+    "author": "justasidequestnpc",
+    "author_id": "499244799518441473",
+    "content": "that's 2.9 seconds not 29",
+    "time": "2026-12-25T00:11:09.722000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585812781133729907",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "after npm run build it appears I have another thing to deal with",
+    "time": "2026-12-25T00:13:49.999000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585812780416507946/image.png?ex=6b2f06bd&is=6b2db53d&hm=5acc8cf24d49d3dee60befa6d3278dd68af0f84d86dbc8834fd787d5b1f5df05&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1585813148751888508",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Okay I should stop and push tho before I break smth",
+    "time": "2026-12-25T00:15:17.646000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585813293040144425",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "290 seconds??????",
+    "time": "2026-12-25T00:15:52.047000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585813649161846879",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "wrong thing",
+    "time": "2026-12-25T00:17:16.953000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1585813719383015625",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Wait",
+    "time": "2026-12-25T00:17:33.695000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585813790329536606",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "This is after my fix",
+    "time": "2026-12-25T00:17:50.610000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1585813790308704348/image.png?ex=6b2f07ae&is=6b2db62e&hm=aeee5f9470e691d4fc26a44c71fc07f991c16f8ac36cd3953c3d7417fc9e83a9&",
+        "filename": "image.png",
+        "content_type": "image/webp"
       }
     ],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1585767289653829685",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "oh wait \"clovercode extensions\" is actually a good new feature idea???",
-    "time": "2026-12-24T21:13:03.985000+00:00",
+    "id": "1585813943153205340",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@&1583634545734062281> #285",
+    "time": "2026-12-25T00:18:27.046000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1585815661370679359",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Let’s gooooo!!!",
+    "time": "2026-12-25T00:25:16.701000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "592825756095348748": "classicnoah"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1585767324089057301",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "It is.",
-    "time": "2026-12-24T21:13:12.195000+00:00",
+    "id": "1585815782183538739",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "If its okay I'm not doing removing the code cuz I can't figure it out 😭",
+    "time": "2026-12-25T00:25:45.505000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "589511428088791041": "surfaceintegration"
+      "322803239563296768": "iss6015"
     }
   },
   {
-    "id": "1585767435611668501",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Was that a question?",
-    "time": "2026-12-24T21:13:38.784000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1585767830102605956",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "yeah is it a good idea?",
-    "time": "2026-12-24T21:15:12.838000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767838059335741",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "like people could make programs that modify the website on their end e.g. implementing custom css.",
-    "time": "2026-12-24T21:15:14.735000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585767914319912992",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "that feels like a security breach waiting to happen",
-    "time": "2026-12-24T21:15:32.917000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585768028388335632",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Someone should just make a clover code google extension",
-    "time": "2026-12-24T21:16:00.113000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585768053839237272",
-    "author": "surfaceintegration",
-    "author_id": "589511428088791041",
-    "content": "if you just keep it limited to superficial aspects of the frontend then it probably won't be a problem.",
-    "time": "2026-12-24T21:16:06.181000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1585768081916043419",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "or instead of modifying the site, just build in some customizations that people can use",
-    "time": "2026-12-24T21:16:12.875000+00:00",
+    "id": "1585816504811782165",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "lol all good it looks like you got it figured out anyway so I don’t think we need to run that test anymore",
+    "time": "2026-12-25T00:28:37.793000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
