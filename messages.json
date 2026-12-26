@@ -1,17 +1,5 @@
 [
   {
-    "id": "1586222684809723956",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yeah you might have a point, I think this is at least better then what we currently have",
-    "time": "2026-12-26T03:22:38.651000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
     "id": "1586222746130710652",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -547,6 +535,24 @@
     "time": "2026-12-26T04:21:54.237000+00:00",
     "attachments": [],
     "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586341328038662204",
+    "author": "19301107",
+    "author_id": "828807063807066112",
+    "content": "Has anyone actually done performance tests on browsers, and how big was the difference?\nThe code below currently causes a storage leak, and I'd like to just remove it instead of editing it.\nhttps://github.com/clovercode-org/CloverCode/issues/278",
+    "time": "2026-12-26T11:14:05.401000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586341327677685781/2026-12-26T2011098136135490900.png?ex=6b30f2fd&is=6b2fa17d&hm=a157d4721c3cc78fa4cb0e33207ae5c848de555399760bc16d4f3ba722406457&",
+        "filename": "2026-12-26T2011098136135490900.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [
+      "https://opengraph.githubassets.com/042258013004514a1e153b3c7209133be8149d3fbd204855ab19d5bd53c950d1/clovercode-org/CloverCode/issues/278"
+    ],
     "mentions": {}
   }
 ]
