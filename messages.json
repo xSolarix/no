@@ -1,89 +1,5 @@
 [
   {
-    "id": "1586222746130710652",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "So thoughts on at least getting this in for now and potentially changing later?",
-    "time": "2026-12-26T03:22:53.271000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586222754095562815",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "it is, yes",
-    "time": "2026-12-26T03:22:55.170000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586222973449412751",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "",
-    "time": "2026-12-26T03:23:47.468000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586222975794024490",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "<@499244799518441473>",
-    "time": "2026-12-26T03:23:48.027000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1586223254920757270",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "<@&1583634545734062281> #301",
-    "time": "2026-12-26T03:24:54.576000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586223311568764998",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "https://github.com/clovercode-org/CloverCode/pull/301",
-    "time": "2026-12-26T03:25:08.082000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586223849626673213",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Plus, we got docked by D&K for showing false stats, so this also makes the landing page more honest",
-    "time": "2026-12-26T03:27:16.365000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586223969487429753",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Which is the bigger reason why I think this should go in sooner than later",
-    "time": "2026-12-26T03:27:44.942000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1586224017763868714",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -101,7 +17,7 @@
     "time": "2026-12-26T03:29:38.016000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586224443519143976/image.png?ex=6b308621&is=6b2f34a1&hm=529b37aac285e1e972f239703444a9ccacbde9deaa1033b5f15cb68e7b68cc72&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586224443519143976/image.png?ex=6b312ee1&is=6b2fdd61&hm=02eac00637bf9926dbf090ccbe374acece78208567fe8a9415cafb53ec2fc709&",
         "filename": "image.png",
         "content_type": "image/png"
       }
@@ -137,7 +53,7 @@
     "time": "2026-12-26T03:30:40.494000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586224705721991168/image.png?ex=6b308660&is=6b2f34e0&hm=784a653fa37b99b151cb991542a7703f897e144c111b01ff6fd3417d081b36c3&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586224705721991168/image.png?ex=6b312f20&is=6b2fdda0&hm=1affce8498e8dd79a8d5b40ed18986eb5588d1fa7206d087dce4477bebd475ce&",
         "filename": "image.png",
         "content_type": "image/webp"
       }
@@ -249,7 +165,7 @@
     "time": "2026-12-26T03:32:48.361000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586225242173604033/image.png?ex=6b3086e0&is=6b2f3560&hm=cb5e8f35ee2e042919cb98bfa8745d01ce4e1461fd4808adb06cef583ef5057c&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586225242173604033/image.png?ex=6b312fa0&is=6b2fde20&hm=1094137e9382f33b533a5efdb8fb179f7614bccb06d37c000290472672d43c47&",
         "filename": "image.png",
         "content_type": "image/png"
       }
@@ -423,7 +339,7 @@
     "time": "2026-12-26T03:47:38.632000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586228976018395229/image.png?ex=6b308a5a&is=6b2f38da&hm=6eacb866b5a85cf7ba58d4e673838ca60f5839e16b3f969b33463d2aa1f04da5&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586228976018395229/image.png?ex=6b31331a&is=6b2fe19a&hm=cc7aab0c38b9cec6d47347d396edf637a6a9d5f3bca68e99a17632d66e33abdc&",
         "filename": "image.png",
         "content_type": "image/png"
       }
@@ -489,7 +405,7 @@
     "time": "2026-12-26T03:49:19.235000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586229397751472208/image.png?ex=6b308abf&is=6b2f393f&hm=416df09a5c79b720c28dd316e65960c49646c9446bdc434054d69cee83d7372c&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586229397751472208/image.png?ex=6b31337f&is=6b2fe1ff&hm=0d9f83741d6c9694e8ce098d6ec94337bc7a59fa56b97c2d7118be3765cc0e34&",
         "filename": "image.png",
         "content_type": "image/webp"
       }
@@ -554,5 +470,97 @@
       "https://opengraph.githubassets.com/042258013004514a1e153b3c7209133be8149d3fbd204855ab19d5bd53c950d1/clovercode-org/CloverCode/issues/278"
     ],
     "mentions": {}
+  },
+  {
+    "id": "1586398150275375117",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "<@1455645686216396843> Since IE redid the login page.. do you still want me to continue w/ the cat design?",
+    "time": "2026-12-26T14:59:52.878000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586414181681336564",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Morning. It's my wife's birthday today so our fam will be going to the beach in the blowing wind and rain...in an area with no cell signal. If you guys need anything urgent let me know this morning.",
+    "time": "2026-12-26T16:03:35.063000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586417063872827595",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Sounds peaceful man. Enjoy yourself.",
+    "time": "2026-12-26T16:15:02.231000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1586422379536588801",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Have a nice time :)",
+    "time": "2026-12-26T16:36:09.584000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1586422425061425324",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I mean what do you have",
+    "time": "2026-12-26T16:36:20.438000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1586422490484441109",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Cuz like we can always add it somewhere",
+    "time": "2026-12-26T16:36:36.036000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586425880471928944",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "<@1455645686216396843> I have another project I need to work on. Is there anything you need me to do before I get started with that?",
+    "time": "2026-12-26T16:50:04.272000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586442778664239105",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Thanks. My stomach still hurts from eating too much sugar today so I hope they have bathrooms.",
+    "time": "2026-12-26T17:57:13.115000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
   }
 ]
