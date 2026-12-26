@@ -1,538 +1,525 @@
 [
   {
-    "id": "1586026030374719610",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "You want to change entire thing",
-    "time": "2026-12-25T14:21:12.580000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1586026052248150187",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Intead of adding a theme",
-    "time": "2026-12-25T14:21:17.795000+00:00",
+    "id": "1586129361038475487",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "holy my wifi is lagging\nall because of botw dlc 😭",
+    "time": "2026-12-25T21:11:48.530000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586026092509143153",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "No one will appreciate that except you and cwalsh",
-    "time": "2026-12-25T14:21:27.394000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586026535687688224",
+    "id": "1586129393019789415",
     "author": "rollinontheboard",
     "author_id": "819694921647915018",
-    "content": "I would appreciator maybe             .",
-    "time": "2026-12-25T14:23:13.056000+00:00",
+    "content": "I use ethernet",
+    "time": "2026-12-25T21:11:56.155000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586026538011328655",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "eh",
-    "time": "2026-12-25T14:23:13.610000+00:00",
+    "id": "1586129531993854074",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "same",
+    "time": "2026-12-25T21:12:29.289000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586037705945383023",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Merry Christmas!\n\nThis isn't a democracy. More of a representative republic / anarchist enclave. With a splash of crazy.\n\nIf a vote goes up and the community resoundingly likes your theme, and it's adopted as the primary theme, its not because the vote holds any control over the 10 people capable of making it happen. It's because Arrow cares what you guys think. \n\nThe people who busted butt and lost sleep to build this deserve more respect than <@589511428088791041> is giving them.\n\nThis doesn't have to be dramatic. Take the hint and go build a program. Even our own code owners have accepted some pretty harsh correction on how their PR's are too broad and developed outside of the peer review structure. They accepted it far more graciously than you have.\n\nPlease stop clogging chats with drama. It's a coding website. Code something and share some memes. \n\nAgain. Merry Christmas.",
-    "time": "2026-12-25T15:07:36.253000+00:00",
+    "id": "1586129556354498712",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "but it's not directly to my router",
+    "time": "2026-12-25T21:12:35.097000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586130235118850058",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Guys I just realized that you can quick find files in the VSC file tree by simply typing their name. i.e. typing f-u gets",
+    "time": "2026-12-25T21:15:16.927000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586037704641085521/image0.jpg?ex=6b2fd837&is=6b2e86b7&hm=fa7db72e83a04ab58d95ba273ddb8a642abedad8700ff5d7c2c4d0f0cfbef1fa&",
-        "filename": "image0.jpg",
-        "content_type": "image/jpeg"
-      }
-    ],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1586038775157362812",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I dont think Zushah should get banned. I have him ignored on Discord to save myself from the rage bait pestering.",
-    "time": "2026-12-25T15:11:51.173000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586039519189147850",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "<@589511428088791041> i actually think your design is cool, it brings about nostalgia of older times, but as arrow said this should definitely be toggleable. there are people who like the current theme as is and wouldn't like the entire thing replaced, and if you just full on replace everything it'll alienate them.",
-    "time": "2026-12-25T15:14:48.564000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1586039622054584355",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Well said.",
-    "time": "2026-12-25T15:15:13.089000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1586039709497430079",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "i can try to help with that",
-    "time": "2026-12-25T15:15:33.937000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586039728199700511",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "after i refactor project.jsx....",
-    "time": "2026-12-25T15:15:38.396000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586039731387633817",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": ";-;",
-    "time": "2026-12-25T15:15:39.156000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586039884668342323",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I also like the theme but yeah I agree to make it toggleable",
-    "time": "2026-12-25T15:16:15.701000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586039997247651841",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "And plus zushah did spend a good amount of time working on it for us it’s right to at least add it as an option",
-    "time": "2026-12-25T15:16:42.542000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586040017468399839",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Yahhhhh,..",
-    "time": "2026-12-25T15:16:47.363000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586040420763439195",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I dont think time spent working on something should be our criteria.",
-    "time": "2026-12-25T15:18:23.516000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1586040520348668057",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I know but it does look pretty good",
-    "time": "2026-12-25T15:18:47.259000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586040611314737267",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Just I’d rather have it be an option not the main theme",
-    "time": "2026-12-25T15:19:08.947000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586041947246559434",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "The way I view change \n\n1) Does it solve a problem\n2) Does it follow our overall goal\n3) Was it peer reviewed and discussed beforehand\n4) Is it good?\n\nThats a rough outline of my thought process. I haven't looked at his design because honestly I'm a little tired of the whining. I think I let that show a bit too much yesterday.\n\nThe average age of a KA coder has gone up (me just guessing) as you guys started young at KA and have gotten older and haven't left. I dont think we need a throw back to the 'old' ways. You guys are free from over harsh moderation, platform limitations and work arounds, and general corporate mindset. The website should reflect that.\n\nThis is currently built on the leadership of Arrow. His opinion carries more weight with me than any other. That doesnt mean we do it blind. You guys do a good job encouraging him to do things with the community's best interest in mind. \n\nAnyway. That's where I stand on invested time. It's wasted if there isn't agreement before hand. We can add it as a theme. People can vote with a toggle. And just to be fair we can track how many visitors use that toggle...so let's be open to learning everyone loves it that way.",
-    "time": "2026-12-25T15:24:27.458000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586042498755600436",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "And I do agree with this. Fyi. But if we must reward time spent. It should be behind a toggle.",
-    "time": "2026-12-25T15:26:38.948000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1582859019020669173": "goose_26613"
-    }
-  },
-  {
-    "id": "1586045670832349267",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Zushah has not provided a branch or fork thus making it look like he generated the images and ragebaited just for the kicks. \nHe is timed out for a day\nIn the future <@589511428088791041> I expect all future comments from you to be professional and community focused. Rage baiting people about merging or changing the entire website just because of your opinion will not be tolerated. You can contribute but do it as the community wants not what you want",
-    "time": "2026-12-25T15:39:15.230000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1586046015801131119",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I hope everyone has a nice Christmas, we can continue this discussion tomorrow",
-    "time": "2026-12-25T15:40:37.477000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586046252951408744",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Is that something Zuzayah would do?",
-    "time": "2026-12-25T15:41:34.018000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586046264984997899",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "eh",
-    "time": "2026-12-25T15:41:36.887000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586046326561312860",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Idk we will see if he had a local clone",
-    "time": "2026-12-25T15:41:51.568000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1586046368617857059",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "For now lets leave it for another day",
-    "time": "2026-12-25T15:42:01.595000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586078350408163431",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "WWZD?",
-    "time": "2026-12-25T17:49:06.648000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586078433723809815",
-    "author": "vexcess",
-    "author_id": "480905025112244234",
-    "content": "your new clovercode design reminds me of vxscademy\nvxscademy's design reminds me of old khan academy's design\nold khan academy's design reminds me of (it doesn't remind me of anything)",
-    "time": "2026-12-25T17:49:26.512000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "589511428088791041": "surfaceintegration"
-    }
-  },
-  {
-    "id": "1586079292255895633",
-    "author": "vexcess",
-    "author_id": "480905025112244234",
-    "content": "and people said they're using CloverCode over vxsacademy because i'm a dictator :P",
-    "time": "2026-12-25T17:52:51.202000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586111392891670682",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Opposistion to changing the entire site into something only 3% or less of the entire community wants is hardly dictatorship. If everyone voted to replace it with that we would but ofc only a handful of people want this",
-    "time": "2026-12-25T20:00:24.590000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "480905025112244234": "vexcess"
-    }
-  },
-  {
-    "id": "1586115662810710020",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "`3% or less`          That is a hyperbole!.",
-    "time": "2026-12-25T20:17:22.618000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586116941448347690",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "3% of cool people.",
-    "time": "2026-12-25T20:22:27.469000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1586116998574637219",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Sry not sry",
-    "time": "2026-12-25T20:22:41.089000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117171161862206",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "[_]_ you're done for       big boy _[_]",
-    "time": "2026-12-25T20:23:22.237000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117272400039997",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "[_][_]",
-    "time": "2026-12-25T20:23:46.374000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117417338278031",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "3/110",
-    "time": "2026-12-25T20:24:20.930000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1586117474384875623",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "ok",
-    "time": "2026-12-25T20:24:34.531000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117496904089765",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "So actually the opposite xD",
-    "time": "2026-12-25T20:24:39.900000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117527271112706",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "whatever you say           Arrow.programming",
-    "time": "2026-12-25T20:24:47.140000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117739565682749",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I just with we replaced all the text on the site with 1337 speach.",
-    "time": "2026-12-25T20:25:37.755000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117823506288802",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "You just with we?",
-    "time": "2026-12-25T20:25:57.768000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117866980118529",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "?",
-    "time": "2026-12-25T20:26:08.133000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117891265265737",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "ja",
-    "time": "2026-12-25T20:26:13.923000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117924949598219",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "1223",
-    "time": "2026-12-25T20:26:21.954000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117956281049240",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "You sent `I just with we`     does that mean              `I just wish we`\n?",
-    "time": "2026-12-25T20:26:29.424000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586117993186857137",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "1337 = LEET",
-    "time": "2026-12-25T20:26:38.223000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586118034337177763",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "ja",
-    "time": "2026-12-25T20:26:48.034000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586118053538566235",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Wanna be hacker spek",
-    "time": "2026-12-25T20:26:52.612000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586118129397010524",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "h4xx0r",
-    "time": "2026-12-25T20:27:10.698000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586118330891116564",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "",
-    "time": "2026-12-25T20:27:58.738000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586118330635255828/image.png?ex=6b30234e&is=6b2ed1ce&hm=2234b4339f127e0d3111725d8a32d19010b5ddd21b7c021d50df1c2bb4c31ecd&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586130234644897872/image.png?ex=6b302e64&is=6b2edce4&hm=419d4cba87c24f8349ae7bf2eebe1ca5dd3b8b6607b872901f9a0d36eb583b36&",
         "filename": "image.png",
-        "content_type": "image/png"
+        "content_type": "image/webp"
       }
     ],
     "embeds": [],
     "mentions": {}
+  },
+  {
+    "id": "1586130267842678887",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "This is going to speed me up majorly",
+    "time": "2026-12-25T21:15:24.729000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586130370154201119",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "watch his next task consist of few files right after finding this out",
+    "time": "2026-12-25T21:15:49.122000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586132076904579127",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "There’s also some really good keyboard shortcuts to go forward and backward based on the last file you changed that saves me a TON of time. I don’t remember it off hand but I’ll send later once I’m on laptop",
+    "time": "2026-12-25T21:22:36.043000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586132157926088825",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "VS code shortcuts >>>",
+    "time": "2026-12-25T21:22:55.360000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586132723586826542",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I learned Alt + Shift + F a while ago from QC",
+    "time": "2026-12-25T21:25:10.224000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586132787566743666",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It might have been a bad thing tho because now I just write my files however I want it click it after",
+    "time": "2026-12-25T21:25:25.478000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586148374841921638",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@1162957555941785620> `hideProgram` should still send is `_hidden: true`. If it was changed back to `false`, the error goes away, but taken down programs will stay visible on the author's profile.",
+    "time": "2026-12-25T22:27:21.774000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1586148426557423627",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I just made changes to how programs are hidden see <#1585371735572877443>",
+    "time": "2026-12-25T22:27:34.104000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586148489816182845",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Just want to make sure your commit didn't break that functionality",
+    "time": "2026-12-25T22:27:49.186000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586148758343655566",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "uhh no I changed `hideProgram` because I forgot to update the function to conform to moving all mod action functions to the global scope",
+    "time": "2026-12-25T22:28:53.208000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586148777503359009",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "The new rule should let mods still see all projects even hidden ones:\n```\ncreate policy \"Moderators can view all projects\"\n  on public.projects for select to authenticated\n  using ((select public.is_project_moderator()));\n```",
+    "time": "2026-12-25T22:28:57.776000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586148917181939774",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "As long as it sets _hidden:true",
+    "time": "2026-12-25T22:29:31.078000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586148954519896092",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I didn't read the whole commit tbh just making sure",
+    "time": "2026-12-25T22:29:39.980000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149017786785915",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Mine is human -_-",
+    "time": "2026-12-25T22:29:55.064000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149197847994479",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "lol",
+    "time": "2026-12-25T22:30:37.994000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149225719398451",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "oh I was using ```using (  (EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = auth.uid()) AND (profiles.role = ANY (ARRAY['mod'::text, 'admin'::text])))))```",
+    "time": "2026-12-25T22:30:44.639000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586149376701497548",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Can you add this one instead and drop that one? \n```\ncreate policy \"Moderators can view all projects\"\n  on public.projects for select to authenticated\n  using ((select public.is_project_moderator()));\n```",
+    "time": "2026-12-25T22:31:20.636000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149423736684565",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "ty ty",
+    "time": "2026-12-25T22:31:31.850000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149437523365889",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "U da best",
+    "time": "2026-12-25T22:31:35.137000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149523133046987",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "You can run this as a test\n`select has_column_privilege('authenticated', 'public.profiles', 'role', 'UPDATE');`",
+    "time": "2026-12-25T22:31:55.548000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149603407831062",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "returned false",
+    "time": "2026-12-25T22:32:14.687000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586149689416351766",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "intended?",
+    "time": "2026-12-25T22:32:35.193000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150706023497907",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yes that is the one we want",
+    "time": "2026-12-25T22:36:37.571000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150743298285590",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It means signed-in users can't update profiles.role",
+    "time": "2026-12-25T22:36:46.458000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150753037197455",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "that would be bad",
+    "time": "2026-12-25T22:36:48.780000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150839913816206",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Also false is good here too",
+    "time": "2026-12-25T22:37:09.493000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150873632080034",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "`select has_column_privilege('authenticated', 'public.profiles', 'role', 'INSERT');`",
+    "time": "2026-12-25T22:37:17.532000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150903629611191",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Sorry I am setting up google auth and can't run stuffs",
+    "time": "2026-12-25T22:37:24.684000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586150950731653184",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Nice to have you on database ngl",
+    "time": "2026-12-25T22:37:35.914000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157037203759187",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Fyi I noticed on mobile, I don’t see a green dot when there are new notifications for the hamburger menu. At least not on my iPhone",
+    "time": "2026-12-25T23:01:47.042000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157112201973774",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Can you create a issue rq? I'm about to go offline",
+    "time": "2026-12-25T23:02:04.923000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586157141645983805",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Good catch",
+    "time": "2026-12-25T23:02:11.943000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157176349532255",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Yeah I can try I’m on my phone lol",
+    "time": "2026-12-25T23:02:20.217000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157195542659346",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Let me give it a shot…",
+    "time": "2026-12-25T23:02:24.793000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157245467594830",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "POV: trying out the github app for the first time",
+    "time": "2026-12-25T23:02:36.696000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157282239184969",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It isn't that great honestly",
+    "time": "2026-12-25T23:02:45.463000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157297804251282",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Wait there is an app",
+    "time": "2026-12-25T23:02:49.174000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157302564528282",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "The browser is wayyy better",
+    "time": "2026-12-25T23:02:50.309000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157315554287819",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "lol",
+    "time": "2026-12-25T23:02:53.406000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586157325805420557",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah I use it for 2fa",
+    "time": "2026-12-25T23:02:55.850000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586157385486172303",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Only thing it is good for",
+    "time": "2026-12-25T23:03:10.079000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586158412541202453",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Okay issue created, I’ll get better at remembering to put issues in there before mentioning them",
+    "time": "2026-12-25T23:07:14.948000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586159492960227471",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "No worries you can mention them as well",
+    "time": "2026-12-25T23:11:32.540000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586162240808292425",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "It doesn't work in the browser as well :)",
+    "time": "2026-12-25T23:22:27.678000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586163223772795032",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@1256466831825174625> is working on this",
+    "time": "2026-12-25T23:26:22.035000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce",
+      "1497621722952630402": "bristlefrost_97"
+    }
   }
 ]
