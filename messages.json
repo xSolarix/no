@@ -1,317 +1,5 @@
 [
   {
-    "id": "1586224017763868714",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "And we can change it another day",
-    "time": "2026-12-26T03:27:56.452000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224443754156194",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "should lead to contests page",
-    "time": "2026-12-26T03:29:38.016000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586224443519143976/image.png?ex=6b312ee1&is=6b2fdd61&hm=02eac00637bf9926dbf090ccbe374acece78208567fe8a9415cafb53ec2fc709&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224553493930076",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I just make those lead to login",
-    "time": "2026-12-26T03:30:04.180000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224568115400877",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "But I can change that",
-    "time": "2026-12-26T03:30:07.666000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224705806016615",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "this is what it looks like when logged in just fyi",
-    "time": "2026-12-26T03:30:40.494000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586224705721991168/image.png?ex=6b312f20&is=6b2fdda0&hm=1affce8498e8dd79a8d5b40ed18986eb5588d1fa7206d087dce4477bebd475ce&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224725586092074",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "also `This isn’t a screenshot. It’s your playground. Change a color, tweak the code, and watch your idea come to life.` sounds so AI lol",
-    "time": "2026-12-26T03:30:45.210000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224766614896691",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "just saying, don't gotta change it",
-    "time": "2026-12-26T03:30:54.992000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224802258227356",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I saw. it looks awesome man really",
-    "time": "2026-12-26T03:31:03.490000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586224845807681658",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I think we keep that",
-    "time": "2026-12-26T03:31:13.873000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1586224880632987690",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Since my first impression of it would be a screenshot",
-    "time": "2026-12-26T03:31:22.176000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586224907820343328",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "But I can change the verbage",
-    "time": "2026-12-26T03:31:28.658000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586225004893179948",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "yeah perhaps tweak it a little bit",
-    "time": "2026-12-26T03:31:51.802000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586225038070124575",
-    "author": "19301107",
-    "author_id": "828807063807066112",
-    "content": "I think we should have the top and main button both say \"Browse Projects\" or both say \"Explore\"",
-    "time": "2026-12-26T03:31:59.712000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586225221268930643",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "yeah good point",
-    "time": "2026-12-26T03:32:43.390000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586225242118823948",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "what should community link to?",
-    "time": "2026-12-26T03:32:48.361000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586225242173604033/image.png?ex=6b312fa0&is=6b2fde20&hm=1094137e9382f33b533a5efdb8fb179f7614bccb06d37c000290472672d43c47&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586225421161070727",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "keep that on browse too for now, I think...",
-    "time": "2026-12-26T03:33:31.048000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586225732210921535",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "okay working on all these changes now and I will let you know when you can re pull <@1162957555941785620>",
-    "time": "2026-12-26T03:34:45.208000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1586225875257655428",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "time for me to LOCK IN and finish refactoring project.jsx 🔥",
-    "time": "2026-12-26T03:35:19.313000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586226953084469379",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Instead of Explore or Browse Projects, I will have that header button say Browse",
-    "time": "2026-12-26T03:39:36.287000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586226982138683413",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Simpler and cleaner",
-    "time": "2026-12-26T03:39:43.214000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586227029525790894",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "merry Boxing Day guyz",
-    "time": "2026-12-26T03:39:54.512000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586227100992540894",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "did somebody ping me?\ni got a notification on my phone a few minutes ago",
-    "time": "2026-12-26T03:40:11.551000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586227116620521473",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Since I want that button to scroll them down to the browse section on the landing page, and Browse Projects sounds like it will route them to a different page",
-    "time": "2026-12-26T03:40:15.277000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586227713281097830",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "yeah scroll up, something about PJS sorry if it doesnt have to do with you but",
-    "time": "2026-12-26T03:42:37.532000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1586227810702462988",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "i'll take a look",
-    "time": "2026-12-26T03:43:00.759000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1586227812359213257",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "<@1162957555941785620> Ready for review again",
-    "time": "2026-12-26T03:43:01.154000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1586227890058698857",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "i wrote that function but it sounds like the codebase has changed a lot since i wrote it",
-    "time": "2026-12-26T03:43:19.679000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586228126529093673",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Do you have the power/permission to approve? If so, I can merge in once you approve.",
-    "time": "2026-12-26T03:44:16.058000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1586228268812599377",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -562,5 +250,320 @@
     "mentions": {
       "1455645686216396843": "legend_of_teumessian"
     }
+  },
+  {
+    "id": "1586458311513870387",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "If someone wants to tackle something small... when scrolling down on the HL and selecting a profile, it doesn't auto scroll to the top of the page once you are on the profile.",
+    "time": "2026-12-26T18:58:56.435000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586462086408446138",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I’ll work on that",
+    "time": "2026-12-26T19:13:56.440000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586471271577944104",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "maybe a thing to fix :)",
+    "time": "2026-12-26T19:50:26.355000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586471655960486001",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "",
+    "time": "2026-12-26T19:51:57.999000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586471655662948392/20261226-1951-22.6242025.mp4?ex=6b316c5d&is=6b301add&hm=6d5a0d01c41b3eb06a76c1afb5930af5ffe10330e0c165735ad41e0bb27495c7&",
+        "filename": "20261226-1951-22.6242025.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586474711351562385",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Crap, do you wanna fix? lol",
+    "time": "2026-12-26T20:04:06.461000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586474776485167226",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I’m gonna be off probably for the rest of today",
+    "time": "2026-12-26T20:04:21.990000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586474924762202173",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Or maybe, <@1256466831825174625> do you wanna add a patch to that same pr you’re working?",
+    "time": "2026-12-26T20:04:57.342000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1586475114260729942",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "<@322803239563296768> I'l take a look at it",
+    "time": "2026-12-26T20:05:42.522000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586476962317205565",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "I can fix it as well if it is too off track or smth for you <@1256466831825174625>",
+    "time": "2026-12-26T20:13:03.133000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015",
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1586477026804506654",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I got it lol. I just fixed the other issue so might as well do this one too :)",
+    "time": "2026-12-26T20:13:18.508000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586477081196372171",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "Thanks <@1497621722952630402> !",
+    "time": "2026-12-26T20:13:31.476000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1586485092933435475",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "",
+    "time": "2026-12-26T20:45:21.623000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586485093130698782/Screencast_From_2026-12-26_12-44-52.mp4?ex=6b3178e1&is=6b302761&hm=79be68e655545603d378663be5ba12c1d7d00072da929f831c2160c2e4b0eca7&",
+        "filename": "Screencast_From_2026-12-26_12-44-52.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485183740387372",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "Ooops my mouse was hidden from screenrecording",
+    "time": "2026-12-26T20:45:43.273000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485297779179643",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "but it works",
+    "time": "2026-12-26T20:46:10.462000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485306729693215",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I would keep text dark when hovering over a button that’s already selected",
+    "time": "2026-12-26T20:46:12.596000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485343308353801",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "But otherwise it looks great!",
+    "time": "2026-12-26T20:46:21.317000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485360756531497",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "sure",
+    "time": "2026-12-26T20:46:25.477000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485404968820849",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "do you want me to edit the browse projects buttons as well?",
+    "time": "2026-12-26T20:46:36.018000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485511860785242",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "",
+    "time": "2026-12-26T20:47:01.503000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586485511621574746/Screencast_From_2026-12-26_12-46-44.mp4?ex=6b317945&is=6b3027c5&hm=0eb3d8cb2c56c76f86ef85457e53a6a98e000d3997370ec6c803ee6a8e78e42e&",
+        "filename": "Screencast_From_2026-12-26_12-46-44.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485535499624451",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "It has the same issue",
+    "time": "2026-12-26T20:47:07.139000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586485791603826773",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "yeah i would definitely fix that as well<@1256466831825174625>",
+    "time": "2026-12-26T20:48:08.199000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1586492654383013993",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "also i can fix this but on mobile the graphic i have for the 404 page  is positioned badly T.T jsyk lol :)",
+    "time": "2026-12-26T21:15:24.413000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586496894023246088",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "<@&1583634545734062281> PR for little bug fixes ready. https://github.com/clovercode-org/CloverCode/pull/307",
+    "time": "2026-12-26T21:32:15.222000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://opengraph.githubassets.com/e988ec1bbf06d7bfbc8110c9d549da6171629543d74fb33d05a2e43a6f7e97f2/clovercode-org/CloverCode/pull/307"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1586496969507995699",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "On it :D",
+    "time": "2026-12-26T21:32:33.219000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586497167433142384",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "So which bugs did you fix?",
+    "time": "2026-12-26T21:33:20.408000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1586497862546624645",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "Just some CSS stuff that Bristlefrost and Isaac Emerald mentioned just above in this discussion thread starting at the comment I'm quoting",
+    "time": "2026-12-26T21:36:06.136000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586498104163827743",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I mean this comment lol",
+    "time": "2026-12-26T21:37:03.742000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586507347184975962",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "<@&1583634545734062281> https://github.com/clovercode-org/CloverCode/pull/308",
+    "time": "2026-12-26T22:13:47.450000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
   }
 ]
