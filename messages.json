@@ -1,388 +1,5 @@
 [
   {
-    "id": "1586586911819174019",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Okay, I don't have time tonight smth came up",
-    "time": "2026-12-27T03:29:57.137000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586586942240464997",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "See ya guys",
-    "time": "2026-12-27T03:30:04.390000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586586960414244866",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I'll continue work on Monday",
-    "time": "2026-12-27T03:30:08.723000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586587004273950887",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Or Tuesday I have the whole day to code",
-    "time": "2026-12-27T03:30:19.180000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586587064923595074",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "Alright, I claim the position as leader.",
-    "time": "2026-12-27T03:30:33.640000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586587160650317865",
-    "author": "1day6bananas",
-    "author_id": "771794967776854057",
-    "content": "Getting banned speed run any%",
-    "time": "2026-12-27T03:30:56.463000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1586587188118822963",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "Or maybe I’ll rule (voice 2) I’ll rule (voice 3) I’ll rule (voice 4) I’ll rule",
-    "time": "2026-12-27T03:31:03.012000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586587378934485165",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@322803239563296768> When you get the chance can you look into all those errors? I don't have the time I thought I did",
-    "time": "2026-12-27T03:31:48.506000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586588447215321209",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yeah I will look into those tmw",
-    "time": "2026-12-27T03:36:03.204000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586588467406835713",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "And try and get a lot of those resolved",
-    "time": "2026-12-27T03:36:08.018000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594188949196806",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "<@&1583634545734062281> https://github.com/clovercode-org/CloverCode/pull/317",
-    "time": "2026-12-27T03:58:52.140000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594240291405905",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Thought you were done xD",
-    "time": "2026-12-27T03:59:04.381000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586594247837229179",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "add tool tips to full screen view",
-    "time": "2026-12-27T03:59:06.180000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594274848276513",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Bro said last PR and made another one",
-    "time": "2026-12-27T03:59:12.620000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594283299799225",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "xD",
-    "time": "2026-12-27T03:59:14.635000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594302635679825",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "oh no I said I would get this out first and then be done lol",
-    "time": "2026-12-27T03:59:19.245000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586594328506138838",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Ah, I see lol",
-    "time": "2026-12-27T03:59:25.413000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594358759522315",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "W",
-    "time": "2026-12-27T03:59:32.626000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594382197293127",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "You are working hard on this",
-    "time": "2026-12-27T03:59:38.214000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594396160131144",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "do you wanna slide in a quick approve? : )",
-    "time": "2026-12-27T03:59:41.543000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594417110945916",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "since you still up lol",
-    "time": "2026-12-27T03:59:46.538000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586594851468607569",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I just want it to be as good as possible before Jan 6th since that is when people will be forced to make a decision on where to land",
-    "time": "2026-12-27T04:01:30.097000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586594912919490721",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "So I will slow down a bit post Jan 6th lol",
-    "time": "2026-12-27T04:01:44.748000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586595230361067591",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Nah I am leaving like rn 😭",
-    "time": "2026-12-27T04:03:00.432000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586595254079979702",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Good night :)",
-    "time": "2026-12-27T04:03:06.087000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586595391980175495",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "lol no worries have a good night : )",
-    "time": "2026-12-27T04:03:38.965000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586761600772350004",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Hot List needs to be fixed, The Secret World keeps jumping to first without much new votes, and is already 5 days old.",
-    "time": "2026-12-27T15:04:06.229000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586761846743114004",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "And the ones with 16 votes within the last couple of days are only bumping them for like a couple of hours before they get jumped again",
-    "time": "2026-12-27T15:05:04.873000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586763639929700503",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Idk how KA does theirs, <@378359558806044683> <@729409451060101180>   you think you could give a breakdown of how it works now?",
-    "time": "2026-12-27T15:12:12.402000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger",
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1586767641597575360",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I pasted the algo in here a few days ago. We took the time drcaybdown from 1.5 to 7.5. It can drop more",
-    "time": "2026-12-27T15:28:06.474000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586768135518814451",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Let me try and find the original algorithm you sent and do a little analysis on it",
-    "time": "2026-12-27T15:30:04.234000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586769733443919893",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "hot_score = (vote_count + 1) / (age_in_hours + 2) ** 0.75",
-    "time": "2026-12-27T15:36:25.209000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586769944266281174",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "",
-    "time": "2026-12-27T15:37:15.473000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586769944127995924/Screenshot_20261227_073652_ChatGPT.jpg?ex=6b32822b&is=6b3130ab&hm=1eea5cb64dac1a33eb11862dd03eaa868b9b5288f058372043941408bbf156d2&",
-        "filename": "Screenshot_20261227_073652_ChatGPT.jpg",
-        "content_type": "image/jpeg"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586770311662145537",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I want to add a (votes / page visits) metric to help derank clever thumbnails that get clicks but not votes.",
-    "time": "2026-12-27T15:38:43.067000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586772287082725377",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Yes, what a good idea -- you can rise to the top by constantly refreshing everyone else's programs",
-    "time": "2026-12-27T15:46:34.044000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586773362284306568",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Lol",
-    "time": "2026-12-27T15:50:50.392000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1586773388129603755",
     "author": ".theginger",
     "author_id": "378359558806044683",
@@ -520,6 +137,394 @@
     "author_id": "1583957328133095586",
     "content": "yall i fixed collaboration https://github.com/clovercode-org/CloverCode/pull/322",
     "time": "2026-12-27T21:08:00.450000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://opengraph.githubassets.com/320472731f658c8d187f0615a02aee24858d8640acbd5cfabcb7e998d035f744/clovercode-org/CloverCode/pull/322"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1586854928276652249",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "can you ensure it works for hidden projects as well?",
+    "time": "2026-12-27T21:14:57.240000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586854994290806978",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "and when initially create a program? e.g. apply draft dialogue",
+    "time": "2026-12-27T21:15:12.979000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586856190393061426",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "This needs to be fixed. The boxes are weird. It is hard to tell if you are in a thread (no arrow, indentation is wack etc), and like you have to scroll way to much to read (too much spacing)",
+    "time": "2026-12-27T21:19:58.152000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586856190024097946/image.png?ex=6b32d27e&is=6b3180fe&hm=6c92ba201ec0ce830e905a0e11b928768ddd6e55eef6f97ba460581d667368e0&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586856735065379008",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "let me fix in my current branch that I haven't created yet lol, I am allowing music fade ins / outs for better playlist rotation, and I am also sliding in some music for a Clover exclusive game that I plan to promote on KA, and once they click play on KA, it will say \"This programs exists exclusively on Clover\"",
+    "time": "2026-12-27T21:22:08.012000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586856841386926203",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "That sounds like a way to get banned asap",
+    "time": "2026-12-27T21:22:33.361000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586856877873172552",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Might as well get banned now lol",
+    "time": "2026-12-27T21:22:42.060000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586856903063904309",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "They are retiring KA anyway lol",
+    "time": "2026-12-27T21:22:48.066000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586856944143048804",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I got banned for putting clover code dot org in my bio. No warning",
+    "time": "2026-12-27T21:22:57.860000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586857173328199702",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Idc at this point",
+    "time": "2026-12-27T21:23:52.502000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586857209822974106",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Jan 6th all of it goes away anyway lol",
+    "time": "2026-12-27T21:24:01.203000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586857231469518900",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "So let them ban me",
+    "time": "2026-12-27T21:24:06.364000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586857402739990530",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "This is so stupid, why wouldn't they let us promote our platforms if they are retiring their features anyway??",
+    "time": "2026-12-27T21:24:47.198000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586857428824105103",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Makes no sense",
+    "time": "2026-12-27T21:24:53.417000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586857781695217676",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "and yet I'm somehow still alive",
+    "time": "2026-12-27T21:26:17.548000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586858420693368986",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I’m popular 💀",
+    "time": "2026-12-27T21:28:49.897000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1586858530839859434",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "ig it made them feel better about themselves",
+    "time": "2026-12-27T21:29:16.158000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586858605028573349",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah they got + aura for being the one to ban me",
+    "time": "2026-12-27T21:29:33.846000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586858696296898614",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It’s a competition: who can ban the most popular KA Kiddie",
+    "time": "2026-12-27T21:29:55.606000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586858806720336045",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "You would think they would have got Isaac by now or GG",
+    "time": "2026-12-27T21:30:21.933000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859263941419242",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "",
+    "time": "2026-12-27T21:32:10.943000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586859263672852593/image.png?ex=6b32d55a&is=6b3183da&hm=811646ebea7373db883e6ea236cb86e67aa94abb07702d59e83423896c5703d3&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859284841505003",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "this is somewhat what you wanted right",
+    "time": "2026-12-27T21:32:15.926000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859323634614336",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "and a history of reports they have resolved?",
+    "time": "2026-12-27T21:32:25.175000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859399320830005",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yes perfect",
+    "time": "2026-12-27T21:32:43.220000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859434716565545",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "You should consolidate it more tho",
+    "time": "2026-12-27T21:32:51.659000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859468023402599",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Like decrease margin top",
+    "time": "2026-12-27T21:32:59.600000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859487388508211",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yk?",
+    "time": "2026-12-27T21:33:04.217000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859590799327255",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Also <@322803239563296768> we need user stats like questions answered etc I don’t think DK has that",
+    "time": "2026-12-27T21:33:28.872000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586859600605487341",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "working on comments no",
+    "time": "2026-12-27T21:33:31.210000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859608914403360",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "now *",
+    "time": "2026-12-27T21:33:33.191000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859664900096155",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Ah shoot good point",
+    "time": "2026-12-27T21:33:46.539000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586859679789875251",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "let me get what I have in first",
+    "time": "2026-12-27T21:33:50.089000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859687633231903",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "and start a new pr",
+    "time": "2026-12-27T21:33:51.959000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859824396640419",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah I actually used the website for like the first time today and thought of a million things we don’t have 😭",
+    "time": "2026-12-27T21:34:24.566000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859920819622059",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "but hey, it also has a million things we didn't have like a week ago, the team is making insane progress honestly",
+    "time": "2026-12-27T21:34:47.555000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586859983977320531",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "It's kinda crazy how far this has advanced",
+    "time": "2026-12-27T21:35:02.613000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586860271102861364",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah true :)",
+    "time": "2026-12-27T21:36:11.069000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
