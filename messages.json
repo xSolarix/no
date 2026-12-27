@@ -1,216 +1,10 @@
 [
   {
-    "id": "1586228268812599377",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Or feel free to merge it in yourself and let me know if you do, I am good with either",
-    "time": "2026-12-26T03:44:49.981000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586228428485558410",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I do",
-    "time": "2026-12-26T03:45:28.050000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586228976186298391",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "it's worse lmao",
-    "time": "2026-12-26T03:47:38.632000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586228976018395229/image.png?ex=6b31331a&is=6b2fe19a&hm=cc7aab0c38b9cec6d47347d396edf637a6a9d5f3bca68e99a17632d66e33abdc&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586228978148966414",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "well yeah it looks good I'll approve",
-    "time": "2026-12-26T03:47:39.100000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229082687799398",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "this happens whenever you create any js program so i'm guessing it's just not putting any sample code",
-    "time": "2026-12-26T03:48:04.024000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229124261879930",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "no idea where in the code that happens though",
-    "time": "2026-12-26T03:48:13.936000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229287252664454",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "actually it happens whenever you create any program",
-    "time": "2026-12-26T03:48:52.796000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229339777929389",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "but in html and shaders it's because consoleOpen is undefined",
-    "time": "2026-12-26T03:49:05.319000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229398145863831",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "",
-    "time": "2026-12-26T03:49:19.235000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586229397751472208/image.png?ex=6b31337f&is=6b2fe1ff&hm=0d9f83741d6c9694e8ce098d6ec94337bc7a59fa56b97c2d7118be3765cc0e34&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229471369896063",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "nvm it works now",
-    "time": "2026-12-26T03:49:36.693000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229522381148202",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "yeah I used the wrong acc lol",
-    "time": "2026-12-26T03:49:48.855000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586229538411651234",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "lol",
-    "time": "2026-12-26T03:49:52.677000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586237598018306160",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "sike i fixed it all\nturns out there were a couple variables that just didn't get declared",
-    "time": "2026-12-26T04:21:54.237000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586341328038662204",
-    "author": "19301107",
-    "author_id": "828807063807066112",
-    "content": "Has anyone actually done performance tests on browsers, and how big was the difference?\nThe code below currently causes a storage leak, and I'd like to just remove it instead of editing it.\nhttps://github.com/clovercode-org/CloverCode/issues/278",
-    "time": "2026-12-26T11:14:05.401000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586341327677685781/2026-12-26T2011098136135490900.png?ex=6b30f2fd&is=6b2fa17d&hm=a157d4721c3cc78fa4cb0e33207ae5c848de555399760bc16d4f3ba722406457&",
-        "filename": "2026-12-26T2011098136135490900.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [
-      "https://opengraph.githubassets.com/042258013004514a1e153b3c7209133be8149d3fbd204855ab19d5bd53c950d1/clovercode-org/CloverCode/issues/278"
-    ],
-    "mentions": {}
-  },
-  {
-    "id": "1586398150275375117",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "<@1455645686216396843> Since IE redid the login page.. do you still want me to continue w/ the cat design?",
-    "time": "2026-12-26T14:59:52.878000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586414181681336564",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Morning. It's my wife's birthday today so our fam will be going to the beach in the blowing wind and rain...in an area with no cell signal. If you guys need anything urgent let me know this morning.",
-    "time": "2026-12-26T16:03:35.063000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586417063872827595",
-    "author": "1day6bananas",
-    "author_id": "771794967776854057",
-    "content": "Sounds peaceful man. Enjoy yourself.",
-    "time": "2026-12-26T16:15:02.231000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger"
-    }
-  },
-  {
-    "id": "1586422379536588801",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Have a nice time :)",
-    "time": "2026-12-26T16:36:09.584000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger"
-    }
-  },
-  {
-    "id": "1586422425061425324",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I mean what do you have",
-    "time": "2026-12-26T16:36:20.438000+00:00",
+    "id": "1586531094386184193",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "yea thats the same thing i see",
+    "time": "2026-12-26T23:48:09.224000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -218,160 +12,21 @@
     }
   },
   {
-    "id": "1586422490484441109",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Cuz like we can always add it somewhere",
-    "time": "2026-12-26T16:36:36.036000+00:00",
+    "id": "1586531116569993379",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "it's in a different spot for some reason",
+    "time": "2026-12-26T23:48:14.513000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586425880471928944",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "<@1455645686216396843> I have another project I need to work on. Is there anything you need me to do before I get started with that?",
-    "time": "2026-12-26T16:50:04.272000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586442778664239105",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Thanks. My stomach still hurts from eating too much sugar today so I hope they have bathrooms.",
-    "time": "2026-12-26T17:57:13.115000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586458311513870387",
+    "id": "1586531126271541300",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "If someone wants to tackle something small... when scrolling down on the HL and selecting a profile, it doesn't auto scroll to the top of the page once you are on the profile.",
-    "time": "2026-12-26T18:58:56.435000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586462086408446138",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "I’ll work on that",
-    "time": "2026-12-26T19:13:56.440000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586471271577944104",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "maybe a thing to fix :)",
-    "time": "2026-12-26T19:50:26.355000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586471655960486001",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "",
-    "time": "2026-12-26T19:51:57.999000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586471655662948392/20261226-1951-22.6242025.mp4?ex=6b316c5d&is=6b301add&hm=6d5a0d01c41b3eb06a76c1afb5930af5ffe10330e0c165735ad41e0bb27495c7&",
-        "filename": "20261226-1951-22.6242025.mp4",
-        "content_type": "video/mp4"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586474711351562385",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Crap, do you wanna fix? lol",
-    "time": "2026-12-26T20:04:06.461000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586474776485167226",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I’m gonna be off probably for the rest of today",
-    "time": "2026-12-26T20:04:21.990000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586474924762202173",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Or maybe, <@1256466831825174625> do you wanna add a patch to that same pr you’re working?",
-    "time": "2026-12-26T20:04:57.342000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1256466831825174625": "ezl_ce"
-    }
-  },
-  {
-    "id": "1586475114260729942",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "<@322803239563296768> I'l take a look at it",
-    "time": "2026-12-26T20:05:42.522000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586476962317205565",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "I can fix it as well if it is too off track or smth for you <@1256466831825174625>",
-    "time": "2026-12-26T20:13:03.133000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015",
-      "1256466831825174625": "ezl_ce"
-    }
-  },
-  {
-    "id": "1586477026804506654",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "I got it lol. I just fixed the other issue so might as well do this one too :)",
-    "time": "2026-12-26T20:13:18.508000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586477081196372171",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "Thanks <@1497621722952630402> !",
-    "time": "2026-12-26T20:13:31.476000+00:00",
+    "content": "gonna make a patch for that now",
+    "time": "2026-12-26T23:48:16.826000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -379,15 +34,303 @@
     }
   },
   {
-    "id": "1586485092933435475",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "",
-    "time": "2026-12-26T20:45:21.623000+00:00",
+    "id": "1586531152884273153",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "top and recent filters",
+    "time": "2026-12-26T23:48:23.171000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586531214754324604",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "oh wait XD",
+    "time": "2026-12-26T23:48:37.922000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586532149979254817",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "<@762050459510636554> did you switch the entries + guidelines around?",
+    "time": "2026-12-26T23:52:20.897000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586532222653964300",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "i dont remember doing that",
+    "time": "2026-12-26T23:52:38.224000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1586532246414827643",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "hmm weird",
+    "time": "2026-12-26T23:52:43.889000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532281198182451",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "i might have found smth also too",
+    "time": "2026-12-26T23:52:52.182000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532293206483125",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "hmm",
+    "time": "2026-12-26T23:52:55.045000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532318179368983",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "mustve accidentally done something wierd",
+    "time": "2026-12-26T23:53:00.999000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532381588717571",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "should be a quick and easy fix",
+    "time": "2026-12-26T23:53:16.117000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532396986015778",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "when you go to contests --> entries --> click a entry does the page reload for you? also sometimes the project doesnt load",
+    "time": "2026-12-26T23:53:19.788000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532535398174844",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "it should bring you to an entry",
+    "time": "2026-12-26T23:53:52.788000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1586532764864356353",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "try putting the entry in a new tab and wait",
+    "time": "2026-12-26T23:54:47.497000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586532899224559689",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "hm it loads for me",
+    "time": "2026-12-26T23:55:19.531000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532949556461722",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "i think i remember having an issue like that but it disappeared",
+    "time": "2026-12-26T23:55:31.531000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586532973354819755",
+    "author": "commandrew.",
+    "author_id": "1005224310983634985",
+    "content": "Sorry, I just approved it and didn't notice that that bug was there",
+    "time": "2026-12-26T23:55:37.205000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586533030007414978",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "bro it told u to read the desc 😭",
+    "time": "2026-12-26T23:55:50.712000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1005224310983634985": "commandrew."
+    }
+  },
+  {
+    "id": "1586533046902063206",
+    "author": "commandrew.",
+    "author_id": "1005224310983634985",
+    "content": "Other than that, all of the other features seemed to be in working order",
+    "time": "2026-12-26T23:55:54.740000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533060730552341",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "did u merge it?",
+    "time": "2026-12-26T23:55:58.037000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533071963033661",
+    "author": "commandrew.",
+    "author_id": "1005224310983634985",
+    "content": "No",
+    "time": "2026-12-26T23:56:00.715000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533088224350322",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "oh good",
+    "time": "2026-12-26T23:56:04.592000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533169820340275",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "gonna also fix the context window size for preview / code to be wider and have that same draggable bar D&K has. I am also adding a full screen code editor with preview mode",
+    "time": "2026-12-26T23:56:24.046000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533205404684450",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "this doesnt make any sense\n```\nconst projectTabs = [\n  { id: 'discussion', label: 'Discussion' },\n  { id: 'documentation', label: 'Documentation' },\n  { id: 'spin-offs', label: 'Spin-offs' },\n  { id: 'guidelines', label: 'Guidelines' },\n  { id: 'entries', label: 'Entries' },\n];\n```",
+    "time": "2026-12-26T23:56:32.530000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533256382255127",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "cos in the ui guidelines and entries are swapped",
+    "time": "2026-12-26T23:56:44.684000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533397952462909",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "oh wait i got confused again",
+    "time": "2026-12-26T23:57:18.437000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533450934911120",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "the actual order is spinoffs entries guidelines not spinoffs guidelines entries",
+    "time": "2026-12-26T23:57:31.069000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586533693873324228",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "you have quite a keen eye <@1497621722952630402> thanks for noticing that :D",
+    "time": "2026-12-26T23:58:28.990000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1586533823997419611",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "yea it was a 1-minute fix i jsut got confused",
+    "time": "2026-12-26T23:59:00.014000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586534063416541234",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "ok this is what I get when i put in tab...\nand yes ik how to put it in a new tab but for showing i was on the same tab i did that :)",
+    "time": "2026-12-26T23:59:57.096000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586485093130698782/Screencast_From_2026-12-26_12-44-52.mp4?ex=6b3178e1&is=6b302761&hm=79be68e655545603d378663be5ba12c1d7d00072da929f831c2160c2e4b0eca7&",
-        "filename": "Screencast_From_2026-12-26_12-44-52.mp4",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586534062854635561/Screen_Recording_2026-12-26_175715_squished.mp4?ex=6b31a67c&is=6b3054fc&hm=f71b4a618643d3acf28a11b5868ff962f2d869134fd643812ca4c1d6283228dc&",
+        "filename": "Screen_Recording_2026-12-26_175715_squished.mp4",
         "content_type": "video/mp4"
       }
     ],
@@ -395,175 +338,217 @@
     "mentions": {}
   },
   {
-    "id": "1586485183740387372",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "Ooops my mouse was hidden from screenrecording",
-    "time": "2026-12-26T20:45:43.273000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485297779179643",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "but it works",
-    "time": "2026-12-26T20:46:10.462000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485306729693215",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I would keep text dark when hovering over a button that’s already selected",
-    "time": "2026-12-26T20:46:12.596000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485343308353801",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "But otherwise it looks great!",
-    "time": "2026-12-26T20:46:21.317000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485360756531497",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "sure",
-    "time": "2026-12-26T20:46:25.477000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485404968820849",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "do you want me to edit the browse projects buttons as well?",
-    "time": "2026-12-26T20:46:36.018000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485511860785242",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "",
-    "time": "2026-12-26T20:47:01.503000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586485511621574746/Screencast_From_2026-12-26_12-46-44.mp4?ex=6b317945&is=6b3027c5&hm=0eb3d8cb2c56c76f86ef85457e53a6a98e000d3997370ec6c803ee6a8e78e42e&",
-        "filename": "Screencast_From_2026-12-26_12-46-44.mp4",
-        "content_type": "video/mp4"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485535499624451",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "It has the same issue",
-    "time": "2026-12-26T20:47:07.139000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586485791603826773",
+    "id": "1586534089505112185",
     "author": "bristlefrost_97",
     "author_id": "1497621722952630402",
-    "content": "yeah i would definitely fix that as well<@1256466831825174625>",
-    "time": "2026-12-26T20:48:08.199000+00:00",
+    "content": "thanks :)",
+    "time": "2026-12-27T00:00:03.316000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1256466831825174625": "ezl_ce"
+      "762050459510636554": "omnix7_______"
     }
   },
   {
-    "id": "1586492654383013993",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "also i can fix this but on mobile the graphic i have for the 404 page  is positioned badly T.T jsyk lol :)",
-    "time": "2026-12-26T21:15:24.413000+00:00",
+    "id": "1586534340001530029",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "ill see what i can do",
+    "time": "2026-12-27T00:01:03.039000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586496894023246088",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "<@&1583634545734062281> PR for little bug fixes ready. https://github.com/clovercode-org/CloverCode/pull/307",
-    "time": "2026-12-26T21:32:15.222000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://opengraph.githubassets.com/e988ec1bbf06d7bfbc8110c9d549da6171629543d74fb33d05a2e43a6f7e97f2/clovercode-org/CloverCode/pull/307"
-    ],
-    "mentions": {}
-  },
-  {
-    "id": "1586496969507995699",
+    "id": "1586534944954519655",
     "author": "omnix7_______",
     "author_id": "762050459510636554",
-    "content": "On it :D",
-    "time": "2026-12-26T21:32:33.219000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586497167433142384",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "So which bugs did you fix?",
-    "time": "2026-12-26T21:33:20.408000+00:00",
+    "content": "<@1497621722952630402> fixed project getting unnecessarily reloaded",
+    "time": "2026-12-27T00:03:27.271000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1256466831825174625": "ezl_ce"
+      "1497621722952630402": "bristlefrost_97"
     }
   },
   {
-    "id": "1586497862546624645",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "Just some CSS stuff that Bristlefrost and Isaac Emerald mentioned just above in this discussion thread starting at the comment I'm quoting",
-    "time": "2026-12-26T21:36:06.136000+00:00",
+    "id": "1586534963464118375",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "it was a 1-line fix LOL",
+    "time": "2026-12-27T00:03:31.684000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586498104163827743",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "I mean this comment lol",
-    "time": "2026-12-26T21:37:03.742000+00:00",
+    "id": "1586535096570216689",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "nice! :) will check it out  :)",
+    "time": "2026-12-27T00:04:03.419000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
   },
   {
-    "id": "1586507347184975962",
+    "id": "1586536035393868000",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "nice it looks great! :)",
+    "time": "2026-12-27T00:07:47.252000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586537404284538951",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "<@762050459510636554> I might have also found another bug but in collab.jsx..\ngetProfile() is undefined on lines 104 and 248... it doesn't appear to be defined or imported anywhere",
+    "time": "2026-12-27T00:13:13.621000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586537728974262382",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "fixed",
+    "time": "2026-12-27T00:14:31.033000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1586539252940935273",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "K perfect! :D everything else looks great to me! :)\nbesides the check failing :)",
+    "time": "2026-12-27T00:20:34.375000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586540309905670234",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "<@&1583634545734062281> https://github.com/clovercode-org/CloverCode/pull/308",
-    "time": "2026-12-26T22:13:47.450000+00:00",
+    "content": "<@1162957555941785620> 🙏 https://github.com/clovercode-org/CloverCode/pull/313",
+    "time": "2026-12-27T00:24:46.375000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1586540348317114369",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "details in description",
+    "time": "2026-12-27T00:24:55.533000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
+  },
+  {
+    "id": "1586540469536559265",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "has some code editor changes, and changes to now show unlisted programs in a users profile (but still keeps is accessible via direct link)",
+    "time": "2026-12-27T00:25:24.434000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586540541108289698",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Once reviewed, and if approved, feel free to merge, about to drive for like an hour and half so won't be able to merge for a while",
+    "time": "2026-12-27T00:25:41.498000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586541507035537560",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Crap wait to merge one last bug",
+    "time": "2026-12-27T00:29:31.793000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586541934003101850",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "<@762050459510636554> might have found the check failing problem...\nI think the voting API call was moved from Project.jsx to VoteButton.jsx, but v2-api-boundary.test.mjs still checks the old location. so then the voting still works locally, but the test just needs its path updated :) maybe...\nnot quite sure abt the project_shared_code issue yet tho\nidk",
+    "time": "2026-12-27T00:31:13.590000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1586543062329335891",
+    "author": "justasidequestnpc",
+    "author_id": "499244799518441473",
+    "content": "<@322803239563296768> found a bug in the jshint\nthis code:\n```js\nclass Dummy {\n  static s = 10;\n}\n```\nmakes it mad because `Class properties must be methods. Expected '(' but instead saw '='.`\nbut this code is fine because s is static\neverything still runs fine so it's not a critical issue though",
+    "time": "2026-12-27T00:35:42.604000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586556773656039566",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "sorry was playing botw",
+    "time": "2026-12-27T01:30:11.639000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586556961208406057",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "and dishes",
+    "time": "2026-12-27T01:30:56.355000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586557435022282823",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "yep thats exactly whats going on",
+    "time": "2026-12-27T01:32:49.321000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
   }
 ]
