@@ -1,111 +1,5 @@
 [
   {
-    "id": "1586940938310254602",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I hate to say it, but we shouldn't make exceptions here",
-    "time": "2026-12-28T02:56:43.630000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586940939547443252",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "You seem to know what you are doing copywrite wise",
-    "time": "2026-12-28T02:56:43.925000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941025266565221",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "https://github.com/clovercode-org/CloverCode/pull/325",
-    "time": "2026-12-28T02:57:04.362000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941045541834824",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "<@1455645686216396843>  🙏",
-    "time": "2026-12-28T02:57:09.196000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586941078492156026",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "has the comment fixes",
-    "time": "2026-12-28T02:57:17.052000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941086805532808",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "and discord stuff",
-    "time": "2026-12-28T02:57:19.034000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941099233124494",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "and a couple of music stuf",
-    "time": "2026-12-28T02:57:21.997000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941114814959688",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I mean, if he can add copywrite proof somehow?",
-    "time": "2026-12-28T02:57:25.712000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941193768411298",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "i'd like to think i do considering UNBEATABLE is a commercial product which makes things a lot more complicated\nwe are completely free",
-    "time": "2026-12-28T02:57:44.536000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586941202953932882",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I will have to take a deeper look at the risks",
-    "time": "2026-12-28T02:57:46.726000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
     "id": "1586941217449578640",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
@@ -227,7 +121,7 @@
     "time": "2026-12-28T03:01:04.505000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586942032449110016/image.png?ex=6b332270&is=6b31d0f0&hm=2d7dd514017777bd484fcd2020a118d5be1f0f8d25dd5a14f150d9d17493ca89&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586942032449110016/image.png?ex=6b33cb30&is=6b3279b0&hm=65f2114118f7ba1f114822372eae3784a879c617466b9e9bdea0d27b88314dcc&",
         "filename": "image.png",
         "content_type": "image/png"
       }
@@ -528,5 +422,115 @@
     "attachments": [],
     "embeds": [],
     "mentions": {}
+  },
+  {
+    "id": "1587128804499914874",
+    "author": "duke_11425",
+    "author_id": "1351343631050735706",
+    "content": "It appears when you hover over someone's name it shows the incorrect amount of subscribers",
+    "time": "2026-12-28T15:23:14.420000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587138120409677937",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Thanks",
+    "time": "2026-12-28T16:00:15.506000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587141848353476720",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "https://github.com/clovercode-org/CloverCode/pull/327",
+    "time": "2026-12-28T16:15:04.317000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://opengraph.githubassets.com/49e524769ee5e423485f18c0af1bd64c5f110930ad92f91420a5490913fe9261/clovercode-org/CloverCode/pull/327"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1587141857320898611",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Fixed",
+    "time": "2026-12-28T16:15:06.455000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587156931334639797",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I would approve if I had permission 😭",
+    "time": "2026-12-28T17:15:00.380000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1587156961722630209",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "<@&1583634545734062281>",
+    "time": "2026-12-28T17:15:07.625000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587157132783132745",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Already did it",
+    "time": "2026-12-28T17:15:48.409000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1587157538007158845",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "bro has management but not pr review lol",
+    "time": "2026-12-28T17:17:25.022000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1587194488844066831",
+    "author": "justasidequestnpc",
+    "author_id": "499244799518441473",
+    "content": "ok i couldn't add a gamepad library because every graphics library has a different renderer class and i couldn't figure out how to deal with that\ni did add one for a seeded random number generator though",
+    "time": "2026-12-28T19:44:14.788000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587209447468568647",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@322803239563296768> Your game reminds me of the one game where you break glass with like white marbles or smth. idk what it is called just remember it from years ago",
+    "time": "2026-12-28T20:43:41.202000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
   }
 ]
