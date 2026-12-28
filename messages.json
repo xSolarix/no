@@ -1,73 +1,5 @@
 [
   {
-    "id": "1586936278379794714",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "idk",
-    "time": "2026-12-28T02:38:12.616000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586936880929439870",
-    "author": "kestron06",
-    "author_id": "949401296404905995",
-    "content": "I wouldn't delve into the copyright world NGL",
-    "time": "2026-12-28T02:40:36.275000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586937013096022047",
-    "author": "kestron06",
-    "author_id": "949401296404905995",
-    "content": "In the words of the Red Guardian Alexei Shostakov, \"I am not with, copyright boys\"",
-    "time": "2026-12-28T02:41:07.786000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586937313383153920",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "ok so for context on this\ni'm a big part of the custom chart scene for UNBEATABLE (another rhythm game)\nthey're very strict about getting permission from artists and everyone has to go on a whitelist\nwhich i help manage\nartists have to be shown some specific disclaimers\nbut 99% the time there's no formal document and it's just an email or a twitter/discord dm",
-    "time": "2026-12-28T02:42:19.380000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586937676655759451",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "-# also if i'm making a rhythm game (which i really want to) then not allowing that knocks out probably 90% of songs i want to use lmao",
-    "time": "2026-12-28T02:43:45.991000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586937894155853876",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "https://pixabay.com/service/license-summary/\n\nRight now, I am being very specific of what music I allow and I read the license agreement",
-    "time": "2026-12-28T02:44:37.847000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586937893874831491/image.png?ex=6b331e95&is=6b31cd15&hm=4a823e19585eaa23c5f343302cfd08fa4bcc41cc03c2545fd40e61f3a72d53b8&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1586937949394829414",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -533,6 +465,66 @@
     "author_id": "1583957328133095586",
     "content": "what happened? yall are talking about orion and stuff",
     "time": "2026-12-28T03:18:28.079000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586946517187559465",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "copyrights I think. not sure",
+    "time": "2026-12-28T03:18:53.738000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586946754312671286",
+    "author": "justasidequestnpc",
+    "author_id": "499244799518441473",
+    "content": "specifically whether i can ignore copyright if i go ask the artist directly",
+    "time": "2026-12-28T03:19:50.273000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586946825510977547",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "this isn't my territory",
+    "time": "2026-12-28T03:20:07.248000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586946853096652992",
+    "author": "justasidequestnpc",
+    "author_id": "499244799518441473",
+    "content": "i'm aware",
+    "time": "2026-12-28T03:20:13.825000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586946870523994126",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I just straight up used Nintendo audio in my games",
+    "time": "2026-12-28T03:20:17.980000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586947068914827276",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "though I'm not too sure about how much this matters on a small-scale site. sure didn't matter on KA",
+    "time": "2026-12-28T03:21:05.280000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
