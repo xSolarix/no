@@ -1,145 +1,5 @@
 [
   {
-    "id": "1586937949394829414",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "And everything is accredited",
-    "time": "2026-12-28T02:44:51.017000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586938052717314151",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "For example, some new tracks use pixabay, which allow them to be used in creative projects.",
-    "time": "2026-12-28T02:45:15.651000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586938104780951603",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Ready for review again",
-    "time": "2026-12-28T02:45:28.064000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586938122976108600",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "<@378359558806044683>",
-    "time": "2026-12-28T02:45:32.402000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger"
-    }
-  },
-  {
-    "id": "1586938429445378200",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "ngl most indie artists will give you the first and third ones if you ask\nthey won't let you do anything without credit but that's not an issue",
-    "time": "2026-12-28T02:46:45.470000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586938429093187766/image.png?ex=6b331f15&is=6b31cd95&hm=801b151aa95c9ffc723b3e871d109791458e20bec2da173b69c329bb1664046b&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586938651361681419",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "-# i am fully aware that this probably isn't a hill worth dying on but i'm going to die on it anyway lol",
-    "time": "2026-12-28T02:47:38.379000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586939579775193189",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Problem is. A clovercode member says so and so told me I could. What do we do? Assume they are telling the truth?",
-    "time": "2026-12-28T02:51:19.730000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586939640190079173",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "That is a good point",
-    "time": "2026-12-28T02:51:34.134000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586939656711446600",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Or get black listed by google",
-    "time": "2026-12-28T02:51:38.073000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586939683504652501",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Which sucks",
-    "time": "2026-12-28T02:51:44.461000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586939709509337189",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Google is a pain",
-    "time": "2026-12-28T02:51:50.661000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586940609304989749",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "i will genuinely send screenshots of emails and dm chains wherever you want lol\nalso to play devil's advocate, even if the rules say you can only use copyright-free / creative commons stuff, at least a few people are going to ignore that rule\nand it's not like the moderators are going to be able to double check every single audio file that someone uploads, if that's even possible which it may not be",
-    "time": "2026-12-28T02:55:25.189000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586940868290416834",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "We might make exceptions idk",
-    "time": "2026-12-28T02:56:26.936000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1586940938310254602",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -525,6 +385,146 @@
     "author_id": "1162957555941785620",
     "content": "though I'm not too sure about how much this matters on a small-scale site. sure didn't matter on KA",
     "time": "2026-12-28T03:21:05.280000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586973893577543792",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "I can script a copy right check",
+    "time": "2026-12-28T05:07:40.778000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "499244799518441473": "justasidequestnpc"
+    }
+  },
+  {
+    "id": "1586975890926084148",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "<@322803239563296768> I can't collapse replies that I open through a notification",
+    "time": "2026-12-28T05:15:36.983000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586976139291795578",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "And the thumbnail capture is missing the audio helpers so the thumbnail version of the program crashes before a thumbnail can be taken so the thumbnails are coming out blank",
+    "time": "2026-12-28T05:16:36.198000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586976399418196136",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Just needs the same helpers that the preview has",
+    "time": "2026-12-28T05:17:38.217000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586980430798655509",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Fixing right now",
+    "time": "2026-12-28T05:33:39.373000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586980447894638637",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Then heading to bed",
+    "time": "2026-12-28T05:33:43.449000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586980587699183718",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Coo",
+    "time": "2026-12-28T05:34:16.781000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586980612986773545",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Ill get it merged",
+    "time": "2026-12-28T05:34:22.810000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586982535181893775",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "https://github.com/clovercode-org/CloverCode/pull/326",
+    "time": "2026-12-28T05:42:01.097000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1586983438865539144",
+    "author": "jakekirby_31298",
+    "author_id": "1379493237458206911",
+    "content": "NOoOoOOOOO Shostakovich",
+    "time": "2026-12-28T05:45:36.552000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1586983627927851029",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "On ot",
+    "time": "2026-12-28T05:46:21.628000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1586983633116340347",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "It",
+    "time": "2026-12-28T05:46:22.865000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1586984504688517183",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Merged",
+    "time": "2026-12-28T05:49:50.664000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
