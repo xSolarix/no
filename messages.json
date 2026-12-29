@@ -1,373 +1,5 @@
 [
   {
-    "id": "1587299993398804521",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Oh right yeah",
-    "time": "2026-12-29T02:43:29.034000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300058133700759",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "wait did we never add sort by tag?",
-    "time": "2026-12-29T02:43:44.468000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "958168390650986536": "liamkinnett"
-    }
-  },
-  {
-    "id": "1587300062894235719",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Maybe just that, point is, we shouldn't have to push anything to a repo to turn on the maintenance flag",
-    "time": "2026-12-29T02:43:45.603000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300091922882853",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "How familiar are you with UI guards?",
-    "time": "2026-12-29T02:43:52.524000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300164740063278",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "We can guard all components with maintenance flag having to be set to false",
-    "time": "2026-12-29T02:44:09.885000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300201784148061",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "and auto redirect to a maintenance page",
-    "time": "2026-12-29T02:44:18.717000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300242007531661",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "might not need todo all that though",
-    "time": "2026-12-29T02:44:28.307000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300301243682968",
-    "author": "liamkinnett",
-    "author_id": "958168390650986536",
-    "content": "Hmm I guess you can search for a tag",
-    "time": "2026-12-29T02:44:42.430000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1587300320671698965",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Hey Liam!",
-    "time": "2026-12-29T02:44:47.062000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300742602162328",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "these new routes make this website feel like a real website now",
-    "time": "2026-12-29T02:46:27.658000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300828744781917",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Adding those felt really satisfying tbh",
-    "time": "2026-12-29T02:46:48.196000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587300862726905898",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Although the whole htaccess thing was a freaking pain",
-    "time": "2026-12-29T02:46:56.298000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300868011720765",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "probably the best feature yet lol",
-    "time": "2026-12-29T02:46:57.558000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300946424242327",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "We don't need to guard every component. One guard around the app's routes will do the same thing with much less to maintain.",
-    "time": "2026-12-29T02:47:16.253000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587300991819190304",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Unless I am misreading what you mean",
-    "time": "2026-12-29T02:47:27.076000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587300998219694093",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Yeah very good point",
-    "time": "2026-12-29T02:47:28.602000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301013231108170",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "No you are right",
-    "time": "2026-12-29T02:47:32.181000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301064497963161",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "That will work fine",
-    "time": "2026-12-29T02:47:44.404000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301066888974450",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Cool, I'll get it done",
-    "time": "2026-12-29T02:47:44.974000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301091064680499",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Fire",
-    "time": "2026-12-29T02:47:50.738000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301147348176978",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "~~lowkey the last thing I am doing tonight~~",
-    "time": "2026-12-29T02:48:04.157000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301232815374337",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "the only thing I had on my agenda was the code editor fixes",
-    "time": "2026-12-29T02:48:24.534000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301294840750101",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "so ima take a look at what you got now, and see if there is anything else",
-    "time": "2026-12-29T02:48:39.322000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301388847812790",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "We are getting to the point where we can launch this",
-    "time": "2026-12-29T02:49:01.735000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587301395072163974",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Not yet",
-    "time": "2026-12-29T02:49:03.219000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301400226959522",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But close",
-    "time": "2026-12-29T02:49:04.448000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301475686813779",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I would look for stuff that needs to be polished. I cringe at bad CSS more than I should be doing on the site still",
-    "time": "2026-12-29T02:49:22.439000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301514895167591",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "The comment section was a huge improvement",
-    "time": "2026-12-29T02:49:31.787000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301564953919490",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But there are always more things",
-    "time": "2026-12-29T02:49:43.722000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301567156064269",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "totally agree",
-    "time": "2026-12-29T02:49:44.247000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1587301585883631657",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "",
-    "time": "2026-12-29T02:49:48.712000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587301585443102820/image.png?ex=6b34714c&is=6b331fcc&hm=f91513112e5d575ed9543de8e99d70448c92e689fe384f4fa2e41cfc5878afd7&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301599884345375",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "arcade acts up a lot",
-    "time": "2026-12-29T02:49:52.050000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301614124007507",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Not that though 🤮",
-    "time": "2026-12-29T02:49:55.445000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301636886368460",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "It looks bad",
-    "time": "2026-12-29T02:50:00.872000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301655928504381",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "The blue color",
-    "time": "2026-12-29T02:50:05.412000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1587301676597907679",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -528,5 +160,384 @@
     "mentions": {
       "958168390650986536": "liamkinnett"
     }
+  },
+  {
+    "id": "1587308573141246003",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@322803239563296768> I have the status page ready but had to leave my laptop before pushing",
+    "time": "2026-12-29T03:17:34.604000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1587308650580680879",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Just so you don’t make one unnecessarily",
+    "time": "2026-12-29T03:17:53.067000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587308836711047259",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "perfect",
+    "time": "2026-12-29T03:18:37.444000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587310706456526859",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "Any (preferably smaller, but big ones are fine too if desired) issues I can work on?",
+    "time": "2026-12-29T03:26:03.226000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587310803474845717",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I have a bit of time and brain space and need a break from studying JavaScript all day",
+    "time": "2026-12-29T03:26:26.357000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587311551386222735",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I dislike the way new projects are made but maybe that is just me. Like as we add more languages this will become a problem",
+    "time": "2026-12-29T03:29:24.673000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587311551029715154/image.png?ex=6b347a94&is=6b332914&hm=ca7a2134aaf5251c574be3993009f0692fc63fbd259e1260e48e8f876beb6a5c&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1587311597175439404",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "So maybe a drop down and a blank for the title?",
+    "time": "2026-12-29T03:29:35.590000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587311602389098558",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Idk",
+    "time": "2026-12-29T03:29:36.833000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587311672148893807",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "And it shouldn't float in the random spot it currently does",
+    "time": "2026-12-29T03:29:53.465000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587311675235893382",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "Oki. Also I'll take a look at some older issues and see if I can resolve them",
+    "time": "2026-12-29T03:29:54.201000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587311707443822594",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah do that",
+    "time": "2026-12-29T03:30:01.880000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1587311816264908801",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I totally want to write a Lisp interpreter for the fun of it lol\nBut real issues first",
+    "time": "2026-12-29T03:30:27.825000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587311924755038255",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "We should add C++",
+    "time": "2026-12-29T03:30:53.691000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587311941406298170",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "And finish python",
+    "time": "2026-12-29T03:30:57.661000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587312049665482864",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "lol that might be painful but really instructive for whoever writes the editor",
+    "time": "2026-12-29T03:31:23.472000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587312132683337759",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I lowkey want to",
+    "time": "2026-12-29T03:31:43.265000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587312193215537283",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I claim it everyone",
+    "time": "2026-12-29T03:31:57.697000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587312221275426877",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "~~not that anyone wants it~~",
+    "time": "2026-12-29T03:32:04.387000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587312446983377010",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "haha",
+    "time": "2026-12-29T03:32:58.200000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587312596422365318",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "~~i claim bug-fixing that c++ editor when Arrow's brain breaks~~",
+    "time": "2026-12-29T03:33:33.829000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587324267849326622",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I know that we are using ESLint to enforce code quality/linting. There's an issue open (https://github.com/clovercode-org/CloverCode/issues/19) for code formatting standards.\nI'm thinking of implementing Prettier as that is industry-standard for formatting. I would set the formatting rules to (somewhat) conform to the code that's already there, and simply ensure that those rules are consistent. Also I would plan carefully and implement in stages as reformatting would touch every file.\nBut just want to check if that is a good idea from the people who regularly contribute a lot of code, for instance <@1455645686216396843> <@378359558806044683> <@322803239563296768> <@762050459510636554> ?",
+    "time": "2026-12-29T04:19:56.514000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015",
+      "1455645686216396843": "legend_of_teumessian",
+      "762050459510636554": "omnix7_______",
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1587324388771106848",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "That is a great idea",
+    "time": "2026-12-29T04:20:25.344000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587324433897488394",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "That is what my projects normally do",
+    "time": "2026-12-29T04:20:36.103000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587324444534112391",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Where it formats on save",
+    "time": "2026-12-29T04:20:38.639000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587324477304209601",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Worth implementing imo",
+    "time": "2026-12-29T04:20:46.452000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587324686776406049",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I'll plan it out then",
+    "time": "2026-12-29T04:21:36.394000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587325874322280562",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Yeah if it doesn't destroy the flow",
+    "time": "2026-12-29T04:26:19.527000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587343432832262198",
+    "author": "petros741",
+    "author_id": "1341857773218168936",
+    "content": "Worth looking into biome, I've been really liking it",
+    "time": "2026-12-29T05:36:05.802000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1587349842290810940",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I've developed a plan to implement Prettier, detailed in https://github.com/clovercode-org/CloverCode/issues/19. For now, since we have ESLint already installed and I already have a plan for implementing Prettier, I think we can use Prettier. We can consider migrating both Prettier and ESLint to Biome, but as of right now I don't see Prettier/ESLint taking so much time after the initial format in the CI/CD deployment that we would need to use something faster.\n\nAny thoughts from active devs, PR Reviewer, or management? If you guys approve, then I will go ahead and implement.",
+    "time": "2026-12-29T06:01:33.936000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://opengraph.githubassets.com/874027c3fba032ca630a894fa7901f2315bae0751c9564772dbc956925024933/clovercode-org/CloverCode/issues/19"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1587359844631842902",
+    "author": "caedmonszobody",
+    "author_id": "776484491710955550",
+    "content": "Ha, sorry. It's tough to get these concepts across in words sometimes.",
+    "time": "2026-12-29T06:41:18.680000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587359874453479566",
+    "author": "caedmonszobody",
+    "author_id": "776484491710955550",
+    "content": "It looks like you guessed correctly on all of them, though, because everything I mentioned last night seems to be fixed. You guys are on fire, thank you!",
+    "time": "2026-12-29T06:41:25.790000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587413328358277294",
+    "author": "idfir",
+    "author_id": "1002740706068156456",
+    "content": "^",
+    "time": "2026-12-29T10:13:50.194000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587413377398079560",
+    "author": "idfir",
+    "author_id": "1002740706068156456",
+    "content": "<@199198825091563520>",
+    "time": "2026-12-29T10:14:01.886000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "199198825091563520": "samtaclaws"
+    }
+  },
+  {
+    "id": "1587414218020356237",
+    "author": "samtaclaws",
+    "author_id": "199198825091563520",
+    "content": "is it a just a know issue or did it get added?",
+    "time": "2026-12-29T10:17:22.306000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587423676691775570",
+    "author": "idfir",
+    "author_id": "1002740706068156456",
+    "content": "idk its been there since forever",
+    "time": "2026-12-29T10:54:57.429000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
   }
 ]
