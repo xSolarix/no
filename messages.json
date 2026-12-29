@@ -1,10 +1,114 @@
 [
   {
-    "id": "1586941217449578640",
+    "id": "1587299993398804521",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oh right yeah",
+    "time": "2026-12-29T02:43:29.034000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300058133700759",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I’ll do it blind from my phone. I assume your code is legible?",
-    "time": "2026-12-28T02:57:50.182000+00:00",
+    "content": "wait did we never add sort by tag?",
+    "time": "2026-12-29T02:43:44.468000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "958168390650986536": "liamkinnett"
+    }
+  },
+  {
+    "id": "1587300062894235719",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Maybe just that, point is, we shouldn't have to push anything to a repo to turn on the maintenance flag",
+    "time": "2026-12-29T02:43:45.603000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300091922882853",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "How familiar are you with UI guards?",
+    "time": "2026-12-29T02:43:52.524000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300164740063278",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "We can guard all components with maintenance flag having to be set to false",
+    "time": "2026-12-29T02:44:09.885000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300201784148061",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "and auto redirect to a maintenance page",
+    "time": "2026-12-29T02:44:18.717000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300242007531661",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "might not need todo all that though",
+    "time": "2026-12-29T02:44:28.307000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300301243682968",
+    "author": "liamkinnett",
+    "author_id": "958168390650986536",
+    "content": "Hmm I guess you can search for a tag",
+    "time": "2026-12-29T02:44:42.430000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587300320671698965",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Hey Liam!",
+    "time": "2026-12-29T02:44:47.062000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300742602162328",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "these new routes make this website feel like a real website now",
+    "time": "2026-12-29T02:46:27.658000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300828744781917",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Adding those felt really satisfying tbh",
+    "time": "2026-12-29T02:46:48.196000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -12,81 +116,31 @@
     }
   },
   {
-    "id": "1586941282247512115",
+    "id": "1587300862726905898",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Otherwise I am not reading all that",
-    "time": "2026-12-28T02:58:05.631000+00:00",
+    "content": "Although the whole htaccess thing was a freaking pain",
+    "time": "2026-12-29T02:46:56.298000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586941287129678008",
+    "id": "1587300868011720765",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "probably the best feature yet lol",
+    "time": "2026-12-29T02:46:57.558000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587300946424242327",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "lol",
-    "time": "2026-12-28T02:58:06.795000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941307727904769",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "lol it is good trust",
-    "time": "2026-12-28T02:58:11.706000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941337285173270",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "The biggest improvement is the new comment section",
-    "time": "2026-12-28T02:58:18.753000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941363692511414",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "you will like it",
-    "time": "2026-12-28T02:58:25.049000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941390770667640",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "so much cleaner now",
-    "time": "2026-12-28T02:58:31.505000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941505967366247",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yay let me do some CSS in my head",
-    "time": "2026-12-28T02:58:58.970000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586941654319759561",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yes, being blacklisted by google would be a nightmare",
-    "time": "2026-12-28T02:59:34.340000+00:00",
+    "content": "We don't need to guard every component. One guard around the app's routes will do the same thing with much less to maintain.",
+    "time": "2026-12-29T02:47:16.253000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -94,34 +148,178 @@
     }
   },
   {
-    "id": "1586941681532543040",
+    "id": "1587300991819190304",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Or being sued",
-    "time": "2026-12-28T02:59:40.828000+00:00",
+    "content": "Unless I am misreading what you mean",
+    "time": "2026-12-29T02:47:27.076000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586941809660268756",
+    "id": "1587300998219694093",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Yep, facts",
-    "time": "2026-12-28T03:00:11.376000+00:00",
+    "content": "Yeah very good point",
+    "time": "2026-12-29T02:47:28.602000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586942032499318866",
+    "id": "1587301013231108170",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "No you are right",
+    "time": "2026-12-29T02:47:32.181000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301064497963161",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "That will work fine",
+    "time": "2026-12-29T02:47:44.404000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301066888974450",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Cool, I'll get it done",
+    "time": "2026-12-29T02:47:44.974000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301091064680499",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Fire",
+    "time": "2026-12-29T02:47:50.738000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301147348176978",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "~~lowkey the last thing I am doing tonight~~",
+    "time": "2026-12-29T02:48:04.157000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301232815374337",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "the only thing I had on my agenda was the code editor fixes",
+    "time": "2026-12-29T02:48:24.534000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301294840750101",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "so ima take a look at what you got now, and see if there is anything else",
+    "time": "2026-12-29T02:48:39.322000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301388847812790",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "We are getting to the point where we can launch this",
+    "time": "2026-12-29T02:49:01.735000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1587301395072163974",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Not yet",
+    "time": "2026-12-29T02:49:03.219000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301400226959522",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But close",
+    "time": "2026-12-29T02:49:04.448000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301475686813779",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I would look for stuff that needs to be polished. I cringe at bad CSS more than I should be doing on the site still",
+    "time": "2026-12-29T02:49:22.439000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301514895167591",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "The comment section was a huge improvement",
+    "time": "2026-12-29T02:49:31.787000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301564953919490",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But there are always more things",
+    "time": "2026-12-29T02:49:43.722000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301567156064269",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "totally agree",
+    "time": "2026-12-29T02:49:44.247000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587301585883631657",
     "author": "iss6015",
     "author_id": "322803239563296768",
     "content": "",
-    "time": "2026-12-28T03:01:04.505000+00:00",
+    "time": "2026-12-29T02:49:48.712000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1586942032449110016/image.png?ex=6b33cb30&is=6b3279b0&hm=65f2114118f7ba1f114822372eae3784a879c617466b9e9bdea0d27b88314dcc&",
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587301585443102820/image.png?ex=6b34714c&is=6b331fcc&hm=f91513112e5d575ed9543de8e99d70448c92e689fe384f4fa2e41cfc5878afd7&",
         "filename": "image.png",
         "content_type": "image/png"
       }
@@ -130,177 +328,121 @@
     "mentions": {}
   },
   {
-    "id": "1586942112962711634",
+    "id": "1587301599884345375",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "<@1455645686216396843>",
-    "time": "2026-12-28T03:01:23.689000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586942294630596679",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Wayyy better that needed to be fixed",
-    "time": "2026-12-28T03:02:07.002000+00:00",
+    "content": "arcade acts up a lot",
+    "time": "2026-12-29T02:49:52.050000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586942322443288628",
+    "id": "1587301614124007507",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Thx for doing it",
-    "time": "2026-12-28T03:02:13.633000+00:00",
+    "content": "Not that though 🤮",
+    "time": "2026-12-29T02:49:55.445000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586942518354772122",
+    "id": "1587301636886368460",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It looks bad",
+    "time": "2026-12-29T02:50:00.872000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301655928504381",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "The blue color",
+    "time": "2026-12-29T02:50:05.412000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587301676597907679",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "I also fixed some little nuances, like if someone asked a question instead of a comment, and you clicked from the notifs, it wouldn't auto switch tabs and scroll to the question like it does for comments",
-    "time": "2026-12-28T03:03:00.342000+00:00",
+    "content": "lol",
+    "time": "2026-12-29T02:50:10.340000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586942612705648700",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "And clicking reply auto does the @ for you",
-    "time": "2026-12-28T03:03:22.837000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586943024251019488",
+    "id": "1587301679605485630",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "good night guys gotta go",
-    "time": "2026-12-28T03:05:00.957000+00:00",
+    "content": "Why did I add that?",
+    "time": "2026-12-29T02:50:11.057000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586943031779659809",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "don't quote me on this but i think it's a much bigger issue if you know that people are using copyrighted stuff and aren't doing anything\nif you didn't know then it's still bad but it's less bad\nalso i have no idea how much copyrighted stuff people were putting up on ka but i'm sure there was some of it\n-# again, no system will ever be perfect and you kinda have to roll with it",
-    "time": "2026-12-28T03:05:02.752000+00:00",
+    "id": "1587301703949099184",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I must have been high",
+    "time": "2026-12-29T02:50:16.861000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586945194207482109",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "nooooooo my 1 line pr",
-    "time": "2026-12-28T03:13:38.315000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger"
-    }
-  },
-  {
-    "id": "1586946409565917256",
-    "author": "xSolarix",
-    "author_id": "1583957328133095586",
-    "content": "what happened? yall are talking about orion and stuff",
-    "time": "2026-12-28T03:18:28.079000+00:00",
+    "id": "1587301742574575701",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "it doesn't look all that bad lol",
+    "time": "2026-12-29T02:50:26.070000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586946517187559465",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "copyrights I think. not sure",
-    "time": "2026-12-28T03:18:53.738000+00:00",
+    "id": "1587301766456807436",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "but yeah could use some work",
+    "time": "2026-12-29T02:50:31.764000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586946754312671286",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "specifically whether i can ignore copyright if i go ask the artist directly",
-    "time": "2026-12-28T03:19:50.273000+00:00",
+    "id": "1587301807544074364",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "do I have db access now?",
+    "time": "2026-12-29T02:50:41.560000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586946825510977547",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "this isn't my territory",
-    "time": "2026-12-28T03:20:07.248000+00:00",
+    "id": "1587301818583752935",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "~~I made the frontend in like 15 minutes~~",
+    "time": "2026-12-29T02:50:44.192000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586946853096652992",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "i'm aware",
-    "time": "2026-12-28T03:20:13.825000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586946870523994126",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I just straight up used Nintendo audio in my games",
-    "time": "2026-12-28T03:20:17.980000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586947068914827276",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "though I'm not too sure about how much this matters on a small-scale site. sure didn't matter on KA",
-    "time": "2026-12-28T03:21:05.280000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586973893577543792",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I can script a copy right check",
-    "time": "2026-12-28T05:07:40.778000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "499244799518441473": "justasidequestnpc"
-    }
-  },
-  {
-    "id": "1586975890926084148",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "<@322803239563296768> I can't collapse replies that I open through a notification",
-    "time": "2026-12-28T05:15:36.983000+00:00",
+    "id": "1587301843762020405",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "You never sent me a email 😭",
+    "time": "2026-12-29T02:50:50.195000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -308,229 +450,83 @@
     }
   },
   {
-    "id": "1586976139291795578",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "And the thumbnail capture is missing the audio helpers so the thumbnail version of the program crashes before a thumbnail can be taken so the thumbnails are coming out blank",
-    "time": "2026-12-28T05:16:36.198000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586976399418196136",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Just needs the same helpers that the preview has",
-    "time": "2026-12-28T05:17:38.217000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586980430798655509",
+    "id": "1587301873453371580",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Fixing right now",
-    "time": "2026-12-28T05:33:39.373000+00:00",
+    "content": "Oh shoot",
+    "time": "2026-12-29T02:50:57.274000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586980447894638637",
+    "id": "1587303198912282768",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Then heading to bed",
-    "time": "2026-12-28T05:33:43.449000+00:00",
-    "attachments": [],
+    "content": "can we close out these stale pr's?",
+    "time": "2026-12-29T02:56:13.288000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587303198543052831/image.png?ex=6b3472cd&is=6b33214d&hm=f9e0650bd7184be46af3ab3681f3f98718233e01f6e494742ca733c65cc72cf4&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1586980587699183718",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Coo",
-    "time": "2026-12-28T05:34:16.781000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586980612986773545",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Ill get it merged",
-    "time": "2026-12-28T05:34:22.810000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586982535181893775",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "https://github.com/clovercode-org/CloverCode/pull/326",
-    "time": "2026-12-28T05:42:01.097000+00:00",
+    "id": "1587305371486257207",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah I can",
+    "time": "2026-12-29T03:04:51.270000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "378359558806044683": ".theginger"
+      "322803239563296768": "iss6015"
     }
   },
   {
-    "id": "1586983438865539144",
+    "id": "1587305399537635451",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "They are both technically valid",
+    "time": "2026-12-29T03:04:57.958000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587305408811368521",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But yeah",
+    "time": "2026-12-29T03:05:00.169000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587305886685077505",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "well Python editor is a draft so maybe leave that",
+    "time": "2026-12-29T03:06:54.103000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587306410386137230",
     "author": "jakekirby_31298",
     "author_id": "1379493237458206911",
-    "content": "NOoOoOOOOO Shostakovich",
-    "time": "2026-12-28T05:45:36.552000+00:00",
+    "content": "Ah one of the few features I implemented. I didnt add the searching though, someone else did, but I think you just type the tag in the searchbar. Maybe at some point it would he fruitful to add a dropdown. Bearkirb at one poont mentioned he wanted to implement more advanced searching where you could use or and not xor etc.",
+    "time": "2026-12-29T03:08:58.963000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1586983627927851029",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "On ot",
-    "time": "2026-12-28T05:46:21.628000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1586983633116340347",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "It",
-    "time": "2026-12-28T05:46:22.865000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1586984504688517183",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Merged",
-    "time": "2026-12-28T05:49:50.664000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587128804499914874",
-    "author": "duke_11425",
-    "author_id": "1351343631050735706",
-    "content": "It appears when you hover over someone's name it shows the incorrect amount of subscribers",
-    "time": "2026-12-28T15:23:14.420000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587138120409677937",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Thanks",
-    "time": "2026-12-28T16:00:15.506000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587141848353476720",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "https://github.com/clovercode-org/CloverCode/pull/327",
-    "time": "2026-12-28T16:15:04.317000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://opengraph.githubassets.com/49e524769ee5e423485f18c0af1bd64c5f110930ad92f91420a5490913fe9261/clovercode-org/CloverCode/pull/327"
-    ],
-    "mentions": {}
-  },
-  {
-    "id": "1587141857320898611",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Fixed",
-    "time": "2026-12-28T16:15:06.455000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587156931334639797",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I would approve if I had permission 😭",
-    "time": "2026-12-28T17:15:00.380000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger"
-    }
-  },
-  {
-    "id": "1587156961722630209",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "<@&1583634545734062281>",
-    "time": "2026-12-28T17:15:07.625000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587157132783132745",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Already did it",
-    "time": "2026-12-28T17:15:48.409000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587157538007158845",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "bro has management but not pr review lol",
-    "time": "2026-12-28T17:17:25.022000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587194488844066831",
-    "author": "justasidequestnpc",
-    "author_id": "499244799518441473",
-    "content": "ok i couldn't add a gamepad library because every graphics library has a different renderer class and i couldn't figure out how to deal with that\ni did add one for a seeded random number generator though",
-    "time": "2026-12-28T19:44:14.788000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587209447468568647",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@322803239563296768> Your game reminds me of the one game where you break glass with like white marbles or smth. idk what it is called just remember it from years ago",
-    "time": "2026-12-28T20:43:41.202000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
+      "958168390650986536": "liamkinnett"
     }
   }
 ]
