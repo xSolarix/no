@@ -1,118 +1,112 @@
 [
   {
-    "id": "1587667187710034041",
+    "id": "1587888220975403079",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "tis a joke on your behalf",
-    "time": "2026-12-30T03:02:34.980000+00:00",
+    "content": "~~which was a pain to work out~~",
+    "time": "2026-12-30T17:40:53.417000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587888253854552254",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It installs when you run a C++ program",
+    "time": "2026-12-30T17:41:01.256000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587888307956617277",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "On the plus side this is like the best ever online editor for C++",
+    "time": "2026-12-30T17:41:14.155000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587888322682814555",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "meanwhile I only have ~700 not great\ntime to grind after CoC + collab TBFCS",
+    "time": "2026-12-30T17:41:17.666000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587888385245323335",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "cool!\nwow I need to test it out then! :)",
+    "time": "2026-12-30T17:41:32.582000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1587667195931004929",
+    "id": "1587888441759371347",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I'll stop now",
-    "time": "2026-12-30T03:02:36.940000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667239476269267",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I am adding C++ as we speak",
-    "time": "2026-12-30T03:02:47.322000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667265481081016",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "wait merge my pr",
-    "time": "2026-12-30T03:02:53.522000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667276667289611",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "pretty please",
-    "time": "2026-12-30T03:02:56.189000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667282912485397",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Well not as, more like in between words",
-    "time": "2026-12-30T03:02:57.678000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667294639755286",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "only 96 changes",
-    "time": "2026-12-30T03:03:00.474000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667307004436492",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I shouldn't affect it",
-    "time": "2026-12-30T03:03:03.422000+00:00",
+    "content": "Yeah I am excited",
+    "time": "2026-12-30T17:41:46.056000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1497621722952630402": "bristlefrost_97"
     }
   },
   {
-    "id": "1587667367964704992",
+    "id": "1587889184788582626",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "<@762050459510636554> Merge Isaacs PR before he goes insane",
-    "time": "2026-12-30T03:03:17.956000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1587667444191993989",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "https://klipy.com/gifs/peter-griffin-peter-zwq",
-    "time": "2026-12-30T03:03:36.130000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://static.klipy.com/ii/935d7ab9d8c6202580a668421940ec81/bd/3d/c4i8RaRi.webp"
+    "content": "<@1497621722952630402> I removed repomix",
+    "time": "2026-12-30T17:44:43.208000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587889184390119536/image.png?ex=6b36948b&is=6b35430b&hm=53adab04ceb7e1a1cb0c04ca17af8ac5fcd7e9a8c3c8f3906215345a3a59d607&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
     ],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1587889254082682913",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Better way of doing it",
+    "time": "2026-12-30T17:44:59.729000+00:00",
+    "attachments": [],
+    "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587667554640470270",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "wait that is fire",
-    "time": "2026-12-30T03:04:02.463000+00:00",
+    "id": "1587889290174537883",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Repomix is unnecessary",
+    "time": "2026-12-30T17:45:08.334000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587889480520437994",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "nice :)\nnow no longer 80k lines...",
+    "time": "2026-12-30T17:45:53.716000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -120,115 +114,43 @@
     }
   },
   {
-    "id": "1587667604032721072",
+    "id": "1587889635328135219",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "yeah and maybe if I speed run it like a fool",
-    "time": "2026-12-30T03:04:14.239000+00:00",
+    "content": "so sad 😭",
+    "time": "2026-12-30T17:46:30.625000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "322803239563296768": "iss6015"
+      "1497621722952630402": "bristlefrost_97"
     }
   },
   {
-    "id": "1587667611297255570",
+    "id": "1587889688432353434",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I will have",
-    "time": "2026-12-30T03:04:15.971000+00:00",
+    "content": "But I merged it myself cuz no one is online",
+    "time": "2026-12-30T17:46:43.286000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587667626929299648",
+    "id": "1587889721231675393",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Python done also",
-    "time": "2026-12-30T03:04:19.698000+00:00",
+    "content": "So it is going to hit the domain soon",
+    "time": "2026-12-30T17:46:51.106000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587667672034967805",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "fireeee",
-    "time": "2026-12-30T03:04:30.452000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667688753467505",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Because someone half did it",
-    "time": "2026-12-30T03:04:34.438000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667870505246886",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "wait some feedback. I lowkey don't like the thumbs up, they feel weird but maybe that is just me",
-    "time": "2026-12-30T03:05:17.771000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587667929502322831",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I think an up arrow would be more appropriate",
-    "time": "2026-12-30T03:05:31.837000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667939048423507",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "oh fr? i quite like em",
-    "time": "2026-12-30T03:05:34.113000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667958749208578",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Ah, okay",
-    "time": "2026-12-30T03:05:38.810000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587667977040306237",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "idk maybe just me then",
-    "time": "2026-12-30T03:05:43.171000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668007876956223",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "i did that originally, too close to derek and kevin",
-    "time": "2026-12-30T03:05:50.523000+00:00",
+    "id": "1587889726285942855",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "i'm online >:(",
+    "time": "2026-12-30T17:46:52.311000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -236,177 +158,197 @@
     }
   },
   {
-    "id": "1587668058724376579",
+    "id": "1587889747278438684",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I mean the subscribers thing was already pushing it",
-    "time": "2026-12-30T03:06:02.646000+00:00",
+    "content": "you can't merge 😭",
+    "time": "2026-12-30T17:46:57.316000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587668065712209956",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "wanted to be different",
-    "time": "2026-12-30T03:06:04.312000+00:00",
+    "id": "1587889755344076821",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "lol cool going to watch for it",
+    "time": "2026-12-30T17:46:59.239000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587668072804651070",
+    "id": "1587889777368240502",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "ik lol :)",
+    "time": "2026-12-30T17:47:04.490000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587891211115700462",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "I can see the underline your admin tag when I hover (only on the hl tho not on prof)",
+    "time": "2026-12-30T17:52:46.322000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587891324420493574",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Might as well do the arrow",
-    "time": "2026-12-30T03:06:06.003000+00:00",
+    "content": "huh wdym",
+    "time": "2026-12-30T17:53:13.336000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
   },
   {
-    "id": "1587668120410128496",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "want me to add that in real quick then?",
-    "time": "2026-12-30T03:06:17.353000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668134456729701",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I can switch to arrow",
-    "time": "2026-12-30T03:06:20.702000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668142489079828",
+    "id": "1587891338790174842",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Its okay I'm biased my name is Arrow",
-    "time": "2026-12-30T03:06:22.617000+00:00",
+    "content": "Wait can you screenshot",
+    "time": "2026-12-30T17:53:16.762000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587668173786710069",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "lol",
-    "time": "2026-12-30T03:06:30.079000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668190085775402",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "so should i switch?",
-    "time": "2026-12-30T03:06:33.965000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668216975728671",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "idk make a poll comparing the two",
-    "time": "2026-12-30T03:06:40.376000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668237070368940",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Or I can make one",
-    "time": "2026-12-30T03:06:45.167000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668261804314635",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "bet",
-    "time": "2026-12-30T03:06:51.064000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668265503559721",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Just give me two screenshots",
-    "time": "2026-12-30T03:06:51.946000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668283287543952",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Of each",
-    "time": "2026-12-30T03:06:56.186000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668344264331438",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
+    "id": "1587891521951236159",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
     "content": "",
-    "time": "2026-12-30T03:07:10.724000+00:00",
+    "time": "2026-12-30T17:54:00.431000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587668344218329209/image.png?ex=6b35c6de&is=6b34755e&hm=86eaa2be7bab092b043982e5f7c8af37ebb10f60db7dd660cf5e01841ab41f7c&",
-        "filename": "image.png",
-        "content_type": "image/webp"
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587891521686999215/20261230-1753-41.2162716.mp4?ex=6b3696b8&is=6b354538&hm=d3c0b86581eb496c1fc3aa8549a0fbce0673ad07ae595715fb8d57e04babe602&",
+        "filename": "20261230-1753-41.2162716.mp4",
+        "content_type": "video/mp4"
       }
     ],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587668627849609321",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "you know what would be fun? being able to react to comments with clover emojis",
-    "time": "2026-12-30T03:08:18.336000+00:00",
+    "id": "1587891684488777790",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "that is annoying",
+    "time": "2026-12-30T17:54:39.183000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587668699362500846",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "not just the thumbs up",
-    "time": "2026-12-30T03:08:35.386000+00:00",
+    "id": "1587892107350245568",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "",
+    "time": "2026-12-30T17:56:20.001000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587892107039739934/20261230-1755-55.3411014.mp4?ex=6b369743&is=6b3545c3&hm=f3f57077db281265067a81e9b3a7dc8da35fa2079e131c7b250214dbd33eba1f&",
+        "filename": "20261230-1755-55.3411014.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587892117362180201",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "rip",
+    "time": "2026-12-30T17:56:22.388000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1587668750407172097",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "yeah they feel weird",
-    "time": "2026-12-30T03:08:47.556000+00:00",
+    "id": "1587892172500377712",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "😭",
+    "time": "2026-12-30T17:56:35.534000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587893230047994018",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "First wasm program! https://clovercode.org/project/cb88b54c-d054-478d-bc7f-c50f9ad26fba",
+    "time": "2026-12-30T18:00:47.673000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894070225670399",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@322803239563296768> Why is this the case?",
+    "time": "2026-12-30T18:04:07.987000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587894069739266179/image.png?ex=6b369917&is=6b354797&hm=a8f12cffa0bdccb34246307aaa930153c047e6ff7d3da267ff320729ed62a54d&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1587894121052250213",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Later people it allows unsubscribe",
+    "time": "2026-12-30T18:04:20.105000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894147581477077",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Oh wait because the database added support nvm",
+    "time": "2026-12-30T18:04:26.430000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894177579139254",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "But the CSS looks terrible for this 😭",
+    "time": "2026-12-30T18:04:33.582000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894239621030084",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Wait what is fullscreen supposed to do?  I mean it does the exact same thing as pjs",
+    "time": "2026-12-30T18:04:48.374000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -414,124 +356,223 @@
     }
   },
   {
-    "id": "1587668855789199423",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "yay someone who understands me",
-    "time": "2026-12-30T03:09:12.681000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587668888902963405",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "okay i say no poll and we just use arrow then",
-    "time": "2026-12-30T03:09:20.576000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587669277278994493",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "holy cooking",
-    "time": "2026-12-30T03:10:53.172000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587669277207429212/image.png?ex=6b35c7bd&is=6b34763d&hm=b4551cf62e1893deccf6cb8c0f548035c7809c0d94fc39db896c97cbb5ac9735&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587669286120591426",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "yeah way better",
-    "time": "2026-12-30T03:10:55.280000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587669415221006337",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "okay I pushed the arrow fix to my pr",
-    "time": "2026-12-30T03:11:26.060000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587677835093606402",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I had to abruptly leave so C++ is only half done. I have the compilier and webworker done but the rest will have to wait",
-    "time": "2026-12-30T03:44:53.514000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587677870518702121",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@1256466831825174625> Go ahead",
-    "time": "2026-12-30T03:45:01.960000+00:00",
+    "id": "1587894326644441262",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "ppl that subbed before you could see the subs i think...?",
+    "time": "2026-12-30T18:05:09.122000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1256466831825174625": "ezl_ce"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1587677918912319501",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "On it",
-    "time": "2026-12-30T03:45:13.498000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587678025644904489",
+    "id": "1587894394521124995",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "<@&1583634545734062281> No more merges until codeengineer is done",
-    "time": "2026-12-30T03:45:38.945000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587679297127055443",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "great progress today yall, signing off, have a good night",
-    "time": "2026-12-30T03:50:42.090000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587700720201633844",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "<@762050459510636554> or <@729409451060101180> ready for PR Review\nhttps://github.com/clovercode-org/CloverCode/pull/346",
-    "time": "2026-12-30T05:15:49.749000+00:00",
+    "content": "probably",
+    "time": "2026-12-30T18:05:25.305000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "762050459510636554": "omnix7_______",
-      "729409451060101180": "debugranger"
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1587894439014305912",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "scale up?",
+    "time": "2026-12-30T18:05:35.913000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587894438246486017/image.png?ex=6b36996f&is=6b3547ef&hm=87d6d90a649e8a00200eeca4a6247c01d135c836afb64b5fb66487320efa2cab&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "1153822750243291196": "theoculator_78152"
+    }
+  },
+  {
+    "id": "1587894462112203025",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "It does, I thought we had that working?",
+    "time": "2026-12-30T18:05:41.420000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894541338415234",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "",
+    "time": "2026-12-30T18:06:00.309000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894659596820563",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Doesn't do that for me with anything but html",
+    "time": "2026-12-30T18:06:28.504000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587894786948469038",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Everything just does what your screenshot shows",
+    "time": "2026-12-30T18:06:58.867000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894788571664638",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah I didn't add it either because headache",
+    "time": "2026-12-30T18:06:59.254000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1153822750243291196": "theoculator_78152"
+    }
+  },
+  {
+    "id": "1587894809958293645",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Yeah",
+    "time": "2026-12-30T18:07:04.353000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894860315369668",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Ok good to know",
+    "time": "2026-12-30T18:07:16.359000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894888941355181",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I mean like should we add it?",
+    "time": "2026-12-30T18:07:23.184000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587894908268712010",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "storage was moved. that's something that needs fixed",
+    "time": "2026-12-30T18:07:27.792000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1587894965143339199",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "The old subscribes are stored somewhere else than the new ones",
+    "time": "2026-12-30T18:07:41.352000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587895069929644042",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "I would say yes, but in css only and disable image-smoothing (Or the css eq cause I don't remember it) cause it would look nasty",
+    "time": "2026-12-30T18:08:06.335000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587895139387572326",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "as well as all the old programs. they just have a redirect",
+    "time": "2026-12-30T18:08:22.895000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587895147067216043",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I just left the option out",
+    "time": "2026-12-30T18:08:24.726000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587895165052264510",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Yeah it doesn’t show my bio when hovering anymore lol",
+    "time": "2026-12-30T18:08:29.014000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587895244341387345",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "like if the support isn't there just remove the button from that specific editor",
+    "time": "2026-12-30T18:08:47.918000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587895243569627178/image.png?ex=6b369a2f&is=6b3548af&hm=1a58045e6433a13d7b67f3850fc6799d12e70e5f48fd8028992de6b8e97fff0b&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "1153822750243291196": "theoculator_78152"
+    }
+  },
+  {
+    "id": "1587895382363341031",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Will do",
+    "time": "2026-12-30T18:09:20.825000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
     }
   }
 ]
