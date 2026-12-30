@@ -1,301 +1,5 @@
 [
   {
-    "id": "1587301679605485630",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Why did I add that?",
-    "time": "2026-12-29T02:50:11.057000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301703949099184",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I must have been high",
-    "time": "2026-12-29T02:50:16.861000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301742574575701",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "it doesn't look all that bad lol",
-    "time": "2026-12-29T02:50:26.070000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301766456807436",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "but yeah could use some work",
-    "time": "2026-12-29T02:50:31.764000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301807544074364",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "do I have db access now?",
-    "time": "2026-12-29T02:50:41.560000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301818583752935",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "~~I made the frontend in like 15 minutes~~",
-    "time": "2026-12-29T02:50:44.192000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587301843762020405",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "You never sent me a email 😭",
-    "time": "2026-12-29T02:50:50.195000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587301873453371580",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Oh shoot",
-    "time": "2026-12-29T02:50:57.274000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587303198912282768",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "can we close out these stale pr's?",
-    "time": "2026-12-29T02:56:13.288000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587303198543052831/image.png?ex=6b351b8d&is=6b33ca0d&hm=287fd91bade8980aff225908588e2a6d18917427b4eccd8bc01b92ceb2999e9d&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587305371486257207",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yeah I can",
-    "time": "2026-12-29T03:04:51.270000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587305399537635451",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "They are both technically valid",
-    "time": "2026-12-29T03:04:57.958000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587305408811368521",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But yeah",
-    "time": "2026-12-29T03:05:00.169000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587305886685077505",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "well Python editor is a draft so maybe leave that",
-    "time": "2026-12-29T03:06:54.103000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587306410386137230",
-    "author": "jakekirby_31298",
-    "author_id": "1379493237458206911",
-    "content": "Ah one of the few features I implemented. I didnt add the searching though, someone else did, but I think you just type the tag in the searchbar. Maybe at some point it would he fruitful to add a dropdown. Bearkirb at one poont mentioned he wanted to implement more advanced searching where you could use or and not xor etc.",
-    "time": "2026-12-29T03:08:58.963000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "958168390650986536": "liamkinnett"
-    }
-  },
-  {
-    "id": "1587308573141246003",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@322803239563296768> I have the status page ready but had to leave my laptop before pushing",
-    "time": "2026-12-29T03:17:34.604000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1587308650580680879",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Just so you don’t make one unnecessarily",
-    "time": "2026-12-29T03:17:53.067000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587308836711047259",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "perfect",
-    "time": "2026-12-29T03:18:37.444000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587310706456526859",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "Any (preferably smaller, but big ones are fine too if desired) issues I can work on?",
-    "time": "2026-12-29T03:26:03.226000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587310803474845717",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "I have a bit of time and brain space and need a break from studying JavaScript all day",
-    "time": "2026-12-29T03:26:26.357000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587311551386222735",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I dislike the way new projects are made but maybe that is just me. Like as we add more languages this will become a problem",
-    "time": "2026-12-29T03:29:24.673000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587311551029715154/image.png?ex=6b352354&is=6b33d1d4&hm=f1272e6f0dde6afee3ca1b442b42e7f105ef727541f98af3fca26a875f954336&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {
-      "1256466831825174625": "ezl_ce"
-    }
-  },
-  {
-    "id": "1587311597175439404",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "So maybe a drop down and a blank for the title?",
-    "time": "2026-12-29T03:29:35.590000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587311602389098558",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Idk",
-    "time": "2026-12-29T03:29:36.833000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587311672148893807",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "And it shouldn't float in the random spot it currently does",
-    "time": "2026-12-29T03:29:53.465000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587311675235893382",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "Oki. Also I'll take a look at some older issues and see if I can resolve them",
-    "time": "2026-12-29T03:29:54.201000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1587311707443822594",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yeah do that",
-    "time": "2026-12-29T03:30:01.880000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1256466831825174625": "ezl_ce"
-    }
-  },
-  {
-    "id": "1587311816264908801",
-    "author": "ezl_ce",
-    "author_id": "1256466831825174625",
-    "content": "I totally want to write a Lisp interpreter for the fun of it lol\nBut real issues first",
-    "time": "2026-12-29T03:30:27.825000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1587311924755038255",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "We should add C++",
-    "time": "2026-12-29T03:30:53.691000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1587311941406298170",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
@@ -540,6 +244,292 @@
     "embeds": [],
     "mentions": {
       "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1587571237553705083",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "<@1455645686216396843> the next 3 days will be on and off for me, will be having a lot of family over. a lot.",
+    "time": "2026-12-29T20:41:18.680000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587571704446587086",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "guyz can you review my pull request",
+    "time": "2026-12-29T20:43:09.996000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587571783547224085",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "#",
+    "time": "2026-12-29T20:43:28.855000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587571847220953253",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "##",
+    "time": "2026-12-29T20:43:44.036000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587571864765595711",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "the PR #",
+    "time": "2026-12-29T20:43:48.219000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587571877885247723",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "ykw whatever",
+    "time": "2026-12-29T20:43:51.347000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587571889117860003",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "335 I think",
+    "time": "2026-12-29T20:43:54.025000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587572271441252595",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "yay?",
+    "time": "2026-12-29T20:45:25.178000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587572400906838167",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "what",
+    "time": "2026-12-29T20:45:56.045000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587572409148510344",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I approved",
+    "time": "2026-12-29T20:45:58.010000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587572423329583258",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "it only changed one file",
+    "time": "2026-12-29T20:46:01.391000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587572425871065263",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "so",
+    "time": "2026-12-29T20:46:01.997000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587572506812883136",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "ok",
+    "time": "2026-12-29T20:46:21.295000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587586327182839893",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I’ll handle those as well in my PR",
+    "time": "2026-12-29T21:41:16.328000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1341857773218168936": "petros741"
+    }
+  },
+  {
+    "id": "1587586443209871360",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "This reformat will touch the nearly whole codebase. Therefore I want to implement it when people have just merged in a major PR so that others don’t have any code conflicts.",
+    "time": "2026-12-29T21:41:43.991000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587586907683164253",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "So my plan is to wait for the next major PR and then add the format changes in in one quick swoop <@1455645686216396843>",
+    "time": "2026-12-29T21:43:34.730000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1587587066047496344",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Sounds great!",
+    "time": "2026-12-29T21:44:12.487000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1256466831825174625": "ezl_ce"
+    }
+  },
+  {
+    "id": "1587587431970898115",
+    "author": "ezl_ce",
+    "author_id": "1256466831825174625",
+    "content": "I’ll keep an eye out then\nMeanwhile I’m going to go back to studying my discrete math",
+    "time": "2026-12-29T21:45:39.730000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587605535744852143",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I am going to update hot list to show rows of 5 instead of 4",
+    "time": "2026-12-29T22:57:36.006000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587605646826537185",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "yay!",
+    "time": "2026-12-29T22:58:02.490000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587605868697096317",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "didn't know I had to merge it using the button",
+    "time": "2026-12-29T22:58:55.388000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587620808061223147",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "new design",
+    "time": "2026-12-29T23:58:17.210000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1587620808157827214/image.png?ex=6b359a99&is=6b344919&hm=7211639cfc877a9f0a1bf8af1755c5c1b5b7312bed857b24fe081f6aac8ab0b6&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587621062517067777",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "the biggest change is getting rid of those nasty white gaps for long / wide thumbnails",
+    "time": "2026-12-29T23:59:17.877000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587621250124087297",
+    "author": "duke_11425",
+    "author_id": "1351343631050735706",
+    "content": "Is there a setting to stop programs/webpages from restarting every single time you update it?",
+    "time": "2026-12-30T00:00:02.606000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587621460770291804",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "no but I have changes where making changes like that doesn't exhaust the browser",
+    "time": "2026-12-30T00:00:52.828000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587621482937323734",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "in my pr",
+    "time": "2026-12-30T00:00:58.113000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1587621666517950626",
+    "author": "duke_11425",
+    "author_id": "1351343631050735706",
+    "content": "its exhausting my eyes, cause every time I type a letter it flashes white...",
+    "time": "2026-12-30T00:01:41.882000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
     }
   }
 ]
