@@ -1,522 +1,532 @@
 [
   {
-    "id": "1588000354186961089",
+    "id": "1588026633179365469",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Because it should only show your files, with no conflicts and no .env.local",
-    "time": "2026-12-31T01:06:28.058000+00:00",
+    "content": "But ain't nobody merging that 😭",
+    "time": "2026-12-31T02:50:53.458000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588000413066723392",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yeah sure go ahead",
-    "time": "2026-12-31T01:06:42.096000+00:00",
+    "id": "1588026662182985751",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "ofc not",
+    "time": "2026-12-31T02:51:00.373000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1162957555941785620": "thatlemongamer"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1588000436693106893",
+    "id": "1588026676670107721",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "it was just a testing thing",
+    "time": "2026-12-31T02:51:03.827000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026678393966603",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "1. What is the -c flag for?\n2. What is the --squash flag for",
-    "time": "2026-12-31T01:06:47.729000+00:00",
+    "content": "my next pr deletes main",
+    "time": "2026-12-31T02:51:04.238000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588000488987693249",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "c means create",
-    "time": "2026-12-31T01:07:00.197000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588000575214063667",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "squash takes all the changes from moderation and  combines them into one set of staged changes",
-    "time": "2026-12-31T01:07:20.755000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588000608043143359",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Paste the result",
-    "time": "2026-12-31T01:07:28.582000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588000627580084517",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "(screenshot actually)",
-    "time": "2026-12-31T01:07:33.240000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588000659259654327",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Need to make sure that did the right thing",
-    "time": "2026-12-31T01:07:40.793000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588000863601827851",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "_*Anxiously waiting*_",
-    "time": "2026-12-31T01:08:29.512000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588000873068634144",
+    "id": "1588026682806370477",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "",
-    "time": "2026-12-31T01:08:31.769000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588000872925765632/image.png?ex=6b36fc8f&is=6b35ab0f&hm=abcb4342b40c82d37c1a3475f84b9c714f50c6f0f3450fa7ca82b3556a2a562c&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
+    "content": "merge?",
+    "time": "2026-12-31T02:51:05.290000+00:00",
+    "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588000937815838831",
+    "id": "1588026765169791038",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Lemon",
+    "time": "2026-12-31T02:51:24.927000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026772119883867",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Not funny",
+    "time": "2026-12-31T02:51:26.584000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026804416028743",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "",
-    "time": "2026-12-31T01:08:47.206000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588000937547399340/image.png?ex=6b36fc9f&is=6b35ab1f&hm=9f1745e385bc5f1bc124bc5a6a7464c4fcc40163eb48f991180ba7eeb3e740ed&",
-        "filename": "image.png",
-        "content_type": "image/webp"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001041255890985",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Can you check that",
-    "time": "2026-12-31T01:09:11.868000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001060247699497",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "vite config",
-    "time": "2026-12-31T01:09:16.396000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001066895671337",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "is listed",
-    "time": "2026-12-31T01:09:17.981000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001078056722495",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "`grep -n -B3 -A3 \"8000\" vite.config.js`",
-    "time": "2026-12-31T01:09:20.642000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001103537119265",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I don't see it",
-    "time": "2026-12-31T01:09:26.717000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001192649298247",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@1162957555941785620>",
-    "time": "2026-12-31T01:09:47.963000+00:00",
+    "content": "WHAT",
+    "time": "2026-12-31T02:51:34.284000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1162957555941785620": "thatlemongamer"
+      "771794967776854057": "1day6bananas"
     }
   },
   {
-    "id": "1588001198307414038",
+    "id": "1588026811923693629",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "why not funny",
+    "time": "2026-12-31T02:51:36.074000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "771794967776854057": "1day6bananas"
+    }
+  },
+  {
+    "id": "1588026820723216485",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "thx for closing",
+    "time": "2026-12-31T02:51:38.172000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026828365496413",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "its there",
-    "time": "2026-12-31T01:09:49.312000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001205089738853",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "it was cut off",
-    "time": "2026-12-31T01:09:50.929000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001221241741424",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Ah, okay lol",
-    "time": "2026-12-31T01:09:54.780000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001234168844430",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "BRO LET ME RUN THE COMMANDS YOU GIVE ME 😭",
-    "time": "2026-12-31T01:09:57.862000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001319128408207",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Okay then try to commit:\n```\ngit commit -m \"Add content filtering\"\ngit push -u origin moderation-clean\n```",
-    "time": "2026-12-31T01:10:18.118000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001370458300540",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "what is -u i forgot 😭",
-    "time": "2026-12-31T01:10:30.356000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001425021993113",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "It is short for",
-    "time": "2026-12-31T01:10:43.365000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001438523465790",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "set-upstream",
-    "time": "2026-12-31T01:10:46.584000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001475513295021",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "well --set-upstream technically",
-    "time": "2026-12-31T01:10:55.403000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001547713904703",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "It pushes the branch and remembers where you pushed it",
-    "time": "2026-12-31T01:11:12.617000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001595138777169",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "So the next time you are on that branch you can just git push",
-    "time": "2026-12-31T01:11:23.924000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001620556517448",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Or git pull",
-    "time": "2026-12-31T01:11:29.984000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001630085849333",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "ok done",
-    "time": "2026-12-31T01:11:32.256000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001650251927765",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "You only need to -u once per branch",
-    "time": "2026-12-31T01:11:37.064000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001676328173631",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "thanks!",
-    "time": "2026-12-31T01:11:43.281000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001711690358865",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Try publishing?",
-    "time": "2026-12-31T01:11:51.712000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001735618732246",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Lets see if we can't get this merged",
-    "time": "2026-12-31T01:11:57.417000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001754820116532",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "how do I publish? /j",
-    "time": "2026-12-31T01:12:01.995000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588001821379793048",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
     "content": "😭",
-    "time": "2026-12-31T01:12:17.864000+00:00",
+    "time": "2026-12-31T02:51:39.994000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588001845907824814",
+    "id": "1588026835185434786",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "do you not understand searcmas",
+    "time": "2026-12-31T02:51:41.620000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026848032587878",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "*sarcasm",
+    "time": "2026-12-31T02:51:44.683000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026886460674251",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I was about to write an essay",
-    "time": "2026-12-31T01:12:23.712000+00:00",
+    "content": "I was about to say \"you idiot\" and publicly shame you for TRYING TO DELETE MAIN",
+    "time": "2026-12-31T02:51:53.845000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588001941173313638",
+    "id": "1588026898103926855",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "1",
+    "time": "2026-12-31T02:51:56.621000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026948704014399",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "2",
+    "time": "2026-12-31T02:52:08.685000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588026963317104893",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I can make a PR for you if you want",
-    "time": "2026-12-31T01:12:46.425000+00:00",
+    "content": "Why are we sooo unhinged today?",
+    "time": "2026-12-31T02:52:12.169000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588001958097322225",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Or do you got it?",
-    "time": "2026-12-31T01:12:50.460000+00:00",
+    "id": "1588027045429117001",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "i delelted my local main (which was weird) and replaced it with a fresh one straight from the oven",
+    "time": "2026-12-31T02:52:31.746000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
   },
   {
-    "id": "1588002090985193733",
+    "id": "1588027172571054295",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "How do I make a PR?",
-    "time": "2026-12-31T01:13:22.143000+00:00",
+    "content": "GitHub does not have an oven.",
+    "time": "2026-12-31T02:53:02.059000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588027242322202776",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "by oven i mean origin",
+    "time": "2026-12-31T02:53:18.689000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1588027258759684217",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "It does if you use your imagination......       ([(*76 DARNIT",
+    "time": "2026-12-31T02:53:22.608000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588002108588822591",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "yeah I got it",
-    "time": "2026-12-31T01:13:26.340000+00:00",
+    "id": "1588027315269664830",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "cwash using tone tags!!! :O :O :O",
+    "time": "2026-12-31T02:53:36.081000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "819694921647915018": "rollinontheboard"
+    }
+  },
+  {
+    "id": "1588027344885391531",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "I did not",
+    "time": "2026-12-31T02:53:43.142000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588027380121731185",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "the s at the end is a tone tag",
+    "time": "2026-12-31T02:53:51.543000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "819694921647915018": "rollinontheboard"
+    }
+  },
+  {
+    "id": "1588027396873916589",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "Wrong",
+    "time": "2026-12-31T02:53:55.537000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588027447012622439",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "you replaced it with \"([(*76 DARNIT\"",
+    "time": "2026-12-31T02:54:07.491000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588002183578648730",
+    "id": "1588027479367491636",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "whatever that means",
+    "time": "2026-12-31T02:54:15.205000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588027639665532969",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Kinda cool that github adds a banner to make it faster",
-    "time": "2026-12-31T01:13:44.219000+00:00",
+    "content": "<#1587269030652280852>",
+    "time": "2026-12-31T02:54:53.423000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588002203405262952",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "let me make sure this is up to date and working before I make it though",
-    "time": "2026-12-31T01:13:48.946000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588002227572707399",
+    "id": "1588027696364003464",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "Yes, please!",
-    "time": "2026-12-31T01:13:54.708000+00:00",
+    "content": "<@819694921647915018> Please no wild comments 😭",
+    "time": "2026-12-31T02:55:06.941000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "819694921647915018": "rollinontheboard"
+    }
   },
   {
-    "id": "1588002349048144035",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "let me test some bad words on your best programs rq",
-    "time": "2026-12-31T01:14:23.670000+00:00",
+    "id": "1588033237882634245",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "claude said its because someone force pushed and it overrid the commit history on github so everything was fried",
+    "time": "2026-12-31T03:17:08.142000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {}
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
   },
   {
-    "id": "1588002384842588262",
+    "id": "1588033357873418301",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "force pushed....\n\ndid arrow mess smth up",
+    "time": "2026-12-31T03:17:36.750000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1588033618448748597",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "The audacity",
-    "time": "2026-12-31T01:14:32.204000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588002384641269872/image.png?ex=6b36fdf8&is=6b35ac78&hm=b2f7f115a4665d97b66f00453ba0653f00865c39097d0d54da2d34e01668dded&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
+    "content": "Ask Isaac.",
+    "time": "2026-12-31T03:18:38.876000+00:00",
+    "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588002470540353548",
+    "id": "1588033682277400639",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "also arrow is it ok if i give myself mod role? otherwise there's no way i can test any of what i do",
+    "time": "2026-12-31T03:18:54.094000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588033717488590991",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "/j",
-    "time": "2026-12-31T01:14:52.636000+00:00",
+    "content": "I had to force push to restore everything after Isaac pushed 800 commits that he duplicated somehow",
+    "time": "2026-12-31T03:19:02.489000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588002531357757635",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "you asked for it 😭",
-    "time": "2026-12-31T01:15:07.136000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588002674681450672",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "It works and is up to date.",
-    "time": "2026-12-31T01:15:41.307000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588002735788269599",
+    "id": "1588033733804560649",
     "author": "legend_of_teumessian",
     "author_id": "1455645686216396843",
-    "content": "I shall review and merge if you make a PR",
-    "time": "2026-12-31T01:15:55.876000+00:00",
+    "content": "Yes",
+    "time": "2026-12-31T03:19:06.379000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588033762728484897",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "aight thanks",
+    "time": "2026-12-31T03:19:13.275000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588034011236933841",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "",
+    "time": "2026-12-31T03:20:12.524000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588034057084739821",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@1236477149272346644> I was fixing this",
+    "time": "2026-12-31T03:20:23.455000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1588034106678321154",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "I see",
+    "time": "2026-12-31T03:20:35.279000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588034116580810843",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "That is why everything is cooked",
+    "time": "2026-12-31T03:20:37.640000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588034181181608118",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "And lemon pulled main after Isaac pushed",
+    "time": "2026-12-31T03:20:53.042000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588034216384270347",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "So his clone was polluted",
+    "time": "2026-12-31T03:21:01.435000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588036470633922785",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "How can Isaac force pushes I didn't think he was a PR Reviewer 😭",
+    "time": "2026-12-31T03:29:58.890000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588036605849899039",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I force pushed",
+    "time": "2026-12-31T03:30:31.128000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "771794967776854057": "1day6bananas"
+    }
+  },
+  {
+    "id": "1588036654252163335",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "He pushed commit history",
+    "time": "2026-12-31T03:30:42.668000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588036675597242372",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "So everything was duplicated",
+    "time": "2026-12-31T03:30:47.757000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588036736083038390",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I had to force push to revert",
+    "time": "2026-12-31T03:31:02.178000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588037090703319061",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "",
+    "time": "2026-12-31T03:32:26.726000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588068552647114855",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "For some reason when I hover over my profile on comments it doesn’t show the bio",
+    "time": "2026-12-31T05:37:27.838000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588068571274154069",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Are new lines not allowed?",
+    "time": "2026-12-31T05:37:32.279000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
