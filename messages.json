@@ -1,421 +1,5 @@
 [
   {
-    "id": "1588027380121731185",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "the s at the end is a tone tag",
-    "time": "2026-12-31T02:53:51.543000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1588027396873916589",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Wrong",
-    "time": "2026-12-31T02:53:55.537000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588027447012622439",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "you replaced it with \"([(*76 DARNIT\"",
-    "time": "2026-12-31T02:54:07.491000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588027479367491636",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "whatever that means",
-    "time": "2026-12-31T02:54:15.205000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588027639665532969",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<#1587269030652280852>",
-    "time": "2026-12-31T02:54:53.423000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588027696364003464",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@819694921647915018> Please no wild comments 😭",
-    "time": "2026-12-31T02:55:06.941000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1588033237882634245",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "claude said its because someone force pushed and it overrid the commit history on github so everything was fried",
-    "time": "2026-12-31T03:17:08.142000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588033357873418301",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "force pushed....\n\ndid arrow mess smth up",
-    "time": "2026-12-31T03:17:36.750000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1236477149272346644": "jade598"
-    }
-  },
-  {
-    "id": "1588033618448748597",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Ask Isaac.",
-    "time": "2026-12-31T03:18:38.876000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588033682277400639",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "also arrow is it ok if i give myself mod role? otherwise there's no way i can test any of what i do",
-    "time": "2026-12-31T03:18:54.094000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588033717488590991",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I had to force push to restore everything after Isaac pushed 800 commits that he duplicated somehow",
-    "time": "2026-12-31T03:19:02.489000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588033733804560649",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Yes",
-    "time": "2026-12-31T03:19:06.379000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588033762728484897",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "aight thanks",
-    "time": "2026-12-31T03:19:13.275000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588034011236933841",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "",
-    "time": "2026-12-31T03:20:12.524000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588034057084739821",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@1236477149272346644> I was fixing this",
-    "time": "2026-12-31T03:20:23.455000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1236477149272346644": "jade598"
-    }
-  },
-  {
-    "id": "1588034106678321154",
-    "author": "jade598",
-    "author_id": "1236477149272346644",
-    "content": "I see",
-    "time": "2026-12-31T03:20:35.279000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588034116580810843",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "That is why everything is cooked",
-    "time": "2026-12-31T03:20:37.640000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588034181181608118",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "And lemon pulled main after Isaac pushed",
-    "time": "2026-12-31T03:20:53.042000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588034216384270347",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "So his clone was polluted",
-    "time": "2026-12-31T03:21:01.435000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588036470633922785",
-    "author": "1day6bananas",
-    "author_id": "771794967776854057",
-    "content": "How can Isaac force pushes I didn't think he was a PR Reviewer 😭",
-    "time": "2026-12-31T03:29:58.890000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588036605849899039",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I force pushed",
-    "time": "2026-12-31T03:30:31.128000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "771794967776854057": "1day6bananas"
-    }
-  },
-  {
-    "id": "1588036654252163335",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "He pushed commit history",
-    "time": "2026-12-31T03:30:42.668000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588036675597242372",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "So everything was duplicated",
-    "time": "2026-12-31T03:30:47.757000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588036736083038390",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I had to force push to revert",
-    "time": "2026-12-31T03:31:02.178000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588037090703319061",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "",
-    "time": "2026-12-31T03:32:26.726000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588068552647114855",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "For some reason when I hover over my profile on comments it doesn’t show the bio",
-    "time": "2026-12-31T05:37:27.838000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588068571274154069",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Are new lines not allowed?",
-    "time": "2026-12-31T05:37:32.279000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588183350772899942",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I have a fairly recent branch pre Isaac if needed",
-    "time": "2026-12-31T13:13:37.844000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588185542384681021",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "This was happening to me before Arrow force pushed any fixes, the only reason my branch had the pulled in history was because this was happening to me as well. My pr didn’t have anything to do with this error",
-    "time": "2026-12-31T13:22:20.365000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588186869928296559",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "The duplication of commits from my fried pr were because of the same “refusing to merge unrelated histories” error that everyone else is already getting. 😭",
-    "time": "2026-12-31T13:27:36.876000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588190329914523659",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "But yes I should have rebased after fixing the whole unrelated history stuff so my apologies <:cozy:1587553068764106853>",
-    "time": "2026-12-31T13:41:21.801000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588197828415594516",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "https://klipy.com/gifs/po-fortnite-doing-hotline-bling",
-    "time": "2026-12-31T14:11:09.583000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://static.klipy.com/ii/f2418c18bcce1850365b13c6a1a83808/a5/a2/Czki3TJzKRr8Nr.webp"
-    ],
-    "mentions": {}
-  },
-  {
-    "id": "1588198192250363926",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Once your branch got pushed it polluted main so if anyone pulled main their clone was polluted as well",
-    "time": "2026-12-31T14:12:36.328000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1588198284781031495",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I am guessing that is why people are still having the same exact issue you did",
-    "time": "2026-12-31T14:12:58.389000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588198336584876214",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But idk maybe something else wack happened that caused that",
-    "time": "2026-12-31T14:13:10.740000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588198379366912173",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "But it isn’t like I changed anything",
-    "time": "2026-12-31T14:13:20.940000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588198497654538352",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Nah its all good I just needed to explain it to Jade and Lemon",
-    "time": "2026-12-31T14:13:49.142000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1588224279739105517",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Idea: live chat automatically created between you and a contributor when someone accepts the request. And the code editor would have live edits between you and the contributor.",
-    "time": "2026-12-31T15:56:16.070000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588224520051888240",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I know there was talks of a live editor",
-    "time": "2026-12-31T15:57:13.365000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1588225030221733971",
     "author": "iss6015",
     "author_id": "322803239563296768",
@@ -526,5 +110,421 @@
     "attachments": [],
     "embeds": [],
     "mentions": {}
+  },
+  {
+    "id": "1588228014024433705",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "or for people who want a job",
+    "time": "2026-12-31T16:11:06.393000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588228073470435505",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "I'm talking about the social media aspect of it",
+    "time": "2026-12-31T16:11:20.566000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588238453483512059",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Public announcement:\n\nCURSE YOU MERGE CONFLICTS!!!!!!!",
+    "time": "2026-12-31T16:52:35.354000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588239347813982442",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Feel free\nI already moved to the help requests page\nI’m on break at work btw so won’t be super responsive",
+    "time": "2026-12-31T16:56:08.579000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588239777033879604",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Awesome awesome. I won’t be super active today since it’s New Year’s Eve. Some items I wanna nail down is branding if any of us plan to make courses. I want all the videos to have some consistency with a standard template. So I wanna get something out for that sooner than later in case Timothy or others wanna start that process.",
+    "time": "2026-12-31T16:57:50.913000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588240268946182256",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I also wanna work on some SEO. Since right now it shows an older logo.",
+    "time": "2026-12-31T16:59:48.194000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588279215789183260",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "So what exactly is the workflow for making and syncing changes?",
+    "time": "2026-12-31T19:34:33.845000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588279525844721696",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "I created a fork of the repo but I'm not sure where to go from there to ensure that I don't lose or overwrite something I'm not supposed to",
+    "time": "2026-12-31T19:35:47.768000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588279555045728429",
+    "author": "qbitcat",
+    "author_id": "1326968964533981275",
+    "content": "Hey guys, I'm back",
+    "time": "2026-12-31T19:35:54.730000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588279688068071516",
+    "author": "qbitcat",
+    "author_id": "1326968964533981275",
+    "content": "I am very behind on what has been happening lol",
+    "time": "2026-12-31T19:36:26.445000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588279771270357216",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Read https://discord.com/channels/1582848649044430880/1583113262386643145/1583373652420853814",
+    "time": "2026-12-31T19:36:46.282000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1548348269464125460": "jman_3791"
+    }
+  },
+  {
+    "id": "1588280021007736993",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "🤦",
+    "time": "2026-12-31T19:37:45.824000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588280046789992603",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "I don't know how I didn't see that",
+    "time": "2026-12-31T19:37:51.971000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588284386166710384",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "So basically I just make my changes in a new branch and then submit the changes for review?",
+    "time": "2026-12-31T19:55:06.559000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588284831685410917",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "Yes",
+    "time": "2026-12-31T19:56:52.779000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588285204319965315",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "Oh",
+    "time": "2026-12-31T19:58:21.622000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588285938398920795",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "Workflow is prolly slightly different depending on everyone's setup, but for me I do `git switch main` to make sure I'm on my local main branch, `git pull upstream main` to make sure that my local copy is up to date, `git switch -c new-branch` to create and switch to a new branch for whatever I'm going to add/change.  Then when I edit the code, it's edited in that branch.  Then it's commit as normal before `git push -u origin HEAD` pushes my current branch to a branch with the same name on github.  Then I use use the UI to make a PR - I visit my forked repo on github, there's a notice that says I have a branch that just received recent changes, and there's a button that says 'compare and pull request'.  Add a short description and send it off for review",
+    "time": "2026-12-31T20:01:16.640000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286374744952994",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "Oh. I guess i prob overcomplicate things in my head 😭",
+    "time": "2026-12-31T20:03:00.673000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286610208858144",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "I don't blame you lol I do the same thing.  It does sound kind of scary, but the thing to note is you can't break anything.  Changes can always be reverted, and even if it gets so bad on your machine you can just make a new copy from the working one 🤷",
+    "time": "2026-12-31T20:03:56.812000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286690332643339",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "`npm install` and `npm run dev` to test your changes before you create a PR",
+    "time": "2026-12-31T20:04:15.915000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286735509491723",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "run npm install every time?",
+    "time": "2026-12-31T20:04:26.686000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286760268337234",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "Not every time, no",
+    "time": "2026-12-31T20:04:32.589000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286832842641559",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "That just needs to happen once unless there's new dependencies added",
+    "time": "2026-12-31T20:04:49.892000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588286882859454549",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "Oh okay",
+    "time": "2026-12-31T20:05:01.817000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588287216994623580",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "A couple days ago I was going to make my first PR, then noticed a typo in the readme and i was like",
+    "time": "2026-12-31T20:06:21.481000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588287248757952686",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "you know what, i'm just gonna get my feet wet first",
+    "time": "2026-12-31T20:06:29.054000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588287275735851069",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "so I fixed the typo and submitted a PR for that lol",
+    "time": "2026-12-31T20:06:35.486000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588290113023119362",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "hey QC!",
+    "time": "2026-12-31T20:17:51.948000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1326968964533981275": "qbitcat"
+    }
+  },
+  {
+    "id": "1588290239846424710",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "Hi again QC! :)",
+    "time": "2026-12-31T20:18:22.185000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1326968964533981275": "qbitcat"
+    }
+  },
+  {
+    "id": "1588291748936032443",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Suggestion: we need to increase the age factor for hot list score, Twisty Road and The Secret World should have been long off the Hot List by now.",
+    "time": "2026-12-31T20:24:21.980000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588292643060981838",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Throw a sqrt() around the vote count and that should do it.\nWorks for good decay factors in computer graphics, why not here.,",
+    "time": "2026-12-31T20:27:55.156000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588292654100119886",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Yeah, I agree. The Hot List algorithm should be tweaked slightly.",
+    "time": "2026-12-31T20:27:57.788000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588308258404307039",
+    "author": "qbitcat",
+    "author_id": "1326968964533981275",
+    "content": "How do people feel about a separate notification page?",
+    "time": "2026-12-31T21:29:58.144000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588308576630345831",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "how so? elaborate..?",
+    "time": "2026-12-31T21:31:14.015000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1326968964533981275": "qbitcat"
+    }
+  },
+  {
+    "id": "1588308657257455739",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "like on nav bar?",
+    "time": "2026-12-31T21:31:33.238000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588308896907534487",
+    "author": "qbitcat",
+    "author_id": "1326968964533981275",
+    "content": "Based on this issue: https://github.com/clovercode-org/CloverCode/issues/209\nBasically a button inside the notif section that takes you to another page where you can filter/search notifications",
+    "time": "2026-12-31T21:32:30.375000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1497621722952630402": "bristlefrost_97"
+    }
+  },
+  {
+    "id": "1588309006043185324",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "yeah I like that :)",
+    "time": "2026-12-31T21:32:56.395000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1326968964533981275": "qbitcat"
+    }
+  },
+  {
+    "id": "1588309980870607039",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "I made a new account and still can’t see my bio 😭",
+    "time": "2026-12-31T21:36:48.812000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588309980640186388/image0.jpg?ex=6b381c70&is=6b36caf0&hm=dded0690fe32ff50f1cfd5bcd71e37beebc0968b258af41e1f18fc70e9886a65&",
+        "filename": "image0.jpg",
+        "content_type": "image/jpeg"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588312501689516305",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "weird I don't even see it on my end...",
+    "time": "2026-12-31T21:46:49.822000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "592825756095348748": "classicnoah"
+    }
   }
 ]
