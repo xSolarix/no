@@ -1,442 +1,184 @@
 [
   {
-    "id": "1588225030221733971",
+    "id": "1588328180593328279",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "<@1455645686216396843> I might work on the C++ program page a little if that’s cool; I wanna put the Run dialogue below the preview, bust still within the same right side section.",
-    "time": "2026-12-31T15:59:14.999000+00:00",
+    "content": "and if you want, you can also scan through the pjs documentation and replace any programs that aren't very helpful",
+    "time": "2026-12-31T22:49:07.964000+00:00",
     "attachments": [],
     "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
+    "mentions": {}
   },
   {
-    "id": "1588227166972289168",
+    "id": "1588328274986270874",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "idea: you can set an option to allow people to respond to your new creator update",
-    "time": "2026-12-31T16:07:44.440000+00:00",
+    "content": "but don't be like cwalsh and put your name in the credits of any example programs",
+    "time": "2026-12-31T22:49:30.469000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588227386195837031",
+    "id": "1588328315595395177",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "lol wasn't planning on it",
+    "time": "2026-12-31T22:49:40.151000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588328503286177875",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "That way if you are simply posting something like “hey I plan to post a program Monday”, people have a way to talk about it with you. But if you want to post a program update, you can turn off comments for that update to funnel people into your program",
-    "time": "2026-12-31T16:08:36.707000+00:00",
+    "content": "as far as what I am working on now, I am putting together some power point templates / branding we can all use for our videos",
+    "time": "2026-12-31T22:50:24.900000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588227433621094573",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "are the creator updates the only way that subscribers get notified?  Or do they get notified if you publish a program?",
-    "time": "2026-12-31T16:08:48.014000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588227487152869551",
+    "id": "1588328531954503713",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Creator updates are the only way",
-    "time": "2026-12-31T16:09:00.777000+00:00",
+    "content": "so we have consistent branding across the courses",
+    "time": "2026-12-31T22:50:31.735000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588227547697647631",
+    "id": "1588328675005436066",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "aight",
+    "time": "2026-12-31T22:51:05.841000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588328908879822921",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "I had an idea to notify the user to post an update whenever they publish",
-    "time": "2026-12-31T16:09:15.212000+00:00",
+    "content": "also for your open pr, if a user is logged in, clicking the clover code logo should bring them to browse, and if not logged in, the landing page",
+    "time": "2026-12-31T22:52:01.601000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588227618405089382",
+    "id": "1588329147376078871",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "But there's already a browse button",
+    "time": "2026-12-31T22:52:58.463000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588329191764533400",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "If I want to go back to the landing page I have to edit the url",
+    "time": "2026-12-31T22:53:09.046000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588334780561489932",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Kinda like LinkedIn, do you wanna post this update to your connections?",
-    "time": "2026-12-31T16:09:32.070000+00:00",
+    "content": "how often would a logged in user want to go the landing page?",
+    "time": "2026-12-31T23:15:21.519000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588227712827265187",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "i've never made a linkedin post lol",
-    "time": "2026-12-31T16:09:54.582000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588227845597962303",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "me neither..",
-    "time": "2026-12-31T16:10:26.237000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588227867928432792",
+    "id": "1588334812920414230",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "So whenever you publish, it would open a dialogue with an editable draft and it would include your link. And you can click cancel, or post.",
-    "time": "2026-12-31T16:10:31.561000+00:00",
+    "content": "if they are an active user that is?",
+    "time": "2026-12-31T23:15:29.234000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588227920986640596",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "LinkedIn is for zombified fools",
-    "time": "2026-12-31T16:10:44.211000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588228014024433705",
+    "id": "1588334865592619099",
     "author": "insendiumwastaken",
     "author_id": "694345138549424130",
-    "content": "or for people who want a job",
-    "time": "2026-12-31T16:11:06.393000+00:00",
+    "content": "Well I try all the time lol",
+    "time": "2026-12-31T23:15:41.792000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588228073470435505",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "I'm talking about the social media aspect of it",
-    "time": "2026-12-31T16:11:20.566000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "694345138549424130": "insendiumwastaken"
-    }
-  },
-  {
-    "id": "1588238453483512059",
-    "author": "theoculator_78152",
-    "author_id": "1153822750243291196",
-    "content": "Public announcement:\n\nCURSE YOU MERGE CONFLICTS!!!!!!!",
-    "time": "2026-12-31T16:52:35.354000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588239347813982442",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Feel free\nI already moved to the help requests page\nI’m on break at work btw so won’t be super responsive",
-    "time": "2026-12-31T16:56:08.579000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "322803239563296768": "iss6015"
-    }
-  },
-  {
-    "id": "1588239777033879604",
+    "id": "1588334940515344445",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Awesome awesome. I won’t be super active today since it’s New Year’s Eve. Some items I wanna nail down is branding if any of us plan to make courses. I want all the videos to have some consistency with a standard template. So I wanna get something out for that sooner than later in case Timothy or others wanna start that process.",
-    "time": "2026-12-31T16:57:50.913000+00:00",
+    "content": "lol",
+    "time": "2026-12-31T23:15:59.655000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588240268946182256",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I also wanna work on some SEO. Since right now it shows an older logo.",
-    "time": "2026-12-31T16:59:48.194000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588279215789183260",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "So what exactly is the workflow for making and syncing changes?",
-    "time": "2026-12-31T19:34:33.845000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588279525844721696",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "I created a fork of the repo but I'm not sure where to go from there to ensure that I don't lose or overwrite something I'm not supposed to",
-    "time": "2026-12-31T19:35:47.768000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588279555045728429",
-    "author": "qbitcat",
-    "author_id": "1326968964533981275",
-    "content": "Hey guys, I'm back",
-    "time": "2026-12-31T19:35:54.730000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588279688068071516",
-    "author": "qbitcat",
-    "author_id": "1326968964533981275",
-    "content": "I am very behind on what has been happening lol",
-    "time": "2026-12-31T19:36:26.445000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588279771270357216",
-    "author": "1day6bananas",
-    "author_id": "771794967776854057",
-    "content": "Read https://discord.com/channels/1582848649044430880/1583113262386643145/1583373652420853814",
-    "time": "2026-12-31T19:36:46.282000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1548348269464125460": "jman_3791"
-    }
-  },
-  {
-    "id": "1588280021007736993",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "🤦",
-    "time": "2026-12-31T19:37:45.824000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588280046789992603",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "I don't know how I didn't see that",
-    "time": "2026-12-31T19:37:51.971000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588284386166710384",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "So basically I just make my changes in a new branch and then submit the changes for review?",
-    "time": "2026-12-31T19:55:06.559000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588284831685410917",
+    "id": "1588334955207987443",
     "author": "insendiumwastaken",
     "author_id": "694345138549424130",
-    "content": "Yes",
-    "time": "2026-12-31T19:56:52.779000+00:00",
+    "content": "That feels very 'home-pagey' to me",
+    "time": "2026-12-31T23:16:03.158000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588285204319965315",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "Oh",
-    "time": "2026-12-31T19:58:21.622000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588285938398920795",
+    "id": "1588335178798075926",
     "author": "insendiumwastaken",
     "author_id": "694345138549424130",
-    "content": "Workflow is prolly slightly different depending on everyone's setup, but for me I do `git switch main` to make sure I'm on my local main branch, `git pull upstream main` to make sure that my local copy is up to date, `git switch -c new-branch` to create and switch to a new branch for whatever I'm going to add/change.  Then when I edit the code, it's edited in that branch.  Then it's commit as normal before `git push -u origin HEAD` pushes my current branch to a branch with the same name on github.  Then I use use the UI to make a PR - I visit my forked repo on github, there's a notice that says I have a branch that just received recent changes, and there's a button that says 'compare and pull request'.  Add a short description and send it off for review",
-    "time": "2026-12-31T20:01:16.640000+00:00",
+    "content": "On like any website, clicking the logo takes you home",
+    "time": "2026-12-31T23:16:56.466000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588286374744952994",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "Oh. I guess i prob overcomplicate things in my head 😭",
-    "time": "2026-12-31T20:03:00.673000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588286610208858144",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "I don't blame you lol I do the same thing.  It does sound kind of scary, but the thing to note is you can't break anything.  Changes can always be reverted, and even if it gets so bad on your machine you can just make a new copy from the working one 🤷",
-    "time": "2026-12-31T20:03:56.812000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588286690332643339",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "`npm install` and `npm run dev` to test your changes before you create a PR",
-    "time": "2026-12-31T20:04:15.915000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588286735509491723",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "run npm install every time?",
-    "time": "2026-12-31T20:04:26.686000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588286760268337234",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "Not every time, no",
-    "time": "2026-12-31T20:04:32.589000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588286832842641559",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "That just needs to happen once unless there's new dependencies added",
-    "time": "2026-12-31T20:04:49.892000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588286882859454549",
-    "author": "jman_3791",
-    "author_id": "1548348269464125460",
-    "content": "Oh okay",
-    "time": "2026-12-31T20:05:01.817000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588287216994623580",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "A couple days ago I was going to make my first PR, then noticed a typo in the readme and i was like",
-    "time": "2026-12-31T20:06:21.481000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588287248757952686",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "you know what, i'm just gonna get my feet wet first",
-    "time": "2026-12-31T20:06:29.054000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588287275735851069",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "so I fixed the typo and submitted a PR for that lol",
-    "time": "2026-12-31T20:06:35.486000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588290113023119362",
+    "id": "1588338176315883704",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "hey QC!",
-    "time": "2026-12-31T20:17:51.948000+00:00",
+    "content": "<@762050459510636554>",
+    "time": "2026-12-31T23:28:51.130000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1326968964533981275": "qbitcat"
+      "762050459510636554": "omnix7_______"
     }
   },
   {
-    "id": "1588290239846424710",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "Hi again QC! :)",
-    "time": "2026-12-31T20:18:22.185000+00:00",
+    "id": "1588338758728818759",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "Haven’t had time to work on it today, but just got back home think I can do some stuff",
+    "time": "2026-12-31T23:31:09.988000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "1326968964533981275": "qbitcat"
+      "1162957555941785620": "thatlemongamer"
     }
   },
   {
-    "id": "1588291748936032443",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "Suggestion: we need to increase the age factor for hot list score, Twisty Road and The Secret World should have been long off the Hot List by now.",
-    "time": "2026-12-31T20:24:21.980000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588292643060981838",
+    "id": "1588348877474627745",
     "author": "theoculator_78152",
     "author_id": "1153822750243291196",
-    "content": "Throw a sqrt() around the vote count and that should do it.\nWorks for good decay factors in computer graphics, why not here.,",
-    "time": "2026-12-31T20:27:55.156000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588292654100119886",
-    "author": "1day6bananas",
-    "author_id": "771794967776854057",
-    "content": "Yeah, I agree. The Hot List algorithm should be tweaked slightly.",
-    "time": "2026-12-31T20:27:57.788000+00:00",
+    "content": "Well on the browse projects page there is a browse projects button as well as the logo, and the logo brings you to browse projects as well.  Would make more sense if the logo sent you home, and it doesn't matter if it is changed because you still have the other button that is browse projects.",
+    "time": "2027-01-01T00:11:22.485000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -444,87 +186,368 @@
     }
   },
   {
-    "id": "1588308258404307039",
-    "author": "qbitcat",
-    "author_id": "1326968964533981275",
-    "content": "How do people feel about a separate notification page?",
-    "time": "2026-12-31T21:29:58.144000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588308576630345831",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "how so? elaborate..?",
-    "time": "2026-12-31T21:31:14.015000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1326968964533981275": "qbitcat"
-    }
-  },
-  {
-    "id": "1588308657257455739",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "like on nav bar?",
-    "time": "2026-12-31T21:31:33.238000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588308896907534487",
-    "author": "qbitcat",
-    "author_id": "1326968964533981275",
-    "content": "Based on this issue: https://github.com/clovercode-org/CloverCode/issues/209\nBasically a button inside the notif section that takes you to another page where you can filter/search notifications",
-    "time": "2026-12-31T21:32:30.375000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1497621722952630402": "bristlefrost_97"
-    }
-  },
-  {
-    "id": "1588309006043185324",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "yeah I like that :)",
-    "time": "2026-12-31T21:32:56.395000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1326968964533981275": "qbitcat"
-    }
-  },
-  {
-    "id": "1588309980870607039",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "I made a new account and still can’t see my bio 😭",
-    "time": "2026-12-31T21:36:48.812000+00:00",
+    "id": "1588363945704423579",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "so i was tryna implement a search bar and have options in it kinda like discord's search, and...",
+    "time": "2027-01-01T01:11:15.031000+00:00",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588309980640186388/image0.jpg?ex=6b381c70&is=6b36caf0&hm=dded0690fe32ff50f1cfd5bcd71e37beebc0968b258af41e1f18fc70e9886a65&",
-        "filename": "image0.jpg",
-        "content_type": "image/jpeg"
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588363945419341834/Screen_Recording_2026-12-31_at_7.10.18_PM.mov?ex=6b384eb2&is=6b36fd32&hm=5c053b8ac24682fd07362ee2d8370df3d73001ca93d1c5121ca30dfbe7f40ff2&",
+        "filename": "Screen_Recording_2026-12-31_at_7.10.18_PM.mov",
+        "content_type": "video/quicktime"
       }
     ],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588312501689516305",
-    "author": "bristlefrost_97",
-    "author_id": "1497621722952630402",
-    "content": "weird I don't even see it on my end...",
-    "time": "2026-12-31T21:46:49.822000+00:00",
+    "id": "1588364131403038741",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "i think it looks good",
+    "time": "2027-01-01T01:11:59.305000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588364151284179166",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "ship it",
+    "time": "2027-01-01T01:12:04.045000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588365637292527668",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Yeah that is true, plus who knows, maybe people wanna check the clover stats e.g. member count and stuff like that even when logged in.",
+    "time": "2027-01-01T01:17:58.337000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1153822750243291196": "theoculator_78152"
+    }
+  },
+  {
+    "id": "1588365693294878740",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "https://klipy.com/gifs/shut-up-qk8",
+    "time": "2027-01-01T01:18:11.689000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/fa/b2/wOkEjsFb.webp"
+    ],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588365733786558465",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "?",
+    "time": "2027-01-01T01:18:21.343000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
       "592825756095348748": "classicnoah"
+    }
+  },
+  {
+    "id": "1588365826074091674",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Yes",
+    "time": "2027-01-01T01:18:43.346000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588365871607316612",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "im so confused",
+    "time": "2027-01-01T01:18:54.202000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588371846187851822",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Just take my money",
+    "time": "2027-01-01T01:42:38.653000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588371857831108609",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Pls",
+    "time": "2027-01-01T01:42:41.429000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588376386945683466",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Do people hate this?",
+    "time": "2027-01-01T02:00:41.254000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588376386677252328/20270101-0159-59.3367164.mp4?ex=6b385a49&is=6b3708c9&hm=663645e54fc9c909382d06bfdbec6784dd66a360ef9b9bcf630fa51a96784328&",
+        "filename": "20270101-0159-59.3367164.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588376474954637544",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Or should we go with the thumbs go up a bit",
+    "time": "2027-01-01T02:01:02.237000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588376673399742649",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "idk I want to find another symbol but not thumbs up",
+    "time": "2027-01-01T02:01:49.550000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588376794573307988",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "nah this is nice",
+    "time": "2027-01-01T02:02:18.440000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588376899178987684",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "cool",
+    "time": "2027-01-01T02:02:43.380000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588377079777460235",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "I dislike it.",
+    "time": "2027-01-01T02:03:26.438000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588377126686425181",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "I want to SEE the thumbnails!.",
+    "time": "2027-01-01T02:03:37.622000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377179937439755",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "<:sad:1587553094407823523>",
+    "time": "2027-01-01T02:03:50.318000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "819694921647915018": "rollinontheboard"
+    }
+  },
+  {
+    "id": "1588377205082292308",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "w   d   y   m",
+    "time": "2027-01-01T02:03:56.313000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "819694921647915018": "rollinontheboard"
+    }
+  },
+  {
+    "id": "1588377227089809461",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "dont listen to cwalsh",
+    "time": "2027-01-01T02:04:01.560000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377232488009730",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "he's just",
+    "time": "2027-01-01T02:04:02.847000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377236279656459",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "like this",
+    "time": "2027-01-01T02:04:03.751000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377249990836386",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "I like being able to SEE the thumbnails.",
+    "time": "2027-01-01T02:04:07.020000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588377333826592890",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "o kay i'll add it then",
+    "time": "2027-01-01T02:04:27.008000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "819694921647915018": "rollinontheboard"
+    }
+  },
+  {
+    "id": "1588377346111705141",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "Cropping is evil!",
+    "time": "2027-01-01T02:04:29.937000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377439569182751",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "It not crop it zoom in 🙂",
+    "time": "2027-01-01T02:04:52.219000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377556166643886",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "Zoomincropsit",
+    "time": "2027-01-01T02:05:20.018000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588377858374369321",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "Do not listen to cwalsh.",
+    "time": "2027-01-01T02:06:32.070000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588377894999298211",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "that's what I'm doing",
+    "time": "2027-01-01T02:06:40.802000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1588378087979225171",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "This user is the opinion basher!",
+    "time": "2027-01-01T02:07:26.812000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588379714337116160",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "https://klipy.com/gifs/splish-splash-9",
+    "time": "2027-01-01T02:13:54.566000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/e2/fa/UzwEnwTfj2RvylHnUK.webp"
+    ],
+    "mentions": {}
+  },
+  {
+    "id": "1588379898442031305",
+    "author": "omnix7_______",
+    "author_id": "762050459510636554",
+    "content": "https://cdn.discordapp.com/attachments/1303743230247960682/1304599050443821056/attachment.gif",
+    "time": "2027-01-01T02:14:38.460000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://cdn.discordapp.com/attachments/1303743230247960682/1304599050443821056/attachment.gif",
+      "https://cdn.discordapp.com/attachments/1303743230247960682/1304599050443821056/attachment.gif?ex=6b38408b&is=6b36ef0b&hm=ccb36dbc11b69076cec86defb816123d9516e08a56446de1db970f0798582227&"
+    ],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
     }
   }
 ]
