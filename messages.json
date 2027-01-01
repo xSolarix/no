@@ -1,427 +1,5 @@
 [
   {
-    "id": "1588411951116193894",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "okay let me add that feature",
-    "time": "2027-01-01T04:22:00.413000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588411951166529589",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I am lowkey busy",
-    "time": "2027-01-01T04:22:00.425000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588412050097438841",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "brother I know how to use inspect. I just don't want to patch this, I'm rewriting lost code for something else",
-    "time": "2027-01-01T04:22:24.012000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588412130032615597",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "~~then why did you ask me~~",
-    "time": "2027-01-01T04:22:43.070000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588412137196494990",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "😭",
-    "time": "2027-01-01T04:22:44.778000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588412289009328189",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "done",
-    "time": "2027-01-01T04:23:20.973000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588413893443584021",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I am enforcing a response when closing a request",
-    "time": "2027-01-01T04:29:43.500000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588418190856425505",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I said I will let someone else patch it 😭",
-    "time": "2027-01-01T04:46:48.083000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588418311895384075",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "I didn't say \"Arrow, fix this for me\"",
-    "time": "2027-01-01T04:47:16.941000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588418752297304065",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<@729409451060101180> Sorry I pinged you in off topic",
-    "time": "2027-01-01T04:49:01.941000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1588418807255277589",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Are you available",
-    "time": "2027-01-01T04:49:15.044000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588418837714436160",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Oh wait <@1162957555941785620>",
-    "time": "2027-01-01T04:49:22.306000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1588418854567149672",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Can you review?",
-    "time": "2027-01-01T04:49:26.324000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588418869356142758",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "And merge",
-    "time": "2027-01-01T04:49:29.850000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588418912737960007",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Someone anyone please",
-    "time": "2027-01-01T04:49:40.193000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588418952529186991",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Or I shall merge my own PR 😭",
-    "time": "2027-01-01T04:49:49.680000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588420194282250452",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I am showing a cool git like close label when closing a question",
-    "time": "2027-01-01T04:54:45.737000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588421400245567489",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Well guys talk you all next year",
-    "time": "2027-01-01T04:59:33.261000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588421433107677359",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "👋",
-    "time": "2027-01-01T04:59:41.096000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588421493128433758",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "i'll still talk to you guys this year dw",
-    "time": "2027-01-01T04:59:55.406000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422050127814888",
-    "author": "kqwq",
-    "author_id": "596474684980330526",
-    "content": "I haven't talked in this server in a year",
-    "time": "2027-01-01T05:02:08.205000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422182835458196",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "i havent showered in a year",
-    "time": "2027-01-01T05:02:39.845000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422404563009547",
-    "author": "theoculator_78152",
-    "author_id": "1153822750243291196",
-    "content": "I haven’t said this joke since last year",
-    "time": "2027-01-01T05:03:32.709000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422672356876350",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "I also ,,,, haven't said this joke since last year . .",
-    "time": "2027-01-01T05:04:36.556000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422720805273743",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "😭",
-    "time": "2027-01-01T05:04:48.107000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422732977144019",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "<#1587269030652280852>",
-    "time": "2027-01-01T05:04:51.009000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588422748781150350",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "no no you guys missed the joke it's still this year",
-    "time": "2027-01-01T05:04:54.777000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588424818993405953",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Still need merged?",
-    "time": "2027-01-01T05:13:08.354000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588424912517734401",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Still need to be merged?",
-    "time": "2027-01-01T05:13:30.652000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588426190081884221",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "No ty",
-    "time": "2027-01-01T05:18:35.247000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "378359558806044683": ".theginger"
-    }
-  },
-  {
-    "id": "1588430295936270457",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "So I could accept the collaboration request now but presumably since it's unpublished I get a 404 if I try to click on it.  I can see it in my list of programs.\nits late so im not gonna ping anyone lol",
-    "time": "2027-01-01T05:34:54.159000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588435995081052212",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "i can see it in my list as well",
-    "time": "2027-01-01T05:57:32.941000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588436073531572317",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "should i change this to show all contributors subscribe buttons as well?",
-    "time": "2027-01-01T05:57:51.645000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588436073246367795/image.png?ex=6b3891df&is=6b37405f&hm=154a71c9c648c332f783480f5bf563f40ea3a6217d25b9ee849fa94f10c728c7&",
-        "filename": "image.png",
-        "content_type": "image/png"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588437006222893167",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "Yes",
-    "time": "2027-01-01T06:01:34.016000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588440635340230739",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "The editor is looking for the draft in your own local storage not the server.",
-    "time": "2027-01-01T06:15:59.265000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "694345138549424130": "insendiumwastaken"
-    }
-  },
-  {
-    "id": "1588440661386862716",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "I'll work on this",
-    "time": "2027-01-01T06:16:05.475000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588440749878288507",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Saves use the same path so all your saves will miss the program",
-    "time": "2027-01-01T06:16:26.573000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588442991452758149",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "I made my first db contribution and got rid of all the test help requests that aren't migrated to use the new schema.",
-    "time": "2027-01-01T06:25:21.006000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588443401475465249",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Noice",
-    "time": "2027-01-01T06:26:58.763000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588443457356042321",
-    "author": ".theginger",
-    "author_id": "378359558806044683",
-    "content": "Pr 380",
-    "time": "2027-01-01T06:27:12.086000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1588443479615475773",
     "author": ".theginger",
     "author_id": "378359558806044683",
@@ -519,6 +97,445 @@
     "author_id": "322803239563296768",
     "content": "<@&1583634545734062281> https://github.com/clovercode-org/CloverCode/pull/381",
     "time": "2027-01-01T07:58:59.952000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588551088393556072",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Being a PR Reviewer doesn’t allow you to merge your own branch lol",
+    "time": "2027-01-01T13:34:53.325000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588551250813915228",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I would merge that from my phone but it is 3,039 chars added 😭",
+    "time": "2027-01-01T13:35:32.049000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588571510187233280",
+    "author": "jade598",
+    "author_id": "1236477149272346644",
+    "content": "lines?",
+    "time": "2027-01-01T14:56:02.260000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588584713885589655",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I can sometimes",
+    "time": "2027-01-01T15:48:30.267000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588593558414172211",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "additions technically",
+    "time": "2027-01-01T16:23:38.967000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1236477149272346644": "jade598"
+    }
+  },
+  {
+    "id": "1588600587145183414",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "I think this one is being sold <@1153822750243291196>",
+    "time": "2027-01-01T16:51:34.747000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588600586746462239/image.png?ex=6b392b16&is=6b37d996&hm=0bf8627137e7661b3ce1590bb522b219ec5ab89ee834a37b72a372953b053a58&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian",
+      "1153822750243291196": "theoculator_78152"
+    }
+  },
+  {
+    "id": "1588602882578456617",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "I'm working on it <:think:1587553304836050965>",
+    "time": "2027-01-01T17:00:42.021000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588603069632090183",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oh I wasn’t I was trying to merge Ginger’s lol",
+    "time": "2027-01-01T17:01:26.618000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588604096250904668",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Love it",
+    "time": "2027-01-01T17:05:31.383000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1153822750243291196": "theoculator_78152"
+    }
+  },
+  {
+    "id": "1588604112185069853",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Ill merge",
+    "time": "2027-01-01T17:05:35.182000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588606630092734608",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "<@1455645686216396843> Is there pygame support?",
+    "time": "2027-01-01T17:15:35.498000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588606900529012909",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Ayyy my stuff got merged, fyi, check the subscriptions page <@1455645686216396843>",
+    "time": "2027-01-01T17:16:39.975000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588606967817961679",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I got rid of that hover effect, cleaned it up a lot, and added search and lazy loading",
+    "time": "2027-01-01T17:16:56.018000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607076916269257",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "Isaac if you have time can you make a loading skeleton for the Mod Center",
+    "time": "2027-01-01T17:17:22.029000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588607145748992193",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "I cant upvote my own answer <:ban:1587553202545360936>",
+    "time": "2027-01-01T17:17:38.440000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588607159791386667",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Would I need Mod to be able todo that? <@1162957555941785620>",
+    "time": "2027-01-01T17:17:41.788000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1588607234102009897",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I’m not interested in being a Mod but I can have it temporarily to help fix things up",
+    "time": "2027-01-01T17:17:59.505000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607460103422025",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "you cant upvote at all?",
+    "time": "2027-01-01T17:18:53.388000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607486301311161",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "on help requests/answers?",
+    "time": "2027-01-01T17:18:59.634000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607534745387202",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Oof yeah we gotta fix that",
+    "time": "2027-01-01T17:19:11.184000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588607578617946205",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "I think you can via program but not via help requests tab...?",
+    "time": "2027-01-01T17:19:21.644000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607578789912767",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "wait I should be able to upvote my own answer?",
+    "time": "2027-01-01T17:19:21.685000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607610247184527",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "that was mostly a joke",
+    "time": "2027-01-01T17:19:29.185000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607634016174252",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Or rather being able to upvote requests in general",
+    "time": "2027-01-01T17:19:34.852000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607642744651908",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "lol",
+    "time": "2027-01-01T17:19:36.933000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607654056689765",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "giving me 3M is good advice tho i wanted to make sure other people could see it",
+    "time": "2027-01-01T17:19:39.630000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607729776206047",
+    "author": "bristlefrost_97",
+    "author_id": "1497621722952630402",
+    "content": "ah no I can not vote up my own answer... :)",
+    "time": "2027-01-01T17:19:57.683000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588607894780248296",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "https://klipy.com/gifs/filthy-animal-3",
+    "time": "2027-01-01T17:20:37.023000+00:00",
+    "attachments": [],
+    "embeds": [
+      "https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/4b/a3/QC8G44WKInWxK.webp"
+    ],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588610948325970177",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "yeah you do",
+    "time": "2027-01-01T17:32:45.045000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588611004370255923",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I can give it to you ig",
+    "time": "2027-01-01T17:32:58.407000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611019285200918",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "since its just for dev",
+    "time": "2027-01-01T17:33:01.963000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611025895170221",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Okay bet I guess I can go into db and give myself mod real quick",
+    "time": "2027-01-01T17:33:03.539000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611065363824772",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "forgot you had db access lol",
+    "time": "2027-01-01T17:33:12.949000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611289352118335",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I did however want to tackle something else before that for the more general user facing stuff, there’s a lot of improvements peeps want for thumbnails",
+    "time": "2027-01-01T17:34:06.352000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611366451675208",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "When saving a wider / long game",
+    "time": "2027-01-01T17:34:24.734000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611401390235673",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "So ima tackle that first",
+    "time": "2027-01-01T17:34:33.064000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611448773279765",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I also really want to start the mod approved content pipeline",
+    "time": "2027-01-01T17:34:44.361000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588611546790101125",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Since that’s one of the more wanted items as well",
+    "time": "2027-01-01T17:35:07.730000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588614309456380038",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Thoughts on creating a dev role which would allow devs to help develop the tools without seeing “mod” on their profile?",
+    "time": "2027-01-01T17:46:06.401000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1588614497688490247",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Since I would rather not keep switching back and forth between Mod and not Mod when helping with these features lol",
+    "time": "2027-01-01T17:46:51.279000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
