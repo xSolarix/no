@@ -1,172 +1,128 @@
 [
   {
-    "id": "1588328180593328279",
+    "id": "1588411951116193894",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "and if you want, you can also scan through the pjs documentation and replace any programs that aren't very helpful",
-    "time": "2026-12-31T22:49:07.964000+00:00",
+    "content": "okay let me add that feature",
+    "time": "2027-01-01T04:22:00.413000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588328274986270874",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "but don't be like cwalsh and put your name in the credits of any example programs",
-    "time": "2026-12-31T22:49:30.469000+00:00",
+    "id": "1588411951166529589",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "I am lowkey busy",
+    "time": "2027-01-01T04:22:00.425000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588328315595395177",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "lol wasn't planning on it",
-    "time": "2026-12-31T22:49:40.151000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588328503286177875",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "as far as what I am working on now, I am putting together some power point templates / branding we can all use for our videos",
-    "time": "2026-12-31T22:50:24.900000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588328531954503713",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "so we have consistent branding across the courses",
-    "time": "2026-12-31T22:50:31.735000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588328675005436066",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "aight",
-    "time": "2026-12-31T22:51:05.841000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588328908879822921",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "also for your open pr, if a user is logged in, clicking the clover code logo should bring them to browse, and if not logged in, the landing page",
-    "time": "2026-12-31T22:52:01.601000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588329147376078871",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "But there's already a browse button",
-    "time": "2026-12-31T22:52:58.463000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588329191764533400",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "If I want to go back to the landing page I have to edit the url",
-    "time": "2026-12-31T22:53:09.046000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588334780561489932",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "how often would a logged in user want to go the landing page?",
-    "time": "2026-12-31T23:15:21.519000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588334812920414230",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "if they are an active user that is?",
-    "time": "2026-12-31T23:15:29.234000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588334865592619099",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "Well I try all the time lol",
-    "time": "2026-12-31T23:15:41.792000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588334940515344445",
-    "author": "iss6015",
-    "author_id": "322803239563296768",
-    "content": "lol",
-    "time": "2026-12-31T23:15:59.655000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588334955207987443",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "That feels very 'home-pagey' to me",
-    "time": "2026-12-31T23:16:03.158000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588335178798075926",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "On like any website, clicking the logo takes you home",
-    "time": "2026-12-31T23:16:56.466000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588338176315883704",
+    "id": "1588412050097438841",
     "author": "thatlemongamer",
     "author_id": "1162957555941785620",
-    "content": "<@762050459510636554>",
-    "time": "2026-12-31T23:28:51.130000+00:00",
+    "content": "brother I know how to use inspect. I just don't want to patch this, I'm rewriting lost code for something else",
+    "time": "2027-01-01T04:22:24.012000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
-      "762050459510636554": "omnix7_______"
+      "1455645686216396843": "legend_of_teumessian"
     }
   },
   {
-    "id": "1588338758728818759",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "Haven’t had time to work on it today, but just got back home think I can do some stuff",
-    "time": "2026-12-31T23:31:09.988000+00:00",
+    "id": "1588412130032615597",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "~~then why did you ask me~~",
+    "time": "2027-01-01T04:22:43.070000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588412137196494990",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "😭",
+    "time": "2027-01-01T04:22:44.778000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588412289009328189",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "done",
+    "time": "2027-01-01T04:23:20.973000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588413893443584021",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I am enforcing a response when closing a request",
+    "time": "2027-01-01T04:29:43.500000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588418190856425505",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I said I will let someone else patch it 😭",
+    "time": "2027-01-01T04:46:48.083000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588418311895384075",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "I didn't say \"Arrow, fix this for me\"",
+    "time": "2027-01-01T04:47:16.941000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588418752297304065",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<@729409451060101180> Sorry I pinged you in off topic",
+    "time": "2027-01-01T04:49:01.941000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588418807255277589",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Are you available",
+    "time": "2027-01-01T04:49:15.044000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588418837714436160",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Oh wait <@1162957555941785620>",
+    "time": "2027-01-01T04:49:22.306000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -174,11 +130,323 @@
     }
   },
   {
-    "id": "1588348877474627745",
+    "id": "1588418854567149672",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Can you review?",
+    "time": "2027-01-01T04:49:26.324000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588418869356142758",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "And merge",
+    "time": "2027-01-01T04:49:29.850000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588418912737960007",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Someone anyone please",
+    "time": "2027-01-01T04:49:40.193000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588418952529186991",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "Or I shall merge my own PR 😭",
+    "time": "2027-01-01T04:49:49.680000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588420194282250452",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I am showing a cool git like close label when closing a question",
+    "time": "2027-01-01T04:54:45.737000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588421400245567489",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "Well guys talk you all next year",
+    "time": "2027-01-01T04:59:33.261000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588421433107677359",
+    "author": "classicnoah",
+    "author_id": "592825756095348748",
+    "content": "👋",
+    "time": "2027-01-01T04:59:41.096000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588421493128433758",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "i'll still talk to you guys this year dw",
+    "time": "2027-01-01T04:59:55.406000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422050127814888",
+    "author": "kqwq",
+    "author_id": "596474684980330526",
+    "content": "I haven't talked in this server in a year",
+    "time": "2027-01-01T05:02:08.205000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422182835458196",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "i havent showered in a year",
+    "time": "2027-01-01T05:02:39.845000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422404563009547",
     "author": "theoculator_78152",
     "author_id": "1153822750243291196",
-    "content": "Well on the browse projects page there is a browse projects button as well as the logo, and the logo brings you to browse projects as well.  Would make more sense if the logo sent you home, and it doesn't matter if it is changed because you still have the other button that is browse projects.",
-    "time": "2027-01-01T00:11:22.485000+00:00",
+    "content": "I haven’t said this joke since last year",
+    "time": "2027-01-01T05:03:32.709000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422672356876350",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "I also ,,,, haven't said this joke since last year . .",
+    "time": "2027-01-01T05:04:36.556000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422720805273743",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "😭",
+    "time": "2027-01-01T05:04:48.107000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422732977144019",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "<#1587269030652280852>",
+    "time": "2027-01-01T05:04:51.009000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588422748781150350",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "no no you guys missed the joke it's still this year",
+    "time": "2027-01-01T05:04:54.777000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588424818993405953",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Still need merged?",
+    "time": "2027-01-01T05:13:08.354000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1455645686216396843": "legend_of_teumessian"
+    }
+  },
+  {
+    "id": "1588424912517734401",
+    "author": "rollinontheboard",
+    "author_id": "819694921647915018",
+    "content": "Still need to be merged?",
+    "time": "2027-01-01T05:13:30.652000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588426190081884221",
+    "author": "legend_of_teumessian",
+    "author_id": "1455645686216396843",
+    "content": "No ty",
+    "time": "2027-01-01T05:18:35.247000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "378359558806044683": ".theginger"
+    }
+  },
+  {
+    "id": "1588430295936270457",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "So I could accept the collaboration request now but presumably since it's unpublished I get a 404 if I try to click on it.  I can see it in my list of programs.\nits late so im not gonna ping anyone lol",
+    "time": "2027-01-01T05:34:54.159000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588435995081052212",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "i can see it in my list as well",
+    "time": "2027-01-01T05:57:32.941000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588436073531572317",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "should i change this to show all contributors subscribe buttons as well?",
+    "time": "2027-01-01T05:57:51.645000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588436073246367795/image.png?ex=6b3891df&is=6b37405f&hm=154a71c9c648c332f783480f5bf563f40ea3a6217d25b9ee849fa94f10c728c7&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588437006222893167",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "Yes",
+    "time": "2027-01-01T06:01:34.016000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588440635340230739",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "The editor is looking for the draft in your own local storage not the server.",
+    "time": "2027-01-01T06:15:59.265000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588440661386862716",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "I'll work on this",
+    "time": "2027-01-01T06:16:05.475000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588440749878288507",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Saves use the same path so all your saves will miss the program",
+    "time": "2027-01-01T06:16:26.573000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588442991452758149",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I made my first db contribution and got rid of all the test help requests that aren't migrated to use the new schema.",
+    "time": "2027-01-01T06:25:21.006000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588443401475465249",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Noice",
+    "time": "2027-01-01T06:26:58.763000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588443457356042321",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Pr 380",
+    "time": "2027-01-01T06:27:12.086000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588443479615475773",
+    "author": ".theginger",
+    "author_id": "378359558806044683",
+    "content": "Fixes 404 on collab",
+    "time": "2027-01-01T06:27:17.393000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588444680637644801",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "someone please give me peer review role 😭",
+    "time": "2027-01-01T06:32:03.739000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588457656820043860",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "PR Review, you mean? Done",
+    "time": "2027-01-01T07:23:37.502000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {
@@ -186,368 +454,73 @@
     }
   },
   {
-    "id": "1588363945704423579",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "so i was tryna implement a search bar and have options in it kinda like discord's search, and...",
-    "time": "2027-01-01T01:11:15.031000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588363945419341834/Screen_Recording_2026-12-31_at_7.10.18_PM.mov?ex=6b384eb2&is=6b36fd32&hm=5c053b8ac24682fd07362ee2d8370df3d73001ca93d1c5121ca30dfbe7f40ff2&",
-        "filename": "Screen_Recording_2026-12-31_at_7.10.18_PM.mov",
-        "content_type": "video/quicktime"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588364131403038741",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "i think it looks good",
-    "time": "2027-01-01T01:11:59.305000+00:00",
+    "id": "1588457680442364127",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Assuming you also have the Github permissions",
+    "time": "2027-01-01T07:23:43.134000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588364151284179166",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "ship it",
-    "time": "2027-01-01T01:12:04.045000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588365637292527668",
+    "id": "1588462809442947123",
     "author": "iss6015",
     "author_id": "322803239563296768",
-    "content": "Yeah that is true, plus who knows, maybe people wanna check the clover stats e.g. member count and stuff like that even when logged in.",
-    "time": "2027-01-01T01:17:58.337000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1153822750243291196": "theoculator_78152"
-    }
-  },
-  {
-    "id": "1588365693294878740",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "https://klipy.com/gifs/shut-up-qk8",
-    "time": "2027-01-01T01:18:11.689000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/fa/b2/wOkEjsFb.webp"
-    ],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588365733786558465",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "?",
-    "time": "2027-01-01T01:18:21.343000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "592825756095348748": "classicnoah"
-    }
-  },
-  {
-    "id": "1588365826074091674",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Yes",
-    "time": "2027-01-01T01:18:43.346000+00:00",
+    "content": "I don't have the GitHub permissions",
+    "time": "2027-01-01T07:44:05.983000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588365871607316612",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "im so confused",
-    "time": "2027-01-01T01:18:54.202000+00:00",
+    "id": "1588466138289938453",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "Ah, okay",
+    "time": "2027-01-01T07:57:19.642000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588371846187851822",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Just take my money",
-    "time": "2027-01-01T01:42:38.653000+00:00",
+    "id": "1588466283895193656",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "If Arrow gives you permission to review PRs I can add you as a PR Reviewer; although, for the time being we're trying to keep the circle of people managing changes fairly small.",
+    "time": "2027-01-01T07:57:54.357000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588371857831108609",
-    "author": "classicnoah",
-    "author_id": "592825756095348748",
-    "content": "Pls",
-    "time": "2027-01-01T01:42:41.429000+00:00",
+    "id": "1588466365562359910",
+    "author": "1day6bananas",
+    "author_id": "771794967776854057",
+    "content": "(I assume that'll just make debugging merges easier in general—less people to communicate with)",
+    "time": "2027-01-01T07:58:13.828000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588376386945683466",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Do people hate this?",
-    "time": "2027-01-01T02:00:41.254000+00:00",
-    "attachments": [
-      {
-        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588376386677252328/20270101-0159-59.3367164.mp4?ex=6b385a49&is=6b3708c9&hm=663645e54fc9c909382d06bfdbec6784dd66a360ef9b9bcf630fa51a96784328&",
-        "filename": "20270101-0159-59.3367164.mp4",
-        "content_type": "video/mp4"
-      }
-    ],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588376474954637544",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "Or should we go with the thumbs go up a bit",
-    "time": "2027-01-01T02:01:02.237000+00:00",
+    "id": "1588466523083644969",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "fair enough fair enough",
+    "time": "2027-01-01T07:58:51.384000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
   },
   {
-    "id": "1588376673399742649",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "idk I want to find another symbol but not thumbs up",
-    "time": "2027-01-01T02:01:49.550000+00:00",
+    "id": "1588466559020441703",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "<@&1583634545734062281> https://github.com/clovercode-org/CloverCode/pull/381",
+    "time": "2027-01-01T07:58:59.952000+00:00",
     "attachments": [],
     "embeds": [],
     "mentions": {}
-  },
-  {
-    "id": "1588376794573307988",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "nah this is nice",
-    "time": "2027-01-01T02:02:18.440000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1588376899178987684",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "cool",
-    "time": "2027-01-01T02:02:43.380000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588377079777460235",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "I dislike it.",
-    "time": "2027-01-01T02:03:26.438000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1588377126686425181",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "I want to SEE the thumbnails!.",
-    "time": "2027-01-01T02:03:37.622000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377179937439755",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "<:sad:1587553094407823523>",
-    "time": "2027-01-01T02:03:50.318000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1588377205082292308",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "w   d   y   m",
-    "time": "2027-01-01T02:03:56.313000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1588377227089809461",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "dont listen to cwalsh",
-    "time": "2027-01-01T02:04:01.560000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377232488009730",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "he's just",
-    "time": "2027-01-01T02:04:02.847000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377236279656459",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "like this",
-    "time": "2027-01-01T02:04:03.751000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377249990836386",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "I like being able to SEE the thumbnails.",
-    "time": "2027-01-01T02:04:07.020000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1588377333826592890",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "o kay i'll add it then",
-    "time": "2027-01-01T02:04:27.008000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "819694921647915018": "rollinontheboard"
-    }
-  },
-  {
-    "id": "1588377346111705141",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Cropping is evil!",
-    "time": "2027-01-01T02:04:29.937000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377439569182751",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "It not crop it zoom in 🙂",
-    "time": "2027-01-01T02:04:52.219000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377556166643886",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "Zoomincropsit",
-    "time": "2027-01-01T02:05:20.018000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588377858374369321",
-    "author": "thatlemongamer",
-    "author_id": "1162957555941785620",
-    "content": "Do not listen to cwalsh.",
-    "time": "2027-01-01T02:06:32.070000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "729409451060101180": "debugranger"
-    }
-  },
-  {
-    "id": "1588377894999298211",
-    "author": "debugranger",
-    "author_id": "729409451060101180",
-    "content": "that's what I'm doing",
-    "time": "2027-01-01T02:06:40.802000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1162957555941785620": "thatlemongamer"
-    }
-  },
-  {
-    "id": "1588378087979225171",
-    "author": "rollinontheboard",
-    "author_id": "819694921647915018",
-    "content": "This user is the opinion basher!",
-    "time": "2027-01-01T02:07:26.812000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588379714337116160",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "https://klipy.com/gifs/splish-splash-9",
-    "time": "2027-01-01T02:13:54.566000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/e2/fa/UzwEnwTfj2RvylHnUK.webp"
-    ],
-    "mentions": {}
-  },
-  {
-    "id": "1588379898442031305",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "https://cdn.discordapp.com/attachments/1303743230247960682/1304599050443821056/attachment.gif",
-    "time": "2027-01-01T02:14:38.460000+00:00",
-    "attachments": [],
-    "embeds": [
-      "https://cdn.discordapp.com/attachments/1303743230247960682/1304599050443821056/attachment.gif",
-      "https://cdn.discordapp.com/attachments/1303743230247960682/1304599050443821056/attachment.gif?ex=6b38408b&is=6b36ef0b&hm=ccb36dbc11b69076cec86defb816123d9516e08a56446de1db970f0798582227&"
-    ],
-    "mentions": {
-      "694345138549424130": "insendiumwastaken"
-    }
   }
 ]
