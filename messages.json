@@ -1,485 +1,5 @@
 [
   {
-    "id": "1588668062431842325",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "a custom context window might be worth it at some point, depending on how many features would be added",
-    "time": "2027-01-01T21:19:42.109000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668439709618340",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "javascript scrolling always messes with my brain, im thinking if you scroll and the editor's at the bottom already, you can scroll down the page. But if you're just scrolling down then only scroll the editor",
-    "time": "2027-01-01T21:21:12.059000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1005224310983634985": "commandrew."
-    }
-  },
-  {
-    "id": "1588668635361058919",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Yeah, it's very tricky and I need to look back at how KA did it",
-    "time": "2027-01-01T21:21:58.706000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668759143489707",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Ok, yeah KA didn't bother stopping it from scrolling",
-    "time": "2027-01-01T21:22:28.218000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668781067112591",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "theres a lot of properties and functions for scrolling but they always have weird edge cases",
-    "time": "2027-01-01T21:22:33.445000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668788759597118",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "KA has the same issue",
-    "time": "2027-01-01T21:22:35.279000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668868119892011",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Maybe there's a library to help handle it?",
-    "time": "2027-01-01T21:22:54.200000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668921953779865",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Cuz I don't think anyone here wants to work out all of those edge cases",
-    "time": "2027-01-01T21:23:07.035000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588668993386848569",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "i mean its not a website-breaking issue but itd be more useable without accidentally scrolling all over the place",
-    "time": "2027-01-01T21:23:24.066000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588669117961863310",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "it might break touchscreen scrolling however. Might be worth it to leave as-is since you can make the editor fullscreen anyway",
-    "time": "2027-01-01T21:23:53.767000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588669159070507040",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Well it gets weird because even if you have focus on the editor, you should still be able to move the mouse out of the editor and scroll the page regularly",
-    "time": "2027-01-01T21:24:03.568000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588669284136263865",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Touchscreen is actually easier since you automatically focus the element you're going to scroll (I think)",
-    "time": "2027-01-01T21:24:33.386000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588669360501690399",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "you might be right",
-    "time": "2027-01-01T21:24:51.593000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588669403187253289",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "accessibility stuff has always given me a headache",
-    "time": "2027-01-01T21:25:01.770000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588670447346651332",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "also when you switch file tabs in the editor, the black border and slight shift in the margins seems like you're dragging and dropping rather than switching to the file",
-    "time": "2027-01-01T21:29:10.717000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588670905217974525",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "is there a channel for web design stuff? seems wrong to put this in the dev channel when its pretty minor",
-    "time": "2027-01-01T21:30:59.882000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588670983726698589",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "GH issue?",
-    "time": "2027-01-01T21:31:18.600000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671128388243547",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "true yeah ill submit one. Do i need to be added to the repo",
-    "time": "2027-01-01T21:31:53.090000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671141705285861",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "Github issues tab select bug",
-    "time": "2027-01-01T21:31:56.265000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "823739246161952828": ".mushyavocado"
-    }
-  },
-  {
-    "id": "1588671209703215273",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "I invited you ages ago 😭",
-    "time": "2027-01-01T21:32:12.477000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "823739246161952828": ".mushyavocado"
-    }
-  },
-  {
-    "id": "1588671492038725776",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "hahaha ok. i only use github for personal projects so i havent done the collaborative sided much",
-    "time": "2027-01-01T21:33:19.791000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588671582904000603",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "New character trait unlocked",
-    "time": "2027-01-01T21:33:41.455000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "823739246161952828": ".mushyavocado"
-    }
-  },
-  {
-    "id": "1588671614214471731",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "selflessness",
-    "time": "2027-01-01T21:33:48.920000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671632547913894",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "jk lol",
-    "time": "2027-01-01T21:33:53.291000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671772784459878",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "im detailed oriented and im not afraid to be nitpicky. Bad combo",
-    "time": "2027-01-01T21:34:26.726000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671873011425311",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "i notice everything wrong with every website i open",
-    "time": "2027-01-01T21:34:50.622000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671935993348309",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "That would make you a valuable contributor",
-    "time": "2027-01-01T21:35:05.638000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "823739246161952828": ".mushyavocado"
-    }
-  },
-  {
-    "id": "1588671965735157761",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "*nitpicker",
-    "time": "2027-01-01T21:35:12.729000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1455645686216396843": "legend_of_teumessian"
-    }
-  },
-  {
-    "id": "1588671972278141051",
-    "author": "legend_of_teumessian",
-    "author_id": "1455645686216396843",
-    "content": "We have thousands of those",
-    "time": "2027-01-01T21:35:14.289000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588671992788160613",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Best combo (for this kind of thing)",
-    "time": "2027-01-01T21:35:19.179000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588672172170285108",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "i wouldnt mind chipping away at some of them. would give me something to do that i dont have to commit too hard when i get busy",
-    "time": "2027-01-01T21:36:01.947000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588672373161336964",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "ill have to poke through the sources in the dev tools until i know the general file tree. I have no idea where anything is rn",
-    "time": "2027-01-01T21:36:49.867000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588672634286112901",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Shouldn't be too too hard because of the refactoring we semi-recently did. Got everything sorted into a small files too.",
-    "time": "2027-01-01T21:37:52.124000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588672843229434009",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "is everything bundled for production?",
-    "time": "2027-01-01T21:38:41.940000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588672976994177107",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "like minified/combined into one file",
-    "time": "2027-01-01T21:39:13.832000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588672996522987646",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Not a CS major nor developer",
-    "time": "2027-01-01T21:39:18.488000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588673030870138973",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "Yeah, no",
-    "time": "2027-01-01T21:39:26.677000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588673113787203730",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "neither am i lol",
-    "time": "2027-01-01T21:39:46.446000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "1005224310983634985": "commandrew."
-    }
-  },
-  {
-    "id": "1588673775623209112",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "looks like its all minified, so whoever's in charge of production is probably using webpack or smth",
-    "time": "2027-01-01T21:42:24.240000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588675877217243311",
-    "author": "commandrew.",
-    "author_id": "1005224310983634985",
-    "content": "🤷‍♂️ guess I'm more out of the loop than I thought. The Ginger probably added that.",
-    "time": "2027-01-01T21:50:45.299000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588681629134622835",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "",
-    "time": "2027-01-01T22:13:36.663000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588681632246796299",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "how does this stuff hapen 😭",
-    "time": "2027-01-01T22:13:37.405000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588681998598410261",
-    "author": "insendiumwastaken",
-    "author_id": "694345138549424130",
-    "content": "lol",
-    "time": "2027-01-01T22:15:04.750000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
-    "id": "1588684310389723167",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "not beating the vibecoded allegations with this one",
-    "time": "2027-01-01T22:24:15.924000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "762050459510636554": "omnix7_______"
-    }
-  },
-  {
-    "id": "1588684428555849890",
-    "author": "omnix7_______",
-    "author_id": "762050459510636554",
-    "content": "our only saving grace is our gofy ahh commit messages",
-    "time": "2027-01-01T22:24:44.097000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {
-      "823739246161952828": ".mushyavocado"
-    }
-  },
-  {
-    "id": "1588684558726070285",
-    "author": ".mushyavocado",
-    "author_id": "823739246161952828",
-    "content": "if i do a commit ill make my message and description as ai-looking as possible",
-    "time": "2027-01-01T22:25:15.132000+00:00",
-    "attachments": [],
-    "embeds": [],
-    "mentions": {}
-  },
-  {
     "id": "1588684610798362708",
     "author": "insendiumwastaken",
     "author_id": "694345138549424130",
@@ -522,5 +42,509 @@
     "mentions": {
       "1162957555941785620": "thatlemongamer"
     }
+  },
+  {
+    "id": "1588694670043643915",
+    "author": "thatlemongamer",
+    "author_id": "1162957555941785620",
+    "content": "fr",
+    "time": "2027-01-01T23:05:25.858000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588729334255067259",
+    "author": ".mushyavocado",
+    "author_id": "823739246161952828",
+    "content": "what a geek",
+    "time": "2027-01-02T01:23:10.450000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1588732682475667539",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "PR open",
+    "time": "2027-01-02T01:36:28.728000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "823739246161952828": ".mushyavocado"
+    }
+  },
+  {
+    "id": "1588732756031053848",
+    "author": "belophysi",
+    "author_id": "1242947469625655327",
+    "content": "I would like a way to dismiss notifications without having to click on them and open up a new tab...",
+    "time": "2027-01-02T01:36:46.265000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588732817628598404",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "There's a 'mark all as read' button",
+    "time": "2027-01-02T01:37:00.951000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588732849207513282",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "I agree tho I think something in that area needs a bit of work",
+    "time": "2027-01-02T01:37:08.480000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588745086051819835",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "<@&1583634545734062281> https://github.com/clovercode-org/CloverCode/pull/395",
+    "time": "2027-01-02T02:25:45.971000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588747058838376469",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "<@762050459510636554>  ? 🙏",
+    "time": "2027-01-02T02:33:36.320000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "762050459510636554": "omnix7_______"
+    }
+  },
+  {
+    "id": "1588747126584901713",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "or <@1162957555941785620> 🙏  🙂",
+    "time": "2027-01-02T02:33:52.472000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1162957555941785620": "thatlemongamer"
+    }
+  },
+  {
+    "id": "1588747602256597139",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "lemme get it",
+    "time": "2027-01-02T02:35:45.881000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588747612129992754",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "do me first 😔",
+    "time": "2027-01-02T02:35:48.235000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588747766228586519",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I'll get you next",
+    "time": "2027-01-02T02:36:24.975000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588747955106488333",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "bet thank you!",
+    "time": "2027-01-02T02:37:10.007000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588748118663499868",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "i swear isaac if theres merge conflicts cause yours goes in first <:ban:1587553202545360936>",
+    "time": "2027-01-02T02:37:49.002000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588748176116949155",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "what exactally does it do?",
+    "time": "2027-01-02T02:38:02.700000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "322803239563296768": "iss6015"
+    }
+  },
+  {
+    "id": "1588748260703477804",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "don't worry, I'd be handling them either way",
+    "time": "2027-01-02T02:38:22.867000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588748335874052147",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "Mine's a doozy gl",
+    "time": "2027-01-02T02:38:40.789000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588748586978517033",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "a new learn programming section",
+    "time": "2027-01-02T02:39:40.657000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588748638547484783",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "with our first clover video: https://www.youtube.com/watch?v=wNtxEZG00XQ",
+    "time": "2027-01-02T02:39:52.952000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588748704117162135",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "I rebranded my old channel",
+    "time": "2027-01-02T02:40:08.585000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588748815039594509",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "and now this is on the landing page, as well as in the learn programming section. \n\nI also included lock courses that say \"coming soon\"",
+    "time": "2027-01-02T02:40:35.031000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588749292376424565",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I love it. Midway through a video",
+    "time": "2027-01-02T02:42:28.837000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588749356410872021",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Love how our characters are included",
+    "time": "2027-01-02T02:42:44.104000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588749754832134197",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "ima prolly start working on intro to js tmw",
+    "time": "2027-01-02T02:44:19.095000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588750131602268230",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Getting a bit crowded (at least for mods\n)",
+    "time": "2027-01-02T02:45:48.924000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588750131262525461/image.png?ex=6b39b65c&is=6b3864dc&hm=3cd13a59cfbd96f22cec2770f6326da9aa9a890580dfc9d67086d2708ce218a9&",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588750175155781686",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Ehh maybe not",
+    "time": "2027-01-02T02:45:59.308000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588750322921381969",
+    "author": "jman_3791",
+    "author_id": "1548348269464125460",
+    "content": "I don't think it's that bad, especially once the BETA icon gets removed from arcade",
+    "time": "2027-01-02T02:46:34.538000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588750507223023618",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Doing a final check for issues and I'll approve/merge",
+    "time": "2027-01-02T02:47:18.479000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588751034631721063",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "<@694345138549424130> which pr did you need done?",
+    "time": "2027-01-02T02:49:24.223000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588751273165987941",
+    "author": "duke_11425",
+    "author_id": "1351343631050735706",
+    "content": "I would love to test out mod features \\:P",
+    "time": "2027-01-02T02:50:21.094000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588751361384906919",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "ask arrow 🤷‍♂️",
+    "time": "2027-01-02T02:50:42.127000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "1351343631050735706": "duke_11425"
+    }
+  },
+  {
+    "id": "1588751550090580093",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "I mean none are super urgent.  Ruby would be nice tho <:owo:1587985731136135322>",
+    "time": "2027-01-02T02:51:27.118000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "729409451060101180": "debugranger"
+    }
+  },
+  {
+    "id": "1588751628662608045",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I'll do that next (after scrolling)",
+    "time": "2027-01-02T02:51:45.851000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588751670010060953",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "Yeah that one was just brought up by Mushy",
+    "time": "2027-01-02T02:51:55.709000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588752365060882463",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "<@694345138549424130> is the scrolling meant to be just not able to scroll the main page or a delay, I see no main page scrolling. Might also be nice to add that as well to the html programs you scroll in",
+    "time": "2027-01-02T02:54:41.422000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {
+      "694345138549424130": "insendiumwastaken"
+    }
+  },
+  {
+    "id": "1588752529439727759",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "I'm just gonna approve since I like how it is",
+    "time": "2027-01-02T02:55:20.613000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588752596372558080",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "A delay.  If you're continually scrolling itll wait for you to stop.  Once stopped, .4 seconds until the page can scroll",
+    "time": "2027-01-02T02:55:36.571000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588752631441002507",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "ofc if you're outside the code editor it scrolls normally",
+    "time": "2027-01-02T02:55:44.932000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588752713884373075",
+    "author": "debugranger",
+    "author_id": "729409451060101180",
+    "content": "Ohh that does work noice",
+    "time": "2027-01-02T02:56:04.588000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588752909749846036",
+    "author": "insendiumwastaken",
+    "author_id": "694345138549424130",
+    "content": "",
+    "time": "2027-01-02T02:56:51.286000+00:00",
+    "attachments": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1582849335354200265/1588752909263184037/image.png?ex=6b39b8f3&is=6b386773&hm=c1a16591dadffc3b11f325f20037b30c33171f886a73eb380aeec7bb7021e7be&",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588753907767844946",
+    "author": "theoculator_78152",
+    "author_id": "1153822750243291196",
+    "content": "Looks awesome but the bar is getting a lot of stuff on it.  I say documentation can get linked prominently on the learn page and it can be shortened to just Learn.  Then the whole documentation link can be deleted from there.  Cause with mod center there's basically no room left up there.",
+    "time": "2027-01-02T03:00:49.232000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588754037350858755",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "Yeah that is fair, I can work on cleaning it up a bit tmw",
+    "time": "2027-01-02T03:01:20.127000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588754150290624565",
+    "author": "t.c.v.",
+    "author_id": "1410784406083342426",
+    "content": "Do we really need jquery?",
+    "time": "2027-01-02T03:01:47.054000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588754197489127440",
+    "author": "t.c.v.",
+    "author_id": "1410784406083342426",
+    "content": "I feel like no one actually uses it",
+    "time": "2027-01-02T03:01:58.307000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588754363957121125",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "we can clean it up based on the actual courses we provide",
+    "time": "2027-01-02T03:02:37.996000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
+  },
+  {
+    "id": "1588754415052132423",
+    "author": "iss6015",
+    "author_id": "322803239563296768",
+    "content": "that is there as a placeholder for now",
+    "time": "2027-01-02T03:02:50.178000+00:00",
+    "attachments": [],
+    "embeds": [],
+    "mentions": {}
   }
 ]
